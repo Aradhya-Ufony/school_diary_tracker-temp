@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 
-abstract final class Constants{
+abstract final class Constants
+{
 
   static const String APP_NAME = 'Locato';
   static const String BASE_URL = 'https://staging.schooldiary.me/Demo/api/';
@@ -60,6 +61,10 @@ abstract final class Constants{
   static const String INCIDENT_HISTORY_ROUTE = '/incident/history';
   static const String CHILD_SAFETY_CHECK_ROUTE = '/child-safety-check';
   static const String DRIVERS_CORNER_ROUTE = '/drivers-corner';
+  static const String BUS_MANAGEMENT_ROUTE = '/bus-management';
+  static const String BUS_FORM_ROUTE = '/bus-management/form';
+  static const String STAFF_MANAGEMENT_ROUTE = '/staff-management';
+  static const String STAFF_FORM_ROUTE = '/staff-management/form';
 
   //Screen Names
   static const String SPLASH = 'Splash';
@@ -86,6 +91,10 @@ abstract final class Constants{
   static const String INCIDENT_HISTORY = 'Incident History';
   static const String CHILD_SAFETY_CHECK = 'Child Safety Check';
   static const String DRIVERS_CORNER = "Driver's Corner";
+  static const String BUS_MANAGEMENT = 'Bus Management';
+  static const String BUS_FORM = 'Bus Form';
+  static const String STAFF_MANAGEMENT = 'Staff Management';
+  static const String STAFF_FORM = 'Staff Form';
 
 
   //Crashlytics keys

@@ -838,6 +838,30 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
                         context.push(Constants.DRIVERS_CORNER_ROUTE);
                       },
                     ),
+                    // Card 7: Bus Management
+                    _buildActionCard(
+                      context,
+                      title: 'Bus Management',
+                      subtitle: 'Manage buses & details',
+                      icon: Icons.directions_bus_filled_outlined,
+                      iconBgColor: AppColors.PRIMARY.withOpacity(0.12),
+                      iconColor: AppColors.PRIMARY,
+                      onTap: () {
+                        context.push(Constants.BUS_MANAGEMENT_ROUTE);
+                      },
+                    ),
+                    // Card 8: Staff Management
+                    _buildActionCard(
+                      context,
+                      title: 'Staff Management',
+                      subtitle: 'Drivers & caretakers',
+                      icon: Icons.badge_outlined,
+                      iconBgColor: const Color(0xFF0EA5E9).withOpacity(0.12),
+                      iconColor: const Color(0xFF0284C7),
+                      onTap: () {
+                        context.push(Constants.STAFF_MANAGEMENT_ROUTE);
+                      },
+                    ),
                   ],
                 );
               },

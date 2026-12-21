@@ -26,6 +26,12 @@ import '../../features/incident/view/incident_crash_details_screen.dart';
 import '../../features/incident/view/incident_crash_history_screen.dart';
 import '../../features/safety_check/view/child_safety_check_screen.dart';
 import '../../features/drivers_corner/view/drivers_corner_screen.dart';
+import '../../features/bus_management/view/bus_list_screen.dart';
+import '../../features/bus_management/view/bus_form_screen.dart';
+import '../../features/staff_management/view/staff_list_screen.dart';
+import '../../features/staff_management/view/staff_form_screen.dart';
+import '../../data/models/bus_model.dart';
+import '../../data/models/staff_model.dart';
 import '../utils/app_constants.dart';
 
 /// Provider to track the current screen name for logging purposes.
@@ -69,6 +75,16 @@ class StopsRouteArgs {
     required this.routeId,
     required this.routeName,
     this.isUndoMode = false,
+  });
+}
+
+class StaffFormArgs {
+  final StaffRole role;
+  final StaffMember? member;
+
+  const StaffFormArgs({
+    required this.role,
+    this.member,
   });
 }
 
@@ -244,6 +260,32 @@ final appRouterProvider = Provider<GoRouter>((ref) {
         builder: (context, state) {
           final driverId = state.extra as int?;
           return DriversCornerScreen(driverId: driverId);
+        },
+      ),
+      GoRoute(
+        path: Constants.BUS_MANAGEMENT_ROUTE,
+        name: Constants.BUS_MANAGEMENT,
+        builder: (context, state) => const BusListScreen(),
+      ),
+      GoRoute(
+        path: Constants.BUS_FORM_ROUTE,
+        name: Constants.BUS_FORM,
+        builder: (context, state) {
+          final bus = state.extra as BusModel?;
+          return BusFormScreen(bus: bus);
+        },
+      ),
+      GoRoute(
+        path: Constants.STAFF_MANAGEMENT_ROUTE,
+        name: Constants.STAFF_MANAGEMENT,
+        builder: (context, state) => const StaffListScreen(),
+      ),
+      GoRoute(
+        path: Constants.STAFF_FORM_ROUTE,
+        name: Constants.STAFF_FORM,
+        builder: (context, state) {
+          final args = state.extra as StaffFormArgs;
+          return StaffFormScreen(role: args.role, member: args.member);
         },
       ),
     ],
