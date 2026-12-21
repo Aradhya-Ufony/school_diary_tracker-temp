@@ -1,3 +1,5 @@
+// ignore: unused_import
+import 'package:intl/intl.dart' as intl;
 import 'app_localizations.dart';
 
 // ignore_for_file: type=lint
@@ -66,7 +68,8 @@ class AppLocalizationsHu extends AppLocalizations {
   String get drillChecklistEvacuated => 'Évadolták';
 
   @override
-  String drillChecklistEvacuatedProgress(Object evacuatedCount, Object totalCount) {
+  String drillChecklistEvacuatedProgress(
+      Object evacuatedCount, Object totalCount) {
     return 'Évadolt: $evacuatedCount/$totalCount';
   }
 
@@ -104,22 +107,27 @@ class AppLocalizationsHu extends AppLocalizations {
   }
 
   @override
-  String get drillEvidenceConfirmMessage => 'Biztos, hogy be akarja küldeni a füstlevél?';
+  String get drillEvidenceConfirmMessage =>
+      'Biztos, hogy be akarja küldeni a füstlevél?';
 
   @override
-  String get drillEvidenceConfirmSubmission => 'A gyakorlat benyújtását erősítse meg';
+  String get drillEvidenceConfirmSubmission =>
+      'A gyakorlat benyújtását erősítse meg';
 
   @override
-  String get drillEvidenceDriverNotesHint => 'Írja le a gyakorlat végrehajtását, a diákok viselkedését, a kijárati útvonalakat, és a megfigyelett kivételeket...';
+  String get drillEvidenceDriverNotesHint =>
+      'Írja le a gyakorlat végrehajtását, a diákok viselkedését, a kijárati útvonalakat, és a megfigyelett kivételeket...';
 
   @override
-  String get drillEvidenceDriverNotesLabel => 'A járművezető jegyzőkönyvei (minimum 10 karakter):';
+  String get drillEvidenceDriverNotesLabel =>
+      'A járművezető jegyzőkönyvei (minimum 10 karakter):';
 
   @override
   String get drillEvidenceFailed => 'A benyújtás nem sikerült';
 
   @override
-  String get drillEvidenceMandatoryWarning => 'A gyakorlat benyújtásához legalább 1 fénykép vagy videó bizonyíték szükséges.';
+  String get drillEvidenceMandatoryWarning =>
+      'A gyakorlat benyújtásához legalább 1 fénykép vagy videó bizonyíték szükséges.';
 
   @override
   String get drillEvidenceRecordVideo => 'Videó felvétel';
@@ -131,7 +139,8 @@ class AppLocalizationsHu extends AppLocalizations {
   String get drillEvidenceReturnToDashboard => 'Visszatér a mérőpultra';
 
   @override
-  String get drillEvidenceSubmitButton => 'A szárazföldi szárazföldi szárazföldi szárazföldi szárazföldi szárazföldi szárazföldi szárazföldi szárazföldi szárazföldi szárazföldi szárazföldi szárazföldi szárazföldi szárazföldi szárazföldi szárazföldi szárazföldi szárazföldi szárazföldi szárazföldi szárazföldi szárazföldi szárazföldi szárazföldi szárazföldi szárazföldi szárazföldi szárazföldi szárazföldi szárazföldi sz';
+  String get drillEvidenceSubmitButton =>
+      'A szárazföldi szárazföldi szárazföldi szárazföldi szárazföldi szárazföldi szárazföldi szárazföldi szárazföldi szárazföldi szárazföldi szárazföldi szárazföldi szárazföldi szárazföldi szárazföldi szárazföldi szárazföldi szárazföldi szárazföldi szárazföldi szárazföldi szárazföldi szárazföldi szárazföldi szárazföldi szárazföldi szárazföldi szárazföldi szárazföldi szárazföldi sz';
 
   @override
   String get drillEvidenceSubmitting => '- A kikészítés naplóját...';
@@ -140,7 +149,8 @@ class AppLocalizationsHu extends AppLocalizations {
   String get drillEvidenceSuccess => 'Sikeres a felajánlás!';
 
   @override
-  String get drillEvidenceSuccessMessage => 'A evakuációs gyakorlat naplóját sikeresen feltöltötték, és még jóváhagyásra vár.';
+  String get drillEvidenceSuccessMessage =>
+      'A evakuációs gyakorlat naplóját sikeresen feltöltötték, és még jóváhagyásra vár.';
 
   @override
   String get drillEvidenceTakePhoto => 'Vedd fel a képet!';
@@ -149,7 +159,8 @@ class AppLocalizationsHu extends AppLocalizations {
   String get drillEvidenceTitle => 'Kötelességes gyakorlat';
 
   @override
-  String get drillEvidenceUploading => 'Beadása bizonyítékok és ellenőrzési lista adatok';
+  String get drillEvidenceUploading =>
+      'Beadása bizonyítékok és ellenőrzési lista adatok';
 
   @override
   String drillRosterBus(Object busNumber) {
@@ -238,7 +249,8 @@ class AppLocalizationsHu extends AppLocalizations {
   }
 
   @override
-  String get drillSummaryEvidenceTitle => 'Bizonyítékok A médiával kapcsolatos csatolmányok';
+  String get drillSummaryEvidenceTitle =>
+      'Bizonyítékok A médiával kapcsolatos csatolmányok';
 
   @override
   String get drillSummaryGps => 'GPS koordináták';
@@ -299,13 +311,16 @@ class AppLocalizationsHu extends AppLocalizations {
   }
 
   @override
-  String get drillTypeClassification => 'Válassza ki a gyakorlat osztályozását:';
+  String get drillTypeClassification =>
+      'Válassza ki a gyakorlat osztályozását:';
 
   @override
-  String get drillTypeCustomHint => 'Adjon be a szokásos evakuációs gyakorlatot...';
+  String get drillTypeCustomHint =>
+      'Adjon be a szokásos evakuációs gyakorlatot...';
 
   @override
-  String get drillTypeInvalidState => 'Nem érvényes jármű vagy útvonal állapot.';
+  String get drillTypeInvalidState =>
+      'Nem érvényes jármű vagy útvonal állapot.';
 
   @override
   String get drillTypeNameBusFire => 'A busz tűz';
@@ -358,7 +373,8 @@ class AppLocalizationsHu extends AppLocalizations {
   String get drillTypeTitle => 'Válassza ki a borító típusát';
 
   @override
-  String get drillTypeWarning => 'Biztosítsák, hogy a jármű biztonságosan parkol, mielőtt elkezdi a végrehajtást.';
+  String get drillTypeWarning =>
+      'Biztosítsák, hogy a jármű biztonságosan parkol, mielőtt elkezdi a végrehajtást.';
 
   @override
   String get drillsAssignedVehicle => 'A kijelölt jármű';
@@ -380,7 +396,8 @@ class AppLocalizationsHu extends AppLocalizations {
   }
 
   @override
-  String get drillsNoRoutesAvailable => 'Nincs útvonal a gyakorlat elindításához.';
+  String get drillsNoRoutesAvailable =>
+      'Nincs útvonal a gyakorlat elindításához.';
 
   @override
   String get drillsShowSummary => 'A bemutató összefoglalója';
@@ -400,7 +417,8 @@ class AppLocalizationsHu extends AppLocalizations {
   String get drillsVehicleOutOfService => 'A jármű nem működik';
 
   @override
-  String get drillsVehicleOutOfServiceMessage => 'Ez a jármű jelenleg nem működik, és nem használható gyakorlatokhoz.';
+  String get drillsVehicleOutOfServiceMessage =>
+      'Ez a jármű jelenleg nem működik, és nem használható gyakorlatokhoz.';
 
   @override
   String get driverDetailsCdlClassLabel => 'CDL osztály';
@@ -487,19 +505,22 @@ class AppLocalizationsHu extends AppLocalizations {
   }
 
   @override
-  String get driverDetailsTapToView => 'Nyomja meg a DL dokumentum megtekintéséhez';
+  String get driverDetailsTapToView =>
+      'Nyomja meg a DL dokumentum megtekintéséhez';
 
   @override
   String get driverDetailsTitle => 'A járművezető részletei';
 
   @override
-  String get dvirCategoryBusSafetySystems => 'Autópálya-specifikus biztonsági rendszerek';
+  String get dvirCategoryBusSafetySystems =>
+      'Autópálya-specifikus biztonsági rendszerek';
 
   @override
   String get dvirCategoryCouplingDevices => 'A csatlakozó eszközök';
 
   @override
-  String get dvirCategoryEmergencyEquipment => 'A vészhelyzetre szolgáló berendezések';
+  String get dvirCategoryEmergencyEquipment =>
+      'A vészhelyzetre szolgáló berendezések';
 
   @override
   String get dvirCategoryHorn => 'Szóró';
@@ -541,7 +562,8 @@ class AppLocalizationsHu extends AppLocalizations {
   String get dvirPostTripDefectButton => 'A hibás';
 
   @override
-  String get dvirPostTripDefectWithoutPhotoTitle => 'A képet nélkül jelenteni a hiba';
+  String get dvirPostTripDefectWithoutPhotoTitle =>
+      'A képet nélkül jelenteni a hiba';
 
   @override
   String dvirPostTripDefectWithoutPhotoWarning(Object zones) {
@@ -554,22 +576,26 @@ class AppLocalizationsHu extends AppLocalizations {
   }
 
   @override
-  String get dvirPostTripNotesDefectHint => 'Be kell írnia a biztonsági kérdéseket...';
+  String get dvirPostTripNotesDefectHint =>
+      'Be kell írnia a biztonsági kérdéseket...';
 
   @override
-  String get dvirPostTripNotesLabel => 'Megjegyzések (A hibákra vonatkozó parancs) és a fénykép';
+  String get dvirPostTripNotesLabel =>
+      'Megjegyzések (A hibákra vonatkozó parancs) és a fénykép';
 
   @override
   String get dvirPostTripPhotoLabel => 'PHOTO (OPTIONAL)';
 
   @override
-  String get dvirPostTripNotesPassedHint => 'Válassza a DEFECT-t, hogy megadja a biztonsági problémák részleteit...';
+  String get dvirPostTripNotesPassedHint =>
+      'Válassza a DEFECT-t, hogy megadja a biztonsági problémák részleteit...';
 
   @override
   String get dvirPostTripOdometerHeader => 'Jelenleg az Odometer olvasása';
 
   @override
-  String get dvirPostTripOdometerInstructions => 'Adja be a mérföldkövet pontosan úgy, ahogy a busz hangszerpaneliján látható:';
+  String get dvirPostTripOdometerInstructions =>
+      'Adja be a mérföldkövet pontosan úgy, ahogy a busz hangszerpaneliján látható:';
 
   @override
   String get dvirPostTripOdometerLabel => 'Odométer (Mile)';
@@ -578,7 +604,8 @@ class AppLocalizationsHu extends AppLocalizations {
   String get dvirPostTripOdometerTitle => 'A jármű futási idő METRIC';
 
   @override
-  String get dvirPostTripOdometerWarning => 'Kérjük, adja be a járómérő felmérését, mielőtt folytatja.';
+  String get dvirPostTripOdometerWarning =>
+      'Kérjük, adja be a járómérő felmérését, mielőtt folytatja.';
 
   @override
   String get dvirPostTripPassButton => 'A KÖZÉS';
@@ -593,7 +620,8 @@ class AppLocalizationsHu extends AppLocalizations {
   String get dvirPostTripSignatureCaptured => 'Megkapták a aláírást.';
 
   @override
-  String get dvirPostTripSignatureCert => 'Megerősítem, hogy a jármű körüli ellenőrzési lista jelentését a FMCSA 396.11 szabályainak megfelelően készítették.';
+  String get dvirPostTripSignatureCert =>
+      'Megerősítem, hogy a jármű körüli ellenőrzési lista jelentését a FMCSA 396.11 szabályainak megfelelően készítették.';
 
   @override
   String get dvirPostTripSignatureTitle => 'A vezető aláírásának ellenőrzése';
@@ -615,10 +643,12 @@ class AppLocalizationsHu extends AppLocalizations {
   }
 
   @override
-  String get dvirPreTripAcknowledgmentText => 'Bevallom, hogy átnéztem az utolsó benyújtott hibajelentést, és ellenőriztem a javításokat (ha van) és azt állítom, hogy a busz biztonságos üzemeltetésre.';
+  String get dvirPreTripAcknowledgmentText =>
+      'Bevallom, hogy átnéztem az utolsó benyújtott hibajelentést, és ellenőriztem a javításokat (ha van) és azt állítom, hogy a busz biztonságos üzemeltetésre.';
 
   @override
-  String get dvirPreTripActiveMessage => 'Ez a jármű aktív, és nincs nyílt hibája, ellenőrizve és biztonságos üzemeltetésre.';
+  String get dvirPreTripActiveMessage =>
+      'Ez a jármű aktív, és nincs nyílt hibája, ellenőrizve és biztonságos üzemeltetésre.';
 
   @override
   String dvirPreTripActiveRoute(Object routeName) {
@@ -626,7 +656,8 @@ class AppLocalizationsHu extends AppLocalizations {
   }
 
   @override
-  String get dvirPreTripAttentionRequiredTitle => 'FELTÉTETTETTÉS: Előző nap hibák';
+  String get dvirPreTripAttentionRequiredTitle =>
+      'FELTÉTETTETTÉS: Előző nap hibák';
 
   @override
   String dvirPreTripBusNumber(Object busNumber) {
@@ -645,13 +676,16 @@ class AppLocalizationsHu extends AppLocalizations {
   String get dvirPreTripNoPriorDefects => 'Előző hibák nem szerepelnek';
 
   @override
-  String get dvirPreTripNoPriorDefectsMessage => 'A jármű tisztaságáról a korábbi utazás utáni műszakvizsgálatban jelentették be.';
+  String get dvirPreTripNoPriorDefectsMessage =>
+      'A jármű tisztaságáról a korábbi utazás utáni műszakvizsgálatban jelentették be.';
 
   @override
-  String get dvirPreTripNoRepairsNeeded => 'Nem kell javítani a biztonságos működéshez.';
+  String get dvirPreTripNoRepairsNeeded =>
+      'Nem kell javítani a biztonságos működéshez.';
 
   @override
-  String get dvirPreTripOutOfServiceMessage => 'A jármű javítás/karbantartás céljából kiállt, a biztonsági problémákat a szállítás előtt a munkavállalók megoldják.';
+  String get dvirPreTripOutOfServiceMessage =>
+      'A jármű javítás/karbantartás céljából kiállt, a biztonsági problémákat a szállítás előtt a munkavállalók megoldják.';
 
   @override
   String get dvirPreTripOutofServiceButton => 'A jármű nem működik';
@@ -670,7 +704,8 @@ class AppLocalizationsHu extends AppLocalizations {
   String get dvirPreTripReportNewDefectsButton => 'ÚJ HÁZLÁSÁG';
 
   @override
-  String get dvirPreTripReportNewDefectsDisabled => 'A javítás során nem jelenthetők új hibák.';
+  String get dvirPreTripReportNewDefectsDisabled =>
+      'A javítás során nem jelenthetők új hibák.';
 
   @override
   String dvirPreTripResolutionStatus(Object status) {
@@ -678,7 +713,8 @@ class AppLocalizationsHu extends AppLocalizations {
   }
 
   @override
-  String get dvirPreTripResolutionTitle => 'A közlekedés-alap-működtető határozat';
+  String get dvirPreTripResolutionTitle =>
+      'A közlekedés-alap-működtető határozat';
 
   @override
   String get dvirPreTripReturnToHomeButton => 'Visszatérek hazamentek';
@@ -687,10 +723,12 @@ class AppLocalizationsHu extends AppLocalizations {
   String get dvirPreTripSignOffTitle => 'A felvonulás a sétára';
 
   @override
-  String get dvirPreTripSignedSuccess => 'A hitelesítés sikeresen aláírt, a utazás előtti zárat kioldották.';
+  String get dvirPreTripSignedSuccess =>
+      'A hitelesítés sikeresen aláírt, a utazás előtti zárat kioldották.';
 
   @override
-  String get dvirPreTripSubmitVerificationButton => 'A Bizottság a Bizottságnak a következőket javasolja:';
+  String get dvirPreTripSubmitVerificationButton =>
+      'A Bizottság a Bizottságnak a következőket javasolja:';
 
   @override
   String get dvirPreTripTitle => 'Utazás előtti ellenőrzése';
@@ -725,13 +763,15 @@ class AppLocalizationsHu extends AppLocalizations {
   String get forgotPasswordEmailLabel => 'E-mail';
 
   @override
-  String get forgotPasswordInvalidEmail => 'Kérjük, írjon be egy érvényes e-mail-t.';
+  String get forgotPasswordInvalidEmail =>
+      'Kérjük, írjon be egy érvényes e-mail-t.';
 
   @override
   String get forgotPasswordSend => 'Küldj el!';
 
   @override
-  String get forgotPasswordSuccess => 'Ha ez az e-mail létezik, küldött egy visszaállító link.';
+  String get forgotPasswordSuccess =>
+      'Ha ez az e-mail létezik, küldött egy visszaállító link.';
 
   @override
   String get genericBack => 'Vissza!';
@@ -815,7 +855,8 @@ class AppLocalizationsHu extends AppLocalizations {
   String get homeMenuReportDefects => 'Report Defects';
 
   @override
-  String get homeErrorNoRoutesReportDefects => 'No routes available to report defects';
+  String get homeErrorNoRoutesReportDefects =>
+      'No routes available to report defects';
 
   @override
   String get homeNoRoutes => 'Nem áll rendelkezésre útvonalak';
@@ -833,10 +874,12 @@ class AppLocalizationsHu extends AppLocalizations {
   String get homeTitle => 'Otthon';
 
   @override
-  String get homeVehicleOutOfServiceDefault => 'A jármű jelenleg KITALÁSÁGASZT.';
+  String get homeVehicleOutOfServiceDefault =>
+      'A jármű jelenleg KITALÁSÁGASZT.';
 
   @override
-  String get homeVehicleReady => 'A jármű kész és biztonságos üzemeltetésre ellenőrizve.';
+  String get homeVehicleReady =>
+      'A jármű kész és biztonságos üzemeltetésre ellenőrizve.';
 
   @override
   String get languageTitle => 'Nyelv';
@@ -854,10 +897,12 @@ class AppLocalizationsHu extends AppLocalizations {
   String get loginErrorEnterUsername => 'Kérjük, adja be a felhasználónevét';
 
   @override
-  String get loginErrorFailed => 'Nem sikerült bejelentkezni, kérem, próbáld meg újra.';
+  String get loginErrorFailed =>
+      'Nem sikerült bejelentkezni, kérem, próbáld meg újra.';
 
   @override
-  String get loginErrorInvalidEmailOrPhone => 'Kérjük, adja be egy érvényes e-mail-t vagy telefonszámot';
+  String get loginErrorInvalidEmailOrPhone =>
+      'Kérjük, adja be egy érvényes e-mail-t vagy telefonszámot';
 
   @override
   String get loginForgotPassword => 'Elfelejtetted a jelszót?';
@@ -881,7 +926,8 @@ class AppLocalizationsHu extends AppLocalizations {
   String get mapNo => 'Nem, nem.';
 
   @override
-  String get mapReconnectMessage => 'A helymeghatározás rendszeresen nem működik, kérjük, ellenőrizze az internetet.';
+  String get mapReconnectMessage =>
+      'A helymeghatározás rendszeresen nem működik, kérjük, ellenőrizze az internetet.';
 
   @override
   String get mapReconnectTitle => 'A nyomkövető';
@@ -919,7 +965,8 @@ class AppLocalizationsHu extends AppLocalizations {
   String get stopsDefaultLabel => 'Állj meg!';
 
   @override
-  String get stopsGenericError => 'Valami rosszul ment, kérlek próbáld meg újra.';
+  String get stopsGenericError =>
+      'Valami rosszul ment, kérlek próbáld meg újra.';
 
   @override
   String get stopsStatusComplete => 'teljes';
@@ -936,7 +983,8 @@ class AppLocalizationsHu extends AppLocalizations {
   String get stopsSubmittedSuccess => 'Sikeresen benyújtott';
 
   @override
-  String stopsSummary(Object done, Object selected, Object status, Object total) {
+  String stopsSummary(
+      Object done, Object selected, Object status, Object total) {
     return 'V1__/$total $status';
   }
 
@@ -964,7 +1012,8 @@ class AppLocalizationsHu extends AppLocalizations {
   String get tripConfirmTitle => 'A nyomkövető';
 
   @override
-  String get tripErrorLocationRequired => 'A utazás megkezdéséhez a helyszín engedélyének szükségessége van.';
+  String get tripErrorLocationRequired =>
+      'A utazás megkezdéséhez a helyszín engedélyének szükségessége van.';
 
   @override
   String get homeMenuPostCrashReporting => 'A baleset utáni jelentések';
@@ -994,7 +1043,8 @@ class AppLocalizationsHu extends AppLocalizations {
   String get crashLocationPickerTooltip => 'Biztosanítsd a helyszínt';
 
   @override
-  String get incidentDashboardDescription => 'Válassza ki egy fellépést, hogy folytassa a balesetkezelést, vagy nézze meg a korábbi jelentéseket.';
+  String get incidentDashboardDescription =>
+      'Válassza ki egy fellépést, hogy folytassa a balesetkezelést, vagy nézze meg a korábbi jelentéseket.';
 
   @override
   String get incidentDashboardHeadline => 'A baleset utáni események jelentése';
@@ -1003,7 +1053,8 @@ class AppLocalizationsHu extends AppLocalizations {
   String get incidentDashboardLogNew => 'Újszámadás';
 
   @override
-  String get incidentDashboardLogNewSubtitle => 'Indítson egy új lépésről lépésre jelentést a balesetről';
+  String get incidentDashboardLogNewSubtitle =>
+      'Indítson egy új lépésről lépésre jelentést a balesetről';
 
   @override
   String get incidentDashboardTitle => 'A baleset utáni esemény';
@@ -1012,13 +1063,15 @@ class AppLocalizationsHu extends AppLocalizations {
   String get incidentDashboardViewHistory => 'Történet néző';
 
   @override
-  String get incidentDashboardViewHistorySubtitle => 'A korábbi balesetjelentések és állapot megtekintése';
+  String get incidentDashboardViewHistorySubtitle =>
+      'A korábbi balesetjelentések és állapot megtekintése';
 
   @override
   String get incidentDetailsAdminLetter => 'Admin levél';
 
   @override
-  String get incidentDetailsAlcoholCountdown => 'DOT Alkoholvizsgálat visszaszámolása (2 órás határidő)';
+  String get incidentDetailsAlcoholCountdown =>
+      'DOT Alkoholvizsgálat visszaszámolása (2 órás határidő)';
 
   @override
   String get incidentDetailsBranchId => 'Hálózat-szám';
@@ -1059,7 +1112,8 @@ class AppLocalizationsHu extends AppLocalizations {
   String get incidentDetailsDoeReport => 'A DOE jelentése';
 
   @override
-  String get incidentDetailsDoeReportTitle => 'Az állami adatszolgáltatási hatóság jelentése (elvéve)';
+  String get incidentDetailsDoeReportTitle =>
+      'Az állami adatszolgáltatási hatóság jelentése (elvéve)';
 
   @override
   String get incidentDetailsDriverNotes => 'A vezető jegyzetek:';
@@ -1068,7 +1122,8 @@ class AppLocalizationsHu extends AppLocalizations {
   String get incidentDetailsDriverUserId => 'A vezető felhasználói azonosítója';
 
   @override
-  String get incidentDetailsDrugCountdown => 'A DOT drogvizsgálat visszaszámolása (8 órás határidő)';
+  String get incidentDetailsDrugCountdown =>
+      'A DOT drogvizsgálat visszaszámolása (8 órás határidő)';
 
   @override
   String get incidentDetailsFatalityOccurred => 'Halálos események';
@@ -1079,7 +1134,8 @@ class AppLocalizationsHu extends AppLocalizations {
   }
 
   @override
-  String get incidentDetailsInjuriesMedTreatment => 'A gyógykezelést igénylő sérülések';
+  String get incidentDetailsInjuriesMedTreatment =>
+      'A gyógykezelést igénylő sérülések';
 
   @override
   String get incidentDetailsLawEnforcement => 'Törvényrendelő ügynökség';
@@ -1107,10 +1163,12 @@ class AppLocalizationsHu extends AppLocalizations {
   String get incidentDetailsNoMediaAttachments => 'Nincs fotó vagy videó.';
 
   @override
-  String get incidentDetailsNoStudentsOnboard => 'A baleset során nem volt jelölés a fedélzeten.';
+  String get incidentDetailsNoStudentsOnboard =>
+      'A baleset során nem volt jelölés a fedélzeten.';
 
   @override
-  String get incidentDetailsNotificationsDesc => 'Jelentési jelentéseket generáljon és mintákkal ellátott leveleket küldjön a körzeti felügyelőkre vagy a kormányzatnak.';
+  String get incidentDetailsNotificationsDesc =>
+      'Jelentési jelentéseket generáljon és mintákkal ellátott leveleket küldjön a körzeti felügyelőkre vagy a kormányzatnak.';
 
   @override
   String get incidentDetailsNotificationsTitle => 'Az átviteli értesítések';
@@ -1122,7 +1180,8 @@ class AppLocalizationsHu extends AppLocalizations {
   String get incidentDetailsPoliceReport => 'A rendőrségi jelentés száma';
 
   @override
-  String get incidentDetailsPrePopulatedLetter => 'Előre megtöltött átviteli levél:';
+  String get incidentDetailsPrePopulatedLetter =>
+      'Előre megtöltött átviteli levél:';
 
   @override
   String get incidentDetailsRegulatoryBasis => 'A szabályozási alap:';
@@ -1131,7 +1190,8 @@ class AppLocalizationsHu extends AppLocalizations {
   String get incidentDetailsRouteId => 'Útjáró azonosító';
 
   @override
-  String get incidentDetailsSchoolAdminTitle => 'Az iskolai adminisztrátor értesítése';
+  String get incidentDetailsSchoolAdminTitle =>
+      'Az iskolai adminisztrátor értesítése';
 
   @override
   String get incidentDetailsStatusPending => 'Várakozás';
@@ -1163,7 +1223,8 @@ class AppLocalizationsHu extends AppLocalizations {
   }
 
   @override
-  String get incidentDetailsTestingRequiredTitle => 'A nem-becsapás utáni tesztelés szükséges';
+  String get incidentDetailsTestingRequiredTitle =>
+      'A nem-becsapás utáni tesztelés szükséges';
 
   @override
   String incidentDetailsTimerStatus(Object status) {
@@ -1180,7 +1241,8 @@ class AppLocalizationsHu extends AppLocalizations {
   String get incidentDetailsYes => 'Igen.';
 
   @override
-  String get incidentHistoryEmpty => 'Nincs baleset napló a járműre vonatkozóan.';
+  String get incidentHistoryEmpty =>
+      'Nincs baleset napló a járműre vonatkozóan.';
 
   @override
   String incidentHistoryFailed(Object error) {
@@ -1188,7 +1250,8 @@ class AppLocalizationsHu extends AppLocalizations {
   }
 
   @override
-  String incidentHistoryItemSubtitle(Object busNumber, Object testingStatus, Object time) {
+  String incidentHistoryItemSubtitle(
+      Object busNumber, Object testingStatus, Object time) {
     return 'Idő: V0__ Bus: V1__ Testelés: V2__';
   }
 
@@ -1224,19 +1287,22 @@ class AppLocalizationsHu extends AppLocalizations {
   String get incidentIntakeCaptureScenePhoto => 'A helyszín fényképezés';
 
   @override
-  String get incidentIntakeCitationSubtitle => 'Egy mozgó közlekedési jogsértésről szóló idézetet adtak ki az iskolai busz sofőrnek?';
+  String get incidentIntakeCitationSubtitle =>
+      'Egy mozgó közlekedési jogsértésről szóló idézetet adtak ki az iskolai busz sofőrnek?';
 
   @override
   String get incidentIntakeCitationTitle => '- Kiadták a idézetet?';
 
   @override
-  String get incidentIntakeDateTimeLabel => 'A robbanás időpontja és időpontja *';
+  String get incidentIntakeDateTimeLabel =>
+      'A robbanás időpontja és időpontja *';
 
   @override
   String get incidentIntakeDotTestingNotRequired => 'A vizsgálat nem szükséges';
 
   @override
-  String get incidentIntakeDotTestingRequired => 'A vizsgálatot nem kell végezni';
+  String get incidentIntakeDotTestingRequired =>
+      'A vizsgálatot nem kell végezni';
 
   @override
   String incidentIntakeDriver(Object driverName) {
@@ -1244,7 +1310,8 @@ class AppLocalizationsHu extends AppLocalizations {
   }
 
   @override
-  String get incidentIntakeDriverNotesHint => 'Be kell írnia a ütközéshez kapcsolódó további jegyzeteket...';
+  String get incidentIntakeDriverNotesHint =>
+      'Be kell írnia a ütközéshez kapcsolódó további jegyzeteket...';
 
   @override
   String get incidentIntakeDriverNotesTitle => 'A sofőr baleseteirányzatok';
@@ -1255,10 +1322,12 @@ class AppLocalizationsHu extends AppLocalizations {
   }
 
   @override
-  String get incidentIntakeEvidenceTitle => 'Be kell csatolni a bizonyítékot (képek) *';
+  String get incidentIntakeEvidenceTitle =>
+      'Be kell csatolni a bizonyítékot (képek) *';
 
   @override
-  String get incidentIntakeFatalitySubtitle => 'Volt-e halálos áldozat a baleset következtében?';
+  String get incidentIntakeFatalitySubtitle =>
+      'Volt-e halálos áldozat a baleset következtében?';
 
   @override
   String get incidentIntakeFatalityTitle => 'Megtörtént a halál?';
@@ -1270,37 +1339,47 @@ class AppLocalizationsHu extends AppLocalizations {
   String get incidentIntakeHistoryTooltip => 'Történet néző';
 
   @override
-  String get incidentIntakeInjuriesSubtitle => 'Volt-e valaki, aki sérült a helyszínen, és azonnal orvosi ellátást igényelt?';
+  String get incidentIntakeInjuriesSubtitle =>
+      'Volt-e valaki, aki sérült a helyszínen, és azonnal orvosi ellátást igényelt?';
 
   @override
-  String get incidentIntakeInjuriesTitle => 'Megsérült, és orvosi kezelést igényel?';
+  String get incidentIntakeInjuriesTitle =>
+      'Megsérült, és orvosi kezelést igényel?';
 
   @override
-  String get incidentIntakeInjuryNotesError => 'A sérült diákok számára kötelező a sérülési jegyzőkönyv';
+  String get incidentIntakeInjuryNotesError =>
+      'A sérült diákok számára kötelező a sérülési jegyzőkönyv';
 
   @override
-  String get incidentIntakeInjuryNotesLabel => 'A sérülésekről szóló jegyzetek / részletek (követeljes) *';
+  String get incidentIntakeInjuryNotesLabel =>
+      'A sérülésekről szóló jegyzetek / részletek (követeljes) *';
 
   @override
   String get incidentIntakeInjurySeverityLabel => 'Sebesültség súlyossága *';
 
   @override
-  String get incidentIntakeLawEnforcementAgencyError => 'Kérem, lépjen be a bűnüldöző szervbe.';
+  String get incidentIntakeLawEnforcementAgencyError =>
+      'Kérem, lépjen be a bűnüldöző szervbe.';
 
   @override
-  String get incidentIntakeLawEnforcementAgencyLabel => 'A törvény végrehajtási hivatal (pl. az Állami Autópálya-őrök) *';
+  String get incidentIntakeLawEnforcementAgencyLabel =>
+      'A törvény végrehajtási hivatal (pl. az Állami Autópálya-őrök) *';
 
   @override
-  String get incidentIntakeLawEnforcementTitle => 'Törvényrendszék és rendőrség jelentése';
+  String get incidentIntakeLawEnforcementTitle =>
+      'Törvényrendszék és rendőrség jelentése';
 
   @override
-  String get incidentIntakeLocationDescError => 'Kérjük, írja be a helyszín leírását.';
+  String get incidentIntakeLocationDescError =>
+      'Kérjük, írja be a helyszín leírását.';
 
   @override
-  String get incidentIntakeLocationDescLabel => 'Helyezési leírás (pl. Market St & 5th Ave) *';
+  String get incidentIntakeLocationDescLabel =>
+      'Helyezési leírás (pl. Market St & 5th Ave) *';
 
   @override
-  String get incidentIntakeMedicalFacilityLabel => 'Orvosi létesítménybe szállították';
+  String get incidentIntakeMedicalFacilityLabel =>
+      'Orvosi létesítménybe szállították';
 
   @override
   String get incidentIntakeNoMatchingStudents => 'Nincs megfelelő diák.';
@@ -1309,10 +1388,12 @@ class AppLocalizationsHu extends AppLocalizations {
   String get incidentIntakeNoStudentsFound => 'Nem találtak diákokat.';
 
   @override
-  String get incidentIntakeNoStudentsOnboard => 'Kérem nyomja meg a NEXT-t, hogy folytassa.';
+  String get incidentIntakeNoStudentsOnboard =>
+      'Kérem nyomja meg a NEXT-t, hogy folytassa.';
 
   @override
-  String get incidentIntakeNoStudentsRoute => 'Nincs diák, aki felvett volna ezt a utat.';
+  String get incidentIntakeNoStudentsRoute =>
+      'Nincs diák, aki felvett volna ezt a utat.';
 
   @override
   String get incidentIntakeOfficerNameError => 'Kérem, adja be a tiszt nevét.';
@@ -1321,10 +1402,12 @@ class AppLocalizationsHu extends AppLocalizations {
   String get incidentIntakeOfficerNameLabel => 'Hivatalos neve *';
 
   @override
-  String get incidentIntakePoliceReportNumberError => 'Kérjük, adja be a rendőrségi jelentés számát.';
+  String get incidentIntakePoliceReportNumberError =>
+      'Kérjük, adja be a rendőrségi jelentés számát.';
 
   @override
-  String get incidentIntakePoliceReportNumberLabel => 'A rendőrségi jelentés száma *';
+  String get incidentIntakePoliceReportNumberLabel =>
+      'A rendőrségi jelentés száma *';
 
   @override
   String incidentIntakeRoute(Object routeName) {
@@ -1335,7 +1418,8 @@ class AppLocalizationsHu extends AppLocalizations {
   String get incidentIntakeRouteDriverInfo => 'Útjárási és sofőrinformáció';
 
   @override
-  String get incidentIntakeSearchInjuredHint => 'Keresd meg a sérült gyermeket...';
+  String get incidentIntakeSearchInjuredHint =>
+      'Keresd meg a sérült gyermeket...';
 
   @override
   String get incidentIntakeSearchStudentHint => 'Keresés diák...';
@@ -1373,7 +1457,8 @@ class AppLocalizationsHu extends AppLocalizations {
   String get incidentIntakeTitle => 'A baleset utáni bevitel';
 
   @override
-  String get incidentIntakeTowedSubtitle => 'Volt-e olyan jármű, amelyik sérülést kapott, ami miatt el kellett vonni a helyszínről?';
+  String get incidentIntakeTowedSubtitle =>
+      'Volt-e olyan jármű, amelyik sérülést kapott, ami miatt el kellett vonni a helyszínről?';
 
   @override
   String get incidentIntakeTowedTitle => '- A járművet?';
@@ -1390,7 +1475,8 @@ class AppLocalizationsHu extends AppLocalizations {
   String get dvirPreTripClose => 'Közel';
 
   @override
-  String get dvirPreTripDriverCommentsLabel => 'A vezető megjegyzései / megjegyzései (Felvételi)';
+  String get dvirPreTripDriverCommentsLabel =>
+      'A vezető megjegyzései / megjegyzései (Felvételi)';
 
   @override
   String get dvirPreTripNoComments => 'Nem tettek hozzá észrevételeket.';
@@ -1412,7 +1498,8 @@ class AppLocalizationsHu extends AppLocalizations {
   String get dvirPreTripSigMissing => 'A aláírás hiányzik.';
 
   @override
-  String get dvirPreTripSignDefectWarning => 'Kérjük, írja alá a korábbi hibák javítását ellenőriző jelzésre.';
+  String get dvirPreTripSignDefectWarning =>
+      'Kérjük, írja alá a korábbi hibák javítását ellenőriző jelzésre.';
 
   @override
   String get dvirPreTripStepSignOff => 'Írás aláírása';
@@ -1424,7 +1511,8 @@ class AppLocalizationsHu extends AppLocalizations {
   String get dvirPreTripStepVerify => 'Ellenőrizze';
 
   @override
-  String get dvirPreTripTapNext => 'Kérem, nyomja meg a NEXT-t, hogy folytassa.';
+  String get dvirPreTripTapNext =>
+      'Kérem, nyomja meg a NEXT-t, hogy folytassa.';
 
   @override
   String get dvirPreTripVehicleOutOfService => 'A jármű nem működik.';
@@ -1433,10 +1521,12 @@ class AppLocalizationsHu extends AppLocalizations {
   String get dvirPreTripVehicleReady => 'A jármű készen áll a szolgálatra';
 
   @override
-  String get dvirPreTripVerifiedRepairStatus => 'A javítás ellenőrzött állapotát:';
+  String get dvirPreTripVerifiedRepairStatus =>
+      'A javítás ellenőrzött állapotát:';
 
   @override
-  String get dvirPreTripVerifyCheckWarning => 'Kérjük, ellenőrizze, hogy minden bejelentett hiba megjavult-e, minden hiba mellett a dobozban feltüntetve.';
+  String get dvirPreTripVerifyCheckWarning =>
+      'Kérjük, ellenőrizze, hogy minden bejelentett hiba megjavult-e, minden hiba mellett a dobozban feltüntetve.';
 
   @override
   String get dvirPreTripYourComments => 'A megjegyzéseid:';
@@ -1445,7 +1535,8 @@ class AppLocalizationsHu extends AppLocalizations {
   String get countryPickerNoCountries => 'Nem találtak országokat';
 
   @override
-  String get countryPickerSearchHint => 'Keresd meg ország nevét, kódot vagy számjegy...';
+  String get countryPickerSearchHint =>
+      'Keresd meg ország nevét, kódot vagy számjegy...';
 
   @override
   String get countryPickerTitle => 'Válassza ki az országot';
@@ -1460,7 +1551,8 @@ class AppLocalizationsHu extends AppLocalizations {
   String get mapStartLocation => 'Indulóhelye';
 
   @override
-  String get stopsNoChangesToUndo => 'Nincs változtatás, amit vissza kell hozni.';
+  String get stopsNoChangesToUndo =>
+      'Nincs változtatás, amit vissza kell hozni.';
 
   @override
   String get stopsNoStopsAvailable => 'Nincs állomás.';
@@ -1469,7 +1561,8 @@ class AppLocalizationsHu extends AppLocalizations {
   String get depotArrivalDetectedTitle => 'Depot Arrival Detected';
 
   @override
-  String get depotArrivalDetectedMessage => 'The bus is parked at the depot. Would you like to end the trip and start the mandatory sleeping child safety check now?';
+  String get depotArrivalDetectedMessage =>
+      'The bus is parked at the depot. Would you like to end the trip and start the mandatory sleeping child safety check now?';
 
   @override
   String get depotArrivalEndTripAndStartCheck => 'End Trip & Start Check';
@@ -1478,19 +1571,24 @@ class AppLocalizationsHu extends AppLocalizations {
   String get childSafetyCheckTitle => 'Mandatory Child Safety Check';
 
   @override
-  String get childSafetyCheckTimeExpiredTitle => 'TIME EXPIRED - DISPATCH ALERTED';
+  String get childSafetyCheckTimeExpiredTitle =>
+      'TIME EXPIRED - DISPATCH ALERTED';
 
   @override
-  String get childSafetyCheckMandatoryPostRouteTitle => 'MANDATORY POST-ROUTE CHECK';
+  String get childSafetyCheckMandatoryPostRouteTitle =>
+      'MANDATORY POST-ROUTE CHECK';
 
   @override
-  String get childSafetyCheckTimeExpiredSubtitle => 'Submit rear inspection immediately to record compliance.';
+  String get childSafetyCheckTimeExpiredSubtitle =>
+      'Submit rear inspection immediately to record compliance.';
 
   @override
-  String get childSafetyCheckMandatoryPostRouteSubtitle => 'Walk down the center aisle to the rear. Inspect under all seats.';
+  String get childSafetyCheckMandatoryPostRouteSubtitle =>
+      'Walk down the center aisle to the rear. Inspect under all seats.';
 
   @override
-  String get childSafetyCheckTimeRemainingHeader => 'Time Remaining to Inspect Bus';
+  String get childSafetyCheckTimeRemainingHeader =>
+      'Time Remaining to Inspect Bus';
 
   @override
   String childSafetyCheckRouteLabel(String routeName) {
@@ -1501,16 +1599,20 @@ class AppLocalizationsHu extends AppLocalizations {
   String get childSafetyCheckInspectionChecklistTitle => 'Inspection Checklist';
 
   @override
-  String get childSafetyCheckStep1 => 'Turn off vehicle engine and secure parking brake.';
+  String get childSafetyCheckStep1 =>
+      'Turn off vehicle engine and secure parking brake.';
 
   @override
-  String get childSafetyCheckStep2 => 'Walk to the rear of the bus, looking under and between every seat.';
+  String get childSafetyCheckStep2 =>
+      'Walk to the rear of the bus, looking under and between every seat.';
 
   @override
-  String get childSafetyCheckStep3 => 'Verify no sleeping or unattended children remain.';
+  String get childSafetyCheckStep3 =>
+      'Verify no sleeping or unattended children remain.';
 
   @override
-  String get childSafetyCheckStep4 => 'Reach the back row and tap Confirm to capture rear GPS fix.';
+  String get childSafetyCheckStep4 =>
+      'Reach the back row and tap Confirm to capture rear GPS fix.';
 
   @override
   String get childSafetyCheckResultTitle => 'Child Inspection Result';
@@ -1522,37 +1624,47 @@ class AppLocalizationsHu extends AppLocalizations {
   String get childSafetyCheckChildFound => 'Child Found';
 
   @override
-  String get childSafetyCheckNumberOfChildrenFound => 'Number of Children Found: ';
+  String get childSafetyCheckNumberOfChildrenFound =>
+      'Number of Children Found: ';
 
   @override
-  String get childSafetyCheckChildDetailsLabel => 'Child details & seat location *';
+  String get childSafetyCheckChildDetailsLabel =>
+      'Child details & seat location *';
 
   @override
-  String get childSafetyCheckChildDetailsHint => 'e.g., Student found sleeping in Row 4 left seat. Safe and awake.';
+  String get childSafetyCheckChildDetailsHint =>
+      'e.g., Student found sleeping in Row 4 left seat. Safe and awake.';
 
   @override
-  String get childSafetyCheckCapturingGps => 'Capturing Rear GPS & Submitting...';
+  String get childSafetyCheckCapturingGps =>
+      'Capturing Rear GPS & Submitting...';
 
   @override
   String get childSafetyCheckConfirmButton => 'CONFIRM REAR INSPECTION';
 
   @override
-  String get childSafetyCheckSubmitReportButton => 'SUBMIT CHILD REPORT & REAR CHECK';
+  String get childSafetyCheckSubmitReportButton =>
+      'SUBMIT CHILD REPORT & REAR CHECK';
 
   @override
-  String get childSafetyCheckNotesRequiredWarning => 'Please enter notes describing the child location.';
+  String get childSafetyCheckNotesRequiredWarning =>
+      'Please enter notes describing the child location.';
 
   @override
-  String get childSafetyCheckSuccessMessage => 'Child Safety Check confirmed successfully. Rear GPS recorded.';
+  String get childSafetyCheckSuccessMessage =>
+      'Child Safety Check confirmed successfully. Rear GPS recorded.';
 
   @override
-  String get childSafetyCheckChildReportedDialogTitle => 'Child Reported on Bus';
+  String get childSafetyCheckChildReportedDialogTitle =>
+      'Child Reported on Bus';
 
   @override
-  String get childSafetyCheckChildReportedDialogBody => 'School dispatch and supervisors have been alerted immediately.\n\nPlease stay with the student and follow district emergency protocol. Do not leave the vehicle until authorized.';
+  String get childSafetyCheckChildReportedDialogBody =>
+      'School dispatch and supervisors have been alerted immediately.\n\nPlease stay with the student and follow district emergency protocol. Do not leave the vehicle until authorized.';
 
   @override
-  String get childSafetyCheckAcknowledgeProceedButton => 'Acknowledge & Proceed';
+  String get childSafetyCheckAcknowledgeProceedButton =>
+      'Acknowledge & Proceed';
 
   @override
   String get homeMenuChildSafetyCheck => 'Child Safety Check';
@@ -1561,7 +1673,8 @@ class AppLocalizationsHu extends AppLocalizations {
   String get childSafetyAwayWarningTitle => 'Away from Depot Location';
 
   @override
-  String get childSafetyAwayWarningBody => 'You are not at the depot location. Please go to the depot location and perform the Child Safety Check there.';
+  String get childSafetyAwayWarningBody =>
+      'You are not at the depot location. Please go to the depot location and perform the Child Safety Check there.';
 
   @override
   String get childSafetyOptionOk => 'OK';
@@ -1570,10 +1683,12 @@ class AppLocalizationsHu extends AppLocalizations {
   String get childSafetyOptionMarkHere => 'No, Mark Here Only';
 
   @override
-  String get childSafetyConfirmAwayTitle => 'Warning: Marking Away from Location';
+  String get childSafetyConfirmAwayTitle =>
+      'Warning: Marking Away from Location';
 
   @override
-  String get childSafetyConfirmAwayBody => 'You are about to mark the Child Safety Check away from the designated depot location. Are you sure you want to proceed?';
+  String get childSafetyConfirmAwayBody =>
+      'You are about to mark the Child Safety Check away from the designated depot location. Are you sure you want to proceed?';
 
   @override
   String get childSafetyOptionCancel => 'Cancel';

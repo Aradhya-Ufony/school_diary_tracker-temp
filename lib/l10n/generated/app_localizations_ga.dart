@@ -1,3 +1,5 @@
+// ignore: unused_import
+import 'package:intl/intl.dart' as intl;
 import 'app_localizations.dart';
 
 // ignore_for_file: type=lint
@@ -36,7 +38,8 @@ class AppLocalizationsGa extends AppLocalizations {
   }
 
   @override
-  String get childrenNoGuardians => 'Níl aon chaomhnóirí údaraithe ar an gcustaiméir ar an leanbh seo.';
+  String get childrenNoGuardians =>
+      'Níl aon chaomhnóirí údaraithe ar an gcustaiméir ar an leanbh seo.';
 
   @override
   String get childrenStatusDropped => 'Thit';
@@ -66,15 +69,18 @@ class AppLocalizationsGa extends AppLocalizations {
   String get drillChecklistEvacuated => 'Éiscithe';
 
   @override
-  String drillChecklistEvacuatedProgress(Object evacuatedCount, Object totalCount) {
+  String drillChecklistEvacuatedProgress(
+      Object evacuatedCount, Object totalCount) {
     return 'Éiscithe: $evacuatedCount/$totalCount';
   }
 
   @override
-  String get drillChecklistNoAbsentStudents => 'Ní bheidh aon mhic léinn absent.';
+  String get drillChecklistNoAbsentStudents =>
+      'Ní bheidh aon mhic léinn absent.';
 
   @override
-  String get drillChecklistNoStudentsOnBus => 'Ní raibh aon mhic léinn marcáilte ar an bus.';
+  String get drillChecklistNoStudentsOnBus =>
+      'Ní raibh aon mhic léinn marcáilte ar an bus.';
 
   @override
   String get drillChecklistNotOnBus => 'Ní ar an bPáirc';
@@ -104,22 +110,26 @@ class AppLocalizationsGa extends AppLocalizations {
   }
 
   @override
-  String get drillEvidenceConfirmMessage => 'An bhfuil tú cinnte gur mhaith leat an log drill a chur isteach?';
+  String get drillEvidenceConfirmMessage =>
+      'An bhfuil tú cinnte gur mhaith leat an log drill a chur isteach?';
 
   @override
   String get drillEvidenceConfirmSubmission => 'Deimhnigh an t-oibleagáid';
 
   @override
-  String get drillEvidenceDriverNotesHint => 'Déan cur síos ar an bhfeidhmiú drill, iompar an mac léinn, bealaí a úsáidtear chun teacht amach, agus aon eisceacht a fhaightear...';
+  String get drillEvidenceDriverNotesHint =>
+      'Déan cur síos ar an bhfeidhmiú drill, iompar an mac léinn, bealaí a úsáidtear chun teacht amach, agus aon eisceacht a fhaightear...';
 
   @override
-  String get drillEvidenceDriverNotesLabel => 'Nótaí tiománaí (Féaclóir 10 ar a laghad):';
+  String get drillEvidenceDriverNotesLabel =>
+      'Nótaí tiománaí (Féaclóir 10 ar a laghad):';
 
   @override
   String get drillEvidenceFailed => 'Fágadh an t-iarratas';
 
   @override
-  String get drillEvidenceMandatoryWarning => 'Tá sé de dhualgas ar a laghad 1 fianaise grianghraf nó físe a chur isteach le haghaidh drill.';
+  String get drillEvidenceMandatoryWarning =>
+      'Tá sé de dhualgas ar a laghad 1 fianaise grianghraf nó físe a chur isteach le haghaidh drill.';
 
   @override
   String get drillEvidenceRecordVideo => 'Video a thaifeadadh';
@@ -134,13 +144,15 @@ class AppLocalizationsGa extends AppLocalizations {
   String get drillEvidenceSubmitButton => 'SUBMIT DRILL LOG';
 
   @override
-  String get drillEvidenceSubmitting => 'Ag cur isteach ar an Clár Dhomhnaill...';
+  String get drillEvidenceSubmitting =>
+      'Ag cur isteach ar an Clár Dhomhnaill...';
 
   @override
   String get drillEvidenceSuccess => 'Is rathúil é an t-Uisce!';
 
   @override
-  String get drillEvidenceSuccessMessage => 'Tá an log drill evasion curtha suas go rathúil agus tá sé ag fanacht le cead.';
+  String get drillEvidenceSuccessMessage =>
+      'Tá an log drill evasion curtha suas go rathúil agus tá sé ag fanacht le cead.';
 
   @override
   String get drillEvidenceTakePhoto => 'Déan grianghraf';
@@ -149,7 +161,8 @@ class AppLocalizationsGa extends AppLocalizations {
   String get drillEvidenceTitle => 'Fianais Éileamh Éileamh Éileamh';
 
   @override
-  String get drillEvidenceUploading => 'Tairgeadh sonraí agus sonraí liosta seiceála';
+  String get drillEvidenceUploading =>
+      'Tairgeadh sonraí agus sonraí liosta seiceála';
 
   @override
   String drillRosterBus(Object busNumber) {
@@ -165,7 +178,8 @@ class AppLocalizationsGa extends AppLocalizations {
   String get drillRosterMarkAttendance => 'Fág freagra ar \'An Fhéile\'';
 
   @override
-  String get drillRosterNoStudents => 'Níl aon mhic léinn cláraithe ar an mbealach seo.';
+  String get drillRosterNoStudents =>
+      'Níl aon mhic léinn cláraithe ar an mbealach seo.';
 
   @override
   String drillRosterPresentCount(Object presentCount, Object totalCount) {
@@ -302,10 +316,12 @@ class AppLocalizationsGa extends AppLocalizations {
   String get drillTypeClassification => 'Roghnaigh aicme drill:';
 
   @override
-  String get drillTypeCustomHint => 'Cuir isteach cineál drill éicuachtála saincheaptha...';
+  String get drillTypeCustomHint =>
+      'Cuir isteach cineál drill éicuachtála saincheaptha...';
 
   @override
-  String get drillTypeInvalidState => 'Staidéar neamhbhailí feithicle nó bealach.';
+  String get drillTypeInvalidState =>
+      'Staidéar neamhbhailí feithicle nó bealach.';
 
   @override
   String get drillTypeNameBusFire => 'Tóg Bus';
@@ -314,7 +330,8 @@ class AppLocalizationsGa extends AppLocalizations {
   String get drillTypeNameDangerZone => 'Ceantar Dlí Dlí';
 
   @override
-  String get drillTypeNameDriverIncapacitation => 'In-ghníomhaíocht an tiománaí';
+  String get drillTypeNameDriverIncapacitation =>
+      'In-ghníomhaíocht an tiománaí';
 
   @override
   String get drillTypeNameEquipmentOrientation => 'Treoir ar Earraí';
@@ -358,7 +375,8 @@ class AppLocalizationsGa extends AppLocalizations {
   String get drillTypeTitle => 'Roghnaigh cineál drill';
 
   @override
-  String get drillTypeWarning => 'Déan cinnte go bhfuil an fheithicil páirceáilte go sábháilte sula dtosaíonn an fhorghníomhú.';
+  String get drillTypeWarning =>
+      'Déan cinnte go bhfuil an fheithicil páirceáilte go sábháilte sula dtosaíonn an fhorghníomhú.';
 
   @override
   String get drillsAssignedVehicle => 'Feithicil a Ainmnítear';
@@ -380,7 +398,8 @@ class AppLocalizationsGa extends AppLocalizations {
   }
 
   @override
-  String get drillsNoRoutesAvailable => 'Níl aon rótha ar fáil chun tús a chur le drill.';
+  String get drillsNoRoutesAvailable =>
+      'Níl aon rótha ar fáil chun tús a chur le drill.';
 
   @override
   String get drillsShowSummary => 'Taispeántas Tuarascáil';
@@ -400,7 +419,8 @@ class AppLocalizationsGa extends AppLocalizations {
   String get drillsVehicleOutOfService => 'Iarrta Ó Seirbhís';
 
   @override
-  String get drillsVehicleOutOfServiceMessage => 'Tá an fheithicil seo faoi láthair gan úsáid agus ní féidir é a úsáid le haghaidh drills.';
+  String get drillsVehicleOutOfServiceMessage =>
+      'Tá an fheithicil seo faoi láthair gan úsáid agus ní féidir é a úsáid le haghaidh drills.';
 
   @override
   String get driverDetailsCdlClassLabel => 'Cláas CDL';
@@ -493,7 +513,8 @@ class AppLocalizationsGa extends AppLocalizations {
   String get driverDetailsTitle => 'sonraí tiománaí';
 
   @override
-  String get dvirCategoryBusSafetySystems => 'Córais sábháilteachta ar leith do bhusanna';
+  String get dvirCategoryBusSafetySystems =>
+      'Córais sábháilteachta ar leith do bhusanna';
 
   @override
   String get dvirCategoryCouplingDevices => 'Feistí clutching';
@@ -514,7 +535,8 @@ class AppLocalizationsGa extends AppLocalizations {
   String get dvirCategoryParkingBrake => 'Brake páirceála';
 
   @override
-  String get dvirCategoryPassengerSeating => 'Suíocháin agus sriantaí paisinéirí';
+  String get dvirCategoryPassengerSeating =>
+      'Suíocháin agus sriantaí paisinéirí';
 
   @override
   String get dvirCategoryServiceBrakes => 'Briseadh Seirbhíse';
@@ -541,7 +563,8 @@ class AppLocalizationsGa extends AppLocalizations {
   String get dvirPostTripDefectButton => 'Deifig';
 
   @override
-  String get dvirPostTripDefectWithoutPhotoTitle => 'Deifte a thuairisciú gan grianghraf';
+  String get dvirPostTripDefectWithoutPhotoTitle =>
+      'Deifte a thuairisciú gan grianghraf';
 
   @override
   String dvirPostTripDefectWithoutPhotoWarning(Object zones) {
@@ -554,7 +577,8 @@ class AppLocalizationsGa extends AppLocalizations {
   }
 
   @override
-  String get dvirPostTripNotesDefectHint => 'Cuir isteach sonraí an imní sábháilteachta...';
+  String get dvirPostTripNotesDefectHint =>
+      'Cuir isteach sonraí an imní sábháilteachta...';
 
   @override
   String get dvirPostTripNotesLabel => 'Nótaí (MANDATORY ON DEFECT) & FOTÓ';
@@ -563,13 +587,15 @@ class AppLocalizationsGa extends AppLocalizations {
   String get dvirPostTripPhotoLabel => 'PHOTO (OPTIONAL)';
 
   @override
-  String get dvirPostTripNotesPassedHint => 'Roghnaigh DEFECT chun sonraí imní sábháilteachta a chur isteach...';
+  String get dvirPostTripNotesPassedHint =>
+      'Roghnaigh DEFECT chun sonraí imní sábháilteachta a chur isteach...';
 
   @override
   String get dvirPostTripOdometerHeader => 'Léigh Odometer Gníomhach';
 
   @override
-  String get dvirPostTripOdometerInstructions => 'Cuir isteach an léargas míleata díreach mar a thaispeántar ar phleanáil uirlisí bus:';
+  String get dvirPostTripOdometerInstructions =>
+      'Cuir isteach an léargas míleata díreach mar a thaispeántar ar phleanáil uirlisí bus:';
 
   @override
   String get dvirPostTripOdometerLabel => 'Odometer (Mile)';
@@ -578,7 +604,8 @@ class AppLocalizationsGa extends AppLocalizations {
   String get dvirPostTripOdometerTitle => 'RUN TIME METRIC VEHICLE';
 
   @override
-  String get dvirPostTripOdometerWarning => 'Cuir isteach an léargas ar an odometer sula leanfaidh tú.';
+  String get dvirPostTripOdometerWarning =>
+      'Cuir isteach an léargas ar an odometer sula leanfaidh tú.';
 
   @override
   String get dvirPostTripPassButton => 'Pas';
@@ -593,10 +620,12 @@ class AppLocalizationsGa extends AppLocalizations {
   String get dvirPostTripSignatureCaptured => 'Síniú glacadh.';
 
   @override
-  String get dvirPostTripSignatureCert => 'Deirim go bhfuil an tuarascáil seo ar an liosta seiceála dul timpeall an fheithicil curtha i gcrích i gcomhréir le rialacháin FMCSA 396.11.';
+  String get dvirPostTripSignatureCert =>
+      'Deirim go bhfuil an tuarascáil seo ar an liosta seiceála dul timpeall an fheithicil curtha i gcrích i gcomhréir le rialacháin FMCSA 396.11.';
 
   @override
-  String get dvirPostTripSignatureTitle => 'Déan cinnte go bhfuil sínithe tiománaí';
+  String get dvirPostTripSignatureTitle =>
+      'Déan cinnte go bhfuil sínithe tiománaí';
 
   @override
   String get dvirPostTripSubmitButton => 'TÚLÁIN TÚLÁIN';
@@ -615,10 +644,12 @@ class AppLocalizationsGa extends AppLocalizations {
   }
 
   @override
-  String get dvirPreTripAcknowledgmentText => 'Aithníonn mé go ndearna mé athbhreithniú ar an tuarascáil mícheart a cuireadh isteach go deireanach agus gur fhíor-chinnigh mé na ceartaithe (más ann) agus go bhfuil an bus sábháilte le húsáid.';
+  String get dvirPreTripAcknowledgmentText =>
+      'Aithníonn mé go ndearna mé athbhreithniú ar an tuarascáil mícheart a cuireadh isteach go deireanach agus gur fhíor-chinnigh mé na ceartaithe (más ann) agus go bhfuil an bus sábháilte le húsáid.';
 
   @override
-  String get dvirPreTripActiveMessage => 'Tá an fheithicil seo Active agus níl aon fhalais oscailte aige.';
+  String get dvirPreTripActiveMessage =>
+      'Tá an fheithicil seo Active agus níl aon fhalais oscailte aige.';
 
   @override
   String dvirPreTripActiveRoute(Object routeName) {
@@ -626,7 +657,8 @@ class AppLocalizationsGa extends AppLocalizations {
   }
 
   @override
-  String get dvirPreTripAttentionRequiredTitle => 'FHAFHAINTION: Deifigí D\'Eaghaidh';
+  String get dvirPreTripAttentionRequiredTitle =>
+      'FHAFHAINTION: Deifigí D\'Eaghaidh';
 
   @override
   String dvirPreTripBusNumber(Object busNumber) {
@@ -642,16 +674,20 @@ class AppLocalizationsGa extends AppLocalizations {
   }
 
   @override
-  String get dvirPreTripNoPriorDefects => 'Ní Taispeántar Deifteanna roimhe seo';
+  String get dvirPreTripNoPriorDefects =>
+      'Ní Taispeántar Deifteanna roimhe seo';
 
   @override
-  String get dvirPreTripNoPriorDefectsMessage => 'Tugadh an fheithicil seo ar an eolas go raibh sé glan sa scrúdú shiorclaíochta tar éis an turas roimhe seo.';
+  String get dvirPreTripNoPriorDefectsMessage =>
+      'Tugadh an fheithicil seo ar an eolas go raibh sé glan sa scrúdú shiorclaíochta tar éis an turas roimhe seo.';
 
   @override
-  String get dvirPreTripNoRepairsNeeded => 'Ní gá aon athchóiriú a dhéanamh ar mhaithe le oibriú sábháilte.';
+  String get dvirPreTripNoRepairsNeeded =>
+      'Ní gá aon athchóiriú a dhéanamh ar mhaithe le oibriú sábháilte.';
 
   @override
-  String get dvirPreTripOutOfServiceMessage => 'Tá an fheithicil seo as seirbhís le haghaidh athléiriú/fhuilint. Ní mór do shaothair an bhfiontraíochta fadhbanna sábháilteachta a réiteach sula n-áireofar.';
+  String get dvirPreTripOutOfServiceMessage =>
+      'Tá an fheithicil seo as seirbhís le haghaidh athléiriú/fhuilint. Ní mór do shaothair an bhfiontraíochta fadhbanna sábháilteachta a réiteach sula n-áireofar.';
 
   @override
   String get dvirPreTripOutofServiceButton => 'VEHICLE OFF SERVICE';
@@ -670,7 +706,8 @@ class AppLocalizationsGa extends AppLocalizations {
   String get dvirPreTripReportNewDefectsButton => 'Tuairisceáil MÁGHAINS';
 
   @override
-  String get dvirPreTripReportNewDefectsDisabled => 'Ní bheidh aon mhíchumas nua a thuairisciú le linn na hathchóiriúcháin.';
+  String get dvirPreTripReportNewDefectsDisabled =>
+      'Ní bheidh aon mhíchumas nua a thuairisciú le linn na hathchóiriúcháin.';
 
   @override
   String dvirPreTripResolutionStatus(Object status) {
@@ -731,7 +768,8 @@ class AppLocalizationsGa extends AppLocalizations {
   String get forgotPasswordSend => 'Cuir isteach';
 
   @override
-  String get forgotPasswordSuccess => 'Má tá an ríomhphost sin ann, tá nasc athshuite curtha ar aghaidh.';
+  String get forgotPasswordSuccess =>
+      'Má tá an ríomhphost sin ann, tá nasc athshuite curtha ar aghaidh.';
 
   @override
   String get genericBack => 'Cúlghairm';
@@ -781,7 +819,8 @@ class AppLocalizationsGa extends AppLocalizations {
   String get homeDispatchBlockedTitle => 'Tá an t-Iarracht faoi Chosc';
 
   @override
-  String get homeErrorNoRoutesPreTrip => 'Níl aon thuras ar fáil chun Pre-Trip a dhéanamh.';
+  String get homeErrorNoRoutesPreTrip =>
+      'Níl aon thuras ar fáil chun Pre-Trip a dhéanamh.';
 
   @override
   String homeFailedToStartTrip(Object error) {
@@ -815,13 +854,15 @@ class AppLocalizationsGa extends AppLocalizations {
   String get homeMenuReportDefects => 'Report Defects';
 
   @override
-  String get homeErrorNoRoutesReportDefects => 'No routes available to report defects';
+  String get homeErrorNoRoutesReportDefects =>
+      'No routes available to report defects';
 
   @override
   String get homeNoRoutes => 'Níl aon thuras ar fáil';
 
   @override
-  String get homeReviewVerifyPreTrip => 'Athbhreithniú & Déanacht a dhéanamh roimh an turas';
+  String get homeReviewVerifyPreTrip =>
+      'Athbhreithniú & Déanacht a dhéanamh roimh an turas';
 
   @override
   String get homeSearchHint => 'Rátaí cuardaigh';
@@ -833,10 +874,12 @@ class AppLocalizationsGa extends AppLocalizations {
   String get homeTitle => 'Teaghlach';
 
   @override
-  String get homeVehicleOutOfServiceDefault => 'Tá an fheithicil faoi láthair OUT_OF_SERVICE.';
+  String get homeVehicleOutOfServiceDefault =>
+      'Tá an fheithicil faoi láthair OUT_OF_SERVICE.';
 
   @override
-  String get homeVehicleReady => 'Tá an fheithicil réidh agus déantar é a fhíorú chun oibriú sábháilte.';
+  String get homeVehicleReady =>
+      'Tá an fheithicil réidh agus déantar é a fhíorú chun oibriú sábháilte.';
 
   @override
   String get languageTitle => 'Teanga';
@@ -845,7 +888,8 @@ class AppLocalizationsGa extends AppLocalizations {
   String get loginButton => 'Login';
 
   @override
-  String get loginEmailOrPhoneLabel => 'Seoladh ríomhphoist nó uimhir theileafóin';
+  String get loginEmailOrPhoneLabel =>
+      'Seoladh ríomhphoist nó uimhir theileafóin';
 
   @override
   String get loginErrorEnterPassword => 'Cuir isteach an pasfhocal';
@@ -857,7 +901,8 @@ class AppLocalizationsGa extends AppLocalizations {
   String get loginErrorFailed => 'Fágadh logáil isteach. Déan iarracht arís.';
 
   @override
-  String get loginErrorInvalidEmailOrPhone => 'Cuir isteach ríomhphost nó uimhir theileafóin bailí';
+  String get loginErrorInvalidEmailOrPhone =>
+      'Cuir isteach ríomhphost nó uimhir theileafóin bailí';
 
   @override
   String get loginForgotPassword => 'Ar dearmad an pasfhocal?';
@@ -869,7 +914,8 @@ class AppLocalizationsGa extends AppLocalizations {
   String get mapChildrenTooltip => 'Leanaí & cóireálaithe';
 
   @override
-  String get mapConfirmMessage => 'An bhfuil tú i ndáiríre ag iarraidh an turas a chríochnú?';
+  String get mapConfirmMessage =>
+      'An bhfuil tú i ndáiríre ag iarraidh an turas a chríochnú?';
 
   @override
   String get mapConfirmTitle => 'Cinntíonn';
@@ -881,7 +927,8 @@ class AppLocalizationsGa extends AppLocalizations {
   String get mapNo => 'Ní raibh.';
 
   @override
-  String get mapReconnectMessage => 'Freastal suíomh a chur ar aghaidh go minic, déan seiceáil ar do chuid idirlín.';
+  String get mapReconnectMessage =>
+      'Freastal suíomh a chur ar aghaidh go minic, déan seiceáil ar do chuid idirlín.';
 
   @override
   String get mapReconnectTitle => 'Rannpháirtí';
@@ -936,7 +983,8 @@ class AppLocalizationsGa extends AppLocalizations {
   String get stopsSubmittedSuccess => 'Cuir isteach go rathúil';
 
   @override
-  String stopsSummary(Object done, Object selected, Object status, Object total) {
+  String stopsSummary(
+      Object done, Object selected, Object status, Object total) {
     return '_$selected roghnaithe ___ $done/$total $status';
   }
 
@@ -964,7 +1012,8 @@ class AppLocalizationsGa extends AppLocalizations {
   String get tripConfirmTitle => 'Rannpháirtí';
 
   @override
-  String get tripErrorLocationRequired => 'Tá cead áitreabh riachtanach chun turas a thosú.';
+  String get tripErrorLocationRequired =>
+      'Tá cead áitreabh riachtanach chun turas a thosú.';
 
   @override
   String get homeMenuPostCrashReporting => 'Tuairiscí tar éis an bhrú';
@@ -985,7 +1034,8 @@ class AppLocalizationsGa extends AppLocalizations {
   }
 
   @override
-  String get crashLocationPickerSearchHint => 'Áit cuardaigh (m.sh. Sráid an mhargaidh)';
+  String get crashLocationPickerSearchHint =>
+      'Áit cuardaigh (m.sh. Sráid an mhargaidh)';
 
   @override
   String get crashLocationPickerTitle => 'Roghnaigh suíomh ar Chart';
@@ -994,16 +1044,19 @@ class AppLocalizationsGa extends AppLocalizations {
   String get crashLocationPickerTooltip => 'Comhlíonadh an áit';
 
   @override
-  String get incidentDashboardDescription => 'Roghnaigh gníomh chun dul ar aghaidh le bainistiú ionsaí nó féachaint ar thuairiscigh roimhe seo.';
+  String get incidentDashboardDescription =>
+      'Roghnaigh gníomh chun dul ar aghaidh le bainistiú ionsaí nó féachaint ar thuairiscigh roimhe seo.';
 
   @override
-  String get incidentDashboardHeadline => 'Tuairiscáil ar Ionsaithe tar éis an Crash';
+  String get incidentDashboardHeadline =>
+      'Tuairiscáil ar Ionsaithe tar éis an Crash';
 
   @override
   String get incidentDashboardLogNew => 'Log Crash Nua';
 
   @override
-  String get incidentDashboardLogNewSubtitle => 'Tosaíocht nua a thionscnamh céim ar chéim tuarascáil cogadh';
+  String get incidentDashboardLogNewSubtitle =>
+      'Tosaíocht nua a thionscnamh céim ar chéim tuarascáil cogadh';
 
   @override
   String get incidentDashboardTitle => 'Tuairisc tar éis an Crash';
@@ -1012,13 +1065,15 @@ class AppLocalizationsGa extends AppLocalizations {
   String get incidentDashboardViewHistory => 'Féach ar stair';
 
   @override
-  String get incidentDashboardViewHistorySubtitle => 'Féach ar thuairiscigh agus stádas an bhrú roimhe seo';
+  String get incidentDashboardViewHistorySubtitle =>
+      'Féach ar thuairiscigh agus stádas an bhrú roimhe seo';
 
   @override
   String get incidentDetailsAdminLetter => 'Litir an Rialtais';
 
   @override
-  String get incidentDetailsAlcoholCountdown => 'DOT Tástáil alcóil Countdown (2-Hour Limit)';
+  String get incidentDetailsAlcoholCountdown =>
+      'DOT Tástáil alcóil Countdown (2-Hour Limit)';
 
   @override
   String get incidentDetailsBranchId => 'Údaraithe na Roinne';
@@ -1032,7 +1087,8 @@ class AppLocalizationsGa extends AppLocalizations {
   }
 
   @override
-  String get incidentDetailsCitationIssued => 'Cithíocht a Eisiúint don Cheoltóir';
+  String get incidentDetailsCitationIssued =>
+      'Cithíocht a Eisiúint don Cheoltóir';
 
   @override
   String incidentDetailsCoordinates(Object lat, Object lng) {
@@ -1059,7 +1115,8 @@ class AppLocalizationsGa extends AppLocalizations {
   String get incidentDetailsDoeReport => 'Tuarascáil DOE';
 
   @override
-  String get incidentDetailsDoeReportTitle => 'Tuairiscíocht DOE Stáit (Fhaontach)';
+  String get incidentDetailsDoeReportTitle =>
+      'Tuairiscíocht DOE Stáit (Fhaontach)';
 
   @override
   String get incidentDetailsDriverNotes => 'Nótaí tiománaí:';
@@ -1068,7 +1125,8 @@ class AppLocalizationsGa extends AppLocalizations {
   String get incidentDetailsDriverUserId => 'Seoladh úsáideora tiománaí';
 
   @override
-  String get incidentDetailsDrugCountdown => 'Tuairiscí ar Thástáil Drugaigh DOT (8-Hr Limite)';
+  String get incidentDetailsDrugCountdown =>
+      'Tuairiscí ar Thástáil Drugaigh DOT (8-Hr Limite)';
 
   @override
   String get incidentDetailsFatalityOccurred => 'Tuairiscí Fatality';
@@ -1079,13 +1137,15 @@ class AppLocalizationsGa extends AppLocalizations {
   }
 
   @override
-  String get incidentDetailsInjuriesMedTreatment => 'Leáchainí a Éilíonn cóireáil leighis';
+  String get incidentDetailsInjuriesMedTreatment =>
+      'Leáchainí a Éilíonn cóireáil leighis';
 
   @override
   String get incidentDetailsLawEnforcement => 'Gníomhaireacht um Chosaint Dlí';
 
   @override
-  String get incidentDetailsLoadFailed => 'Ní raibh an t-eolas a chur i bhfeidhm.';
+  String get incidentDetailsLoadFailed =>
+      'Ní raibh an t-eolas a chur i bhfeidhm.';
 
   @override
   String incidentDetailsLocation(Object location) {
@@ -1093,7 +1153,8 @@ class AppLocalizationsGa extends AppLocalizations {
   }
 
   @override
-  String get incidentDetailsMediaAttachments => 'Fógraí a ghabhann leis an Meán';
+  String get incidentDetailsMediaAttachments =>
+      'Fógraí a ghabhann leis an Meán';
 
   @override
   String incidentDetailsMediaStatus(Object status) {
@@ -1104,13 +1165,16 @@ class AppLocalizationsGa extends AppLocalizations {
   String get incidentDetailsNo => 'Ní bheidh aon';
 
   @override
-  String get incidentDetailsNoMediaAttachments => 'Ní raibh grianghraif nó físeáin ceangailte.';
+  String get incidentDetailsNoMediaAttachments =>
+      'Ní raibh grianghraif nó físeáin ceangailte.';
 
   @override
-  String get incidentDetailsNoStudentsOnboard => 'Ní raibh aon mhic léinn marcáilte ar bord le linn an teagmhála.';
+  String get incidentDetailsNoStudentsOnboard =>
+      'Ní raibh aon mhic léinn marcáilte ar bord le linn an teagmhála.';
 
   @override
-  String get incidentDetailsNotificationsDesc => 'Túscríobh tuarascálacha fógraíochta agus seol ríomhphoist le haghaidh na n-earraí a sheoladh chuig maoirseach nó riarachán na ceantair.';
+  String get incidentDetailsNotificationsDesc =>
+      'Túscríobh tuarascálacha fógraíochta agus seol ríomhphoist le haghaidh na n-earraí a sheoladh chuig maoirseach nó riarachán na ceantair.';
 
   @override
   String get incidentDetailsNotificationsTitle => 'Fógraí tarchur';
@@ -1122,7 +1186,8 @@ class AppLocalizationsGa extends AppLocalizations {
   String get incidentDetailsPoliceReport => 'Número de Innéacs na Póilíní';
 
   @override
-  String get incidentDetailsPrePopulatedLetter => 'Cláir tarchuir réamh-dhlúite:';
+  String get incidentDetailsPrePopulatedLetter =>
+      'Cláir tarchuir réamh-dhlúite:';
 
   @override
   String get incidentDetailsRegulatoryBasis => 'Bunais rialála:';
@@ -1131,7 +1196,8 @@ class AppLocalizationsGa extends AppLocalizations {
   String get incidentDetailsRouteId => 'Tuairisc ar an mbealach';
 
   @override
-  String get incidentDetailsSchoolAdminTitle => 'Teachtaireacht do Riarthóirí Scoile';
+  String get incidentDetailsSchoolAdminTitle =>
+      'Teachtaireacht do Riarthóirí Scoile';
 
   @override
   String get incidentDetailsStatusPending => 'Ag fanacht';
@@ -1142,7 +1208,8 @@ class AppLocalizationsGa extends AppLocalizations {
   }
 
   @override
-  String get incidentDetailsStudentInjured => 'D\'éirigh le duine a bheith díobhálach';
+  String get incidentDetailsStudentInjured =>
+      'D\'éirigh le duine a bheith díobhálach';
 
   @override
   String get incidentDetailsStudentNoInjury => 'Ní raibh aon díobháil';
@@ -1180,7 +1247,8 @@ class AppLocalizationsGa extends AppLocalizations {
   String get incidentDetailsYes => 'Sea';
 
   @override
-  String get incidentHistoryEmpty => 'Níl aon taifid chláraithe ar an bhfeithicil seo.';
+  String get incidentHistoryEmpty =>
+      'Níl aon taifid chláraithe ar an bhfeithicil seo.';
 
   @override
   String incidentHistoryFailed(Object error) {
@@ -1188,7 +1256,8 @@ class AppLocalizationsGa extends AppLocalizations {
   }
 
   @override
-  String incidentHistoryItemSubtitle(Object busNumber, Object testingStatus, Object time) {
+  String incidentHistoryItemSubtitle(
+      Object busNumber, Object testingStatus, Object time) {
     return 'Am: V0__ Bus: V1__ Testing: V2__';
   }
 
@@ -1221,13 +1290,16 @@ class AppLocalizationsGa extends AppLocalizations {
   }
 
   @override
-  String get incidentIntakeCaptureScenePhoto => 'Scáthán an Ionsaithe a Chaitníomh';
+  String get incidentIntakeCaptureScenePhoto =>
+      'Scáthán an Ionsaithe a Chaitníomh';
 
   @override
-  String get incidentIntakeCitationSubtitle => 'An ndearnadh luaiteáil trasteorann iompair a thabhairt don tiománaí bus scoile?';
+  String get incidentIntakeCitationSubtitle =>
+      'An ndearnadh luaiteáil trasteorann iompair a thabhairt don tiománaí bus scoile?';
 
   @override
-  String get incidentIntakeCitationTitle => 'An bhfuil an t-aistriúchán a eisiúint?';
+  String get incidentIntakeCitationTitle =>
+      'An bhfuil an t-aistriúchán a eisiúint?';
 
   @override
   String get incidentIntakeDateTimeLabel => 'Crash Date & Time *';
@@ -1244,7 +1316,8 @@ class AppLocalizationsGa extends AppLocalizations {
   }
 
   @override
-  String get incidentIntakeDriverNotesHint => 'Cuir aon nótaí breise i dtaca leis an gcruinniú...';
+  String get incidentIntakeDriverNotesHint =>
+      'Cuir aon nótaí breise i dtaca leis an gcruinniú...';
 
   @override
   String get incidentIntakeDriverNotesTitle => 'Nótaí ar Ionsaí tiománaí';
@@ -1258,7 +1331,8 @@ class AppLocalizationsGa extends AppLocalizations {
   String get incidentIntakeEvidenceTitle => 'Cuir Fianais leis (Fothair) *';
 
   @override
-  String get incidentIntakeFatalitySubtitle => 'An tharla aon bás mar thoradh ar an tubaiste seo?';
+  String get incidentIntakeFatalitySubtitle =>
+      'An tharla aon bás mar thoradh ar an tubaiste seo?';
 
   @override
   String get incidentIntakeFatalityTitle => 'An tharla an Torthaí?';
@@ -1270,49 +1344,62 @@ class AppLocalizationsGa extends AppLocalizations {
   String get incidentIntakeHistoryTooltip => 'Féach ar stair';
 
   @override
-  String get incidentIntakeInjuriesSubtitle => 'An raibh aon duine a fuair díobháil corporal a bhí ag teastáil cóireáil láithreach ó shin an áit?';
+  String get incidentIntakeInjuriesSubtitle =>
+      'An raibh aon duine a fuair díobháil corporal a bhí ag teastáil cóireáil láithreach ó shin an áit?';
 
   @override
-  String get incidentIntakeInjuriesTitle => 'An bhfuil gá le cóireáil leighis le meáin?';
+  String get incidentIntakeInjuriesTitle =>
+      'An bhfuil gá le cóireáil leighis le meáin?';
 
   @override
-  String get incidentIntakeInjuryNotesError => 'Tá nótaí díobhála éigeantach do mhic léinn díobhálaithe';
+  String get incidentIntakeInjuryNotesError =>
+      'Tá nótaí díobhála éigeantach do mhic léinn díobhálaithe';
 
   @override
-  String get incidentIntakeInjuryNotesLabel => 'Nótaí / sonraí le haghaidh díobhála (Díreach) *';
+  String get incidentIntakeInjuryNotesLabel =>
+      'Nótaí / sonraí le haghaidh díobhála (Díreach) *';
 
   @override
   String get incidentIntakeInjurySeverityLabel => 'Tarraingthe an Leá *';
 
   @override
-  String get incidentIntakeLawEnforcementAgencyError => 'Cuir isteach ar ghníomhaireacht fhorfheidhmiúcháin an dlí';
+  String get incidentIntakeLawEnforcementAgencyError =>
+      'Cuir isteach ar ghníomhaireacht fhorfheidhmiúcháin an dlí';
 
   @override
-  String get incidentIntakeLawEnforcementAgencyLabel => 'Gníomhaireacht um Chosaint Dlí (m.sh. Patróil Stáit um Thráchtála) *';
+  String get incidentIntakeLawEnforcementAgencyLabel =>
+      'Gníomhaireacht um Chosaint Dlí (m.sh. Patróil Stáit um Thráchtála) *';
 
   @override
-  String get incidentIntakeLawEnforcementTitle => 'Tuarascáil an Chúirt Bhreithiúnais & Poilíní';
+  String get incidentIntakeLawEnforcementTitle =>
+      'Tuarascáil an Chúirt Bhreithiúnais & Poilíní';
 
   @override
   String get incidentIntakeLocationDescError => 'Cuir síos áit ar fad isteach';
 
   @override
-  String get incidentIntakeLocationDescLabel => 'Tuairisc suíomh (m.sh. Market St & 5th Ave) *';
+  String get incidentIntakeLocationDescLabel =>
+      'Tuairisc suíomh (m.sh. Market St & 5th Ave) *';
 
   @override
-  String get incidentIntakeMedicalFacilityLabel => 'Seoltar go dtí an t-údarás leighis';
+  String get incidentIntakeMedicalFacilityLabel =>
+      'Seoltar go dtí an t-údarás leighis';
 
   @override
-  String get incidentIntakeNoMatchingStudents => 'Ní bheidh aon mhic léinn comhoiriúnach.';
+  String get incidentIntakeNoMatchingStudents =>
+      'Ní bheidh aon mhic léinn comhoiriúnach.';
 
   @override
-  String get incidentIntakeNoStudentsFound => 'Ní raibh aon mhic léinn le fáil.';
+  String get incidentIntakeNoStudentsFound =>
+      'Ní raibh aon mhic léinn le fáil.';
 
   @override
-  String get incidentIntakeNoStudentsOnboard => 'Ní raibh aon mhic léinn ar bord.';
+  String get incidentIntakeNoStudentsOnboard =>
+      'Ní raibh aon mhic léinn ar bord.';
 
   @override
-  String get incidentIntakeNoStudentsRoute => 'Ní raibh aon mhic léinn cláraithe ar an mbealach seo.';
+  String get incidentIntakeNoStudentsRoute =>
+      'Ní raibh aon mhic léinn cláraithe ar an mbealach seo.';
 
   @override
   String get incidentIntakeOfficerNameError => 'Cuir isteach ainm an oifigeach';
@@ -1321,10 +1408,12 @@ class AppLocalizationsGa extends AppLocalizations {
   String get incidentIntakeOfficerNameLabel => 'Ainm an Oifigeach *';
 
   @override
-  String get incidentIntakePoliceReportNumberError => 'Cuir isteach uimhir tuairisceán póilíní';
+  String get incidentIntakePoliceReportNumberError =>
+      'Cuir isteach uimhir tuairisceán póilíní';
 
   @override
-  String get incidentIntakePoliceReportNumberLabel => 'Líon tuairisceán póilíní *';
+  String get incidentIntakePoliceReportNumberLabel =>
+      'Líon tuairisceán póilíní *';
 
   @override
   String incidentIntakeRoute(Object routeName) {
@@ -1359,7 +1448,8 @@ class AppLocalizationsGa extends AppLocalizations {
   String get incidentIntakeSeveritySevere => 'Dhéanamh tromchúiseach';
 
   @override
-  String get incidentIntakeSeverityTitle => 'Athruithe tromchúiseach na n-aistrigh';
+  String get incidentIntakeSeverityTitle =>
+      'Athruithe tromchúiseach na n-aistrigh';
 
   @override
   String incidentIntakeStudentId(Object id) {
@@ -1373,7 +1463,8 @@ class AppLocalizationsGa extends AppLocalizations {
   String get incidentIntakeTitle => 'Inntithe tar éis an t-oideas';
 
   @override
-  String get incidentIntakeTowedSubtitle => 'An bhfaigh aon fheithicil damáiste atá ag éirí in ann é a tharraingt ón áit na n-áiteanna?';
+  String get incidentIntakeTowedSubtitle =>
+      'An bhfaigh aon fheithicil damáiste atá ag éirí in ann é a tharraingt ón áit na n-áiteanna?';
 
   @override
   String get incidentIntakeTowedTitle => 'An bhfuil an feithicil tarraingthe?';
@@ -1390,7 +1481,8 @@ class AppLocalizationsGa extends AppLocalizations {
   String get dvirPreTripClose => 'DÓCHÓIR';
 
   @override
-  String get dvirPreTripDriverCommentsLabel => 'Nótaí / tuairimí tiománaí (Foin rogha)';
+  String get dvirPreTripDriverCommentsLabel =>
+      'Nótaí / tuairimí tiománaí (Foin rogha)';
 
   @override
   String get dvirPreTripNoComments => 'Ní cuireadh aon tuairimí leis.';
@@ -1412,7 +1504,8 @@ class AppLocalizationsGa extends AppLocalizations {
   String get dvirPreTripSigMissing => 'Tá síntiúr ar fáil.';
 
   @override
-  String get dvirPreTripSignDefectWarning => 'Déan seiceáil le do thoil chun dearadh a dhéanamh ar athchóiriú na n-éigeachtaí roimhe seo.';
+  String get dvirPreTripSignDefectWarning =>
+      'Déan seiceáil le do thoil chun dearadh a dhéanamh ar athchóiriú na n-éigeachtaí roimhe seo.';
 
   @override
   String get dvirPreTripStepSignOff => 'Cinntíocht';
@@ -1424,19 +1517,23 @@ class AppLocalizationsGa extends AppLocalizations {
   String get dvirPreTripStepVerify => 'Déan cinnte';
 
   @override
-  String get dvirPreTripTapNext => 'Tabhair faoi deara go bhfuil an t-ábhar seo ar fáil.';
+  String get dvirPreTripTapNext =>
+      'Tabhair faoi deara go bhfuil an t-ábhar seo ar fáil.';
 
   @override
   String get dvirPreTripVehicleOutOfService => 'Tá an fheithicil as seirbhís';
 
   @override
-  String get dvirPreTripVehicleReady => 'Tá an Véile réidh le haghaidh Seirbhíse';
+  String get dvirPreTripVehicleReady =>
+      'Tá an Véile réidh le haghaidh Seirbhíse';
 
   @override
-  String get dvirPreTripVerifiedRepairStatus => 'Staidéal um Cheartaíocht Cheannaithe:';
+  String get dvirPreTripVerifiedRepairStatus =>
+      'Staidéal um Cheartaíocht Cheannaithe:';
 
   @override
-  String get dvirPreTripVerifyCheckWarning => 'Déan cinnte go bhfuil gach fhalairt a thuairiscigh leagtha síos leagtha síos trí an chraobh taobh thiar de gach fhalairt a sheiceáil.';
+  String get dvirPreTripVerifyCheckWarning =>
+      'Déan cinnte go bhfuil gach fhalairt a thuairiscigh leagtha síos leagtha síos trí an chraobh taobh thiar de gach fhalairt a sheiceáil.';
 
   @override
   String get dvirPreTripYourComments => 'Do chuid tuairimí:';
@@ -1445,7 +1542,8 @@ class AppLocalizationsGa extends AppLocalizations {
   String get countryPickerNoCountries => 'Ní fhaightear aon thíortha';
 
   @override
-  String get countryPickerSearchHint => 'Cuardaigh de réir ainm tíre, cód, nó cód dial...';
+  String get countryPickerSearchHint =>
+      'Cuardaigh de réir ainm tíre, cód, nó cód dial...';
 
   @override
   String get countryPickerTitle => 'Roghnaigh tír';
@@ -1460,7 +1558,8 @@ class AppLocalizationsGa extends AppLocalizations {
   String get mapStartLocation => 'Start Location';
 
   @override
-  String get stopsNoChangesToUndo => 'Níl aon athruithe ar fáil chun a dhéanamh ar ais.';
+  String get stopsNoChangesToUndo =>
+      'Níl aon athruithe ar fáil chun a dhéanamh ar ais.';
 
   @override
   String get stopsNoStopsAvailable => 'Níl aon stad ar fáil.';
@@ -1469,7 +1568,8 @@ class AppLocalizationsGa extends AppLocalizations {
   String get depotArrivalDetectedTitle => 'Depot Arrival Detected';
 
   @override
-  String get depotArrivalDetectedMessage => 'The bus is parked at the depot. Would you like to end the trip and start the mandatory sleeping child safety check now?';
+  String get depotArrivalDetectedMessage =>
+      'The bus is parked at the depot. Would you like to end the trip and start the mandatory sleeping child safety check now?';
 
   @override
   String get depotArrivalEndTripAndStartCheck => 'End Trip & Start Check';
@@ -1478,19 +1578,24 @@ class AppLocalizationsGa extends AppLocalizations {
   String get childSafetyCheckTitle => 'Mandatory Child Safety Check';
 
   @override
-  String get childSafetyCheckTimeExpiredTitle => 'TIME EXPIRED - DISPATCH ALERTED';
+  String get childSafetyCheckTimeExpiredTitle =>
+      'TIME EXPIRED - DISPATCH ALERTED';
 
   @override
-  String get childSafetyCheckMandatoryPostRouteTitle => 'MANDATORY POST-ROUTE CHECK';
+  String get childSafetyCheckMandatoryPostRouteTitle =>
+      'MANDATORY POST-ROUTE CHECK';
 
   @override
-  String get childSafetyCheckTimeExpiredSubtitle => 'Submit rear inspection immediately to record compliance.';
+  String get childSafetyCheckTimeExpiredSubtitle =>
+      'Submit rear inspection immediately to record compliance.';
 
   @override
-  String get childSafetyCheckMandatoryPostRouteSubtitle => 'Walk down the center aisle to the rear. Inspect under all seats.';
+  String get childSafetyCheckMandatoryPostRouteSubtitle =>
+      'Walk down the center aisle to the rear. Inspect under all seats.';
 
   @override
-  String get childSafetyCheckTimeRemainingHeader => 'Time Remaining to Inspect Bus';
+  String get childSafetyCheckTimeRemainingHeader =>
+      'Time Remaining to Inspect Bus';
 
   @override
   String childSafetyCheckRouteLabel(String routeName) {
@@ -1501,16 +1606,20 @@ class AppLocalizationsGa extends AppLocalizations {
   String get childSafetyCheckInspectionChecklistTitle => 'Inspection Checklist';
 
   @override
-  String get childSafetyCheckStep1 => 'Turn off vehicle engine and secure parking brake.';
+  String get childSafetyCheckStep1 =>
+      'Turn off vehicle engine and secure parking brake.';
 
   @override
-  String get childSafetyCheckStep2 => 'Walk to the rear of the bus, looking under and between every seat.';
+  String get childSafetyCheckStep2 =>
+      'Walk to the rear of the bus, looking under and between every seat.';
 
   @override
-  String get childSafetyCheckStep3 => 'Verify no sleeping or unattended children remain.';
+  String get childSafetyCheckStep3 =>
+      'Verify no sleeping or unattended children remain.';
 
   @override
-  String get childSafetyCheckStep4 => 'Reach the back row and tap Confirm to capture rear GPS fix.';
+  String get childSafetyCheckStep4 =>
+      'Reach the back row and tap Confirm to capture rear GPS fix.';
 
   @override
   String get childSafetyCheckResultTitle => 'Child Inspection Result';
@@ -1522,37 +1631,47 @@ class AppLocalizationsGa extends AppLocalizations {
   String get childSafetyCheckChildFound => 'Child Found';
 
   @override
-  String get childSafetyCheckNumberOfChildrenFound => 'Number of Children Found: ';
+  String get childSafetyCheckNumberOfChildrenFound =>
+      'Number of Children Found: ';
 
   @override
-  String get childSafetyCheckChildDetailsLabel => 'Child details & seat location *';
+  String get childSafetyCheckChildDetailsLabel =>
+      'Child details & seat location *';
 
   @override
-  String get childSafetyCheckChildDetailsHint => 'e.g., Student found sleeping in Row 4 left seat. Safe and awake.';
+  String get childSafetyCheckChildDetailsHint =>
+      'e.g., Student found sleeping in Row 4 left seat. Safe and awake.';
 
   @override
-  String get childSafetyCheckCapturingGps => 'Capturing Rear GPS & Submitting...';
+  String get childSafetyCheckCapturingGps =>
+      'Capturing Rear GPS & Submitting...';
 
   @override
   String get childSafetyCheckConfirmButton => 'CONFIRM REAR INSPECTION';
 
   @override
-  String get childSafetyCheckSubmitReportButton => 'SUBMIT CHILD REPORT & REAR CHECK';
+  String get childSafetyCheckSubmitReportButton =>
+      'SUBMIT CHILD REPORT & REAR CHECK';
 
   @override
-  String get childSafetyCheckNotesRequiredWarning => 'Please enter notes describing the child location.';
+  String get childSafetyCheckNotesRequiredWarning =>
+      'Please enter notes describing the child location.';
 
   @override
-  String get childSafetyCheckSuccessMessage => 'Child Safety Check confirmed successfully. Rear GPS recorded.';
+  String get childSafetyCheckSuccessMessage =>
+      'Child Safety Check confirmed successfully. Rear GPS recorded.';
 
   @override
-  String get childSafetyCheckChildReportedDialogTitle => 'Child Reported on Bus';
+  String get childSafetyCheckChildReportedDialogTitle =>
+      'Child Reported on Bus';
 
   @override
-  String get childSafetyCheckChildReportedDialogBody => 'School dispatch and supervisors have been alerted immediately.\n\nPlease stay with the student and follow district emergency protocol. Do not leave the vehicle until authorized.';
+  String get childSafetyCheckChildReportedDialogBody =>
+      'School dispatch and supervisors have been alerted immediately.\n\nPlease stay with the student and follow district emergency protocol. Do not leave the vehicle until authorized.';
 
   @override
-  String get childSafetyCheckAcknowledgeProceedButton => 'Acknowledge & Proceed';
+  String get childSafetyCheckAcknowledgeProceedButton =>
+      'Acknowledge & Proceed';
 
   @override
   String get homeMenuChildSafetyCheck => 'Child Safety Check';
@@ -1561,7 +1680,8 @@ class AppLocalizationsGa extends AppLocalizations {
   String get childSafetyAwayWarningTitle => 'Away from Depot Location';
 
   @override
-  String get childSafetyAwayWarningBody => 'You are not at the depot location. Please go to the depot location and perform the Child Safety Check there.';
+  String get childSafetyAwayWarningBody =>
+      'You are not at the depot location. Please go to the depot location and perform the Child Safety Check there.';
 
   @override
   String get childSafetyOptionOk => 'OK';
@@ -1570,10 +1690,12 @@ class AppLocalizationsGa extends AppLocalizations {
   String get childSafetyOptionMarkHere => 'No, Mark Here Only';
 
   @override
-  String get childSafetyConfirmAwayTitle => 'Warning: Marking Away from Location';
+  String get childSafetyConfirmAwayTitle =>
+      'Warning: Marking Away from Location';
 
   @override
-  String get childSafetyConfirmAwayBody => 'You are about to mark the Child Safety Check away from the designated depot location. Are you sure you want to proceed?';
+  String get childSafetyConfirmAwayBody =>
+      'You are about to mark the Child Safety Check away from the designated depot location. Are you sure you want to proceed?';
 
   @override
   String get childSafetyOptionCancel => 'Cancel';

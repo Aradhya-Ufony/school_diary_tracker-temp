@@ -1,3 +1,5 @@
+// ignore: unused_import
+import 'package:intl/intl.dart' as intl;
 import 'app_localizations.dart';
 
 // ignore_for_file: type=lint
@@ -36,7 +38,8 @@ class AppLocalizationsMk extends AppLocalizations {
   }
 
   @override
-  String get childrenNoGuardians => 'Нема овластени огледали во досието за ова дете.';
+  String get childrenNoGuardians =>
+      'Нема овластени огледали во досието за ова дете.';
 
   @override
   String get childrenStatusDropped => 'Излезе';
@@ -66,15 +69,18 @@ class AppLocalizationsMk extends AppLocalizations {
   String get drillChecklistEvacuated => 'Евакуирани';
 
   @override
-  String drillChecklistEvacuatedProgress(Object evacuatedCount, Object totalCount) {
+  String drillChecklistEvacuatedProgress(
+      Object evacuatedCount, Object totalCount) {
     return 'Евакуирани: $evacuatedCount/$totalCount';
   }
 
   @override
-  String get drillChecklistNoAbsentStudents => 'Нема студенти кои не присуствуваат.';
+  String get drillChecklistNoAbsentStudents =>
+      'Нема студенти кои не присуствуваат.';
 
   @override
-  String get drillChecklistNoStudentsOnBus => 'Нема ученици означени во автобусот.';
+  String get drillChecklistNoStudentsOnBus =>
+      'Нема ученици означени во автобусот.';
 
   @override
   String get drillChecklistNotOnBus => 'Не на автобус';
@@ -104,22 +110,27 @@ class AppLocalizationsMk extends AppLocalizations {
   }
 
   @override
-  String get drillEvidenceConfirmMessage => 'Сигурен ли си дека сакаш да го подадеш овој дневник?';
+  String get drillEvidenceConfirmMessage =>
+      'Сигурен ли си дека сакаш да го подадеш овој дневник?';
 
   @override
-  String get drillEvidenceConfirmSubmission => 'Потврдете го податокот на вежбите';
+  String get drillEvidenceConfirmSubmission =>
+      'Потврдете го податокот на вежбите';
 
   @override
-  String get drillEvidenceDriverNotesHint => 'Опишете го извршувањето на вежбите, однесувањето на учениците, излезните патишта кои се користат, и сите забележени исклучоци...';
+  String get drillEvidenceDriverNotesHint =>
+      'Опишете го извршувањето на вежбите, однесувањето на учениците, излезните патишта кои се користат, и сите забележени исклучоци...';
 
   @override
-  String get drillEvidenceDriverNotesLabel => 'Ноти за возачот (минимум 10 знаци):';
+  String get drillEvidenceDriverNotesLabel =>
+      'Ноти за возачот (минимум 10 знаци):';
 
   @override
   String get drillEvidenceFailed => 'Не успеало да се поднесе';
 
   @override
-  String get drillEvidenceMandatoryWarning => 'Најмалку еден фото или видео доказ е задолжително за да се подаде вежба.';
+  String get drillEvidenceMandatoryWarning =>
+      'Најмалку еден фото или видео доказ е задолжително за да се подаде вежба.';
 
   @override
   String get drillEvidenceRecordVideo => 'Запишете видео';
@@ -140,7 +151,8 @@ class AppLocalizationsMk extends AppLocalizations {
   String get drillEvidenceSuccess => 'Подложноста успешна!';
 
   @override
-  String get drillEvidenceSuccessMessage => 'Евакуацијата е успешно објавена и се чека одобрение.';
+  String get drillEvidenceSuccessMessage =>
+      'Евакуацијата е успешно објавена и се чека одобрение.';
 
   @override
   String get drillEvidenceTakePhoto => 'Снимите фотографија';
@@ -149,7 +161,8 @@ class AppLocalizationsMk extends AppLocalizations {
   String get drillEvidenceTitle => 'Осилни докази за вежбање';
 
   @override
-  String get drillEvidenceUploading => 'Клучување на докази и податоци од контролната листа';
+  String get drillEvidenceUploading =>
+      'Клучување на докази и податоци од контролната листа';
 
   @override
   String drillRosterBus(Object busNumber) {
@@ -165,7 +178,8 @@ class AppLocalizationsMk extends AppLocalizations {
   String get drillRosterMarkAttendance => 'Присутството на Марко';
 
   @override
-  String get drillRosterNoStudents => 'Нема регистрирани студенти на оваа ruta.';
+  String get drillRosterNoStudents =>
+      'Нема регистрирани студенти на оваа ruta.';
 
   @override
   String drillRosterPresentCount(Object presentCount, Object totalCount) {
@@ -302,10 +316,12 @@ class AppLocalizationsMk extends AppLocalizations {
   String get drillTypeClassification => 'Изберете класификација на вежбањето:';
 
   @override
-  String get drillTypeCustomHint => 'Внесете тип на евакуација на евакуација...';
+  String get drillTypeCustomHint =>
+      'Внесете тип на евакуација на евакуација...';
 
   @override
-  String get drillTypeInvalidState => 'Неважни состојби на возилото или на патот.';
+  String get drillTypeInvalidState =>
+      'Неважни состојби на возилото или на патот.';
 
   @override
   String get drillTypeNameBusFire => 'Пожар во автобусот';
@@ -352,13 +368,15 @@ class AppLocalizationsMk extends AppLocalizations {
   String get drillTypeSelectRoute => 'Изберете маршрут:';
 
   @override
-  String get drillTypeSpecifyCustom => 'Посочете го описот на типот на вежбање:';
+  String get drillTypeSpecifyCustom =>
+      'Посочете го описот на типот на вежбање:';
 
   @override
   String get drillTypeTitle => 'Изберете тип на бурирање';
 
   @override
-  String get drillTypeWarning => 'Обезбедете се дека возилото е безбедно паркирано пред да започне извршувањето.';
+  String get drillTypeWarning =>
+      'Обезбедете се дека возилото е безбедно паркирано пред да започне извршувањето.';
 
   @override
   String get drillsAssignedVehicle => 'Превозно средство кое е доделено';
@@ -380,7 +398,8 @@ class AppLocalizationsMk extends AppLocalizations {
   }
 
   @override
-  String get drillsNoRoutesAvailable => 'Нема маршрути за започнување на вежба.';
+  String get drillsNoRoutesAvailable =>
+      'Нема маршрути за започнување на вежба.';
 
   @override
   String get drillsShowSummary => 'Покажете резюме';
@@ -400,7 +419,8 @@ class AppLocalizationsMk extends AppLocalizations {
   String get drillsVehicleOutOfService => 'Возобновено возило';
 
   @override
-  String get drillsVehicleOutOfServiceMessage => 'Овој автомобил во моментов е исклучен од употреба и не може да се користи за вежби.';
+  String get drillsVehicleOutOfServiceMessage =>
+      'Овој автомобил во моментов е исклучен од употреба и не може да се користи за вежби.';
 
   @override
   String get driverDetailsCdlClassLabel => 'Клас CDL';
@@ -487,13 +507,15 @@ class AppLocalizationsMk extends AppLocalizations {
   }
 
   @override
-  String get driverDetailsTapToView => 'Натискајте за да го видите DL документот';
+  String get driverDetailsTapToView =>
+      'Натискајте за да го видите DL документот';
 
   @override
   String get driverDetailsTitle => 'Деталите за возачот';
 
   @override
-  String get dvirCategoryBusSafetySystems => 'Системи за безбедност за автобусите';
+  String get dvirCategoryBusSafetySystems =>
+      'Системи за безбедност за автобусите';
 
   @override
   String get dvirCategoryCouplingDevices => 'Уреди за спојување';
@@ -505,7 +527,8 @@ class AppLocalizationsMk extends AppLocalizations {
   String get dvirCategoryHorn => 'Рог';
 
   @override
-  String get dvirCategoryLightingReflectors => 'Уреди за осветлување и рефлектори';
+  String get dvirCategoryLightingReflectors =>
+      'Уреди за осветлување и рефлектори';
 
   @override
   String get dvirCategoryMirrors => 'Огледала за задна визија';
@@ -541,7 +564,8 @@ class AppLocalizationsMk extends AppLocalizations {
   String get dvirPostTripDefectButton => 'Дефект';
 
   @override
-  String get dvirPostTripDefectWithoutPhotoTitle => 'Да се пријави дефект без фотографија';
+  String get dvirPostTripDefectWithoutPhotoTitle =>
+      'Да се пријави дефект без фотографија';
 
   @override
   String dvirPostTripDefectWithoutPhotoWarning(Object zones) {
@@ -563,13 +587,15 @@ class AppLocalizationsMk extends AppLocalizations {
   String get dvirPostTripPhotoLabel => 'PHOTO (OPTIONAL)';
 
   @override
-  String get dvirPostTripNotesPassedHint => 'Изберете DEFECT за да ги внесете деталите за безбедноста...';
+  String get dvirPostTripNotesPassedHint =>
+      'Изберете DEFECT за да ги внесете деталите за безбедноста...';
 
   @override
   String get dvirPostTripOdometerHeader => 'Тековна читање на одометар';
 
   @override
-  String get dvirPostTripOdometerInstructions => 'Внесете ја прочистување на километарскиот проток токму како што е прикажано на панелот на инструменти на автобусот:';
+  String get dvirPostTripOdometerInstructions =>
+      'Внесете ја прочистување на километарскиот проток токму како што е прикажано на панелот на инструменти на автобусот:';
 
   @override
   String get dvirPostTripOdometerLabel => 'Одометар (мили)';
@@ -578,7 +604,8 @@ class AppLocalizationsMk extends AppLocalizations {
   String get dvirPostTripOdometerTitle => 'Возењето на возилото';
 
   @override
-  String get dvirPostTripOdometerWarning => 'Ве молиме, влезете го читањето на одометрот пред да продолжите.';
+  String get dvirPostTripOdometerWarning =>
+      'Ве молиме, влезете го читањето на одометрот пред да продолжите.';
 
   @override
   String get dvirPostTripPassButton => 'ПОС';
@@ -593,7 +620,8 @@ class AppLocalizationsMk extends AppLocalizations {
   String get dvirPostTripSignatureCaptured => 'Подпис зафатена.';
 
   @override
-  String get dvirPostTripSignatureCert => 'Учествувам дека овој извештај за контролна листа за возило е завршен во согласност со FMCSA 396.11 правила.';
+  String get dvirPostTripSignatureCert =>
+      'Учествувам дека овој извештај за контролна листа за возило е завршен во согласност со FMCSA 396.11 правила.';
 
   @override
   String get dvirPostTripSignatureTitle => 'Проверка на потписот на возачот';
@@ -615,10 +643,12 @@ class AppLocalizationsMk extends AppLocalizations {
   }
 
   @override
-  String get dvirPreTripAcknowledgmentText => 'Признавам дека го прегледав последниот пријавен извештај за дефект и ги проверував поправките (ако има) и ја наведам дека автобусот е безбеден за работа.';
+  String get dvirPreTripAcknowledgmentText =>
+      'Признавам дека го прегледав последниот пријавен извештај за дефект и ги проверував поправките (ако има) и ја наведам дека автобусот е безбеден за работа.';
 
   @override
-  String get dvirPreTripActiveMessage => 'Овој автомобил е активен и нема отворени дефекти.';
+  String get dvirPreTripActiveMessage =>
+      'Овој автомобил е активен и нема отворени дефекти.';
 
   @override
   String dvirPreTripActiveRoute(Object routeName) {
@@ -626,7 +656,8 @@ class AppLocalizationsMk extends AppLocalizations {
   }
 
   @override
-  String get dvirPreTripAttentionRequiredTitle => 'ОБВОРНО СТАНЕ: Дефекти од претходниот ден';
+  String get dvirPreTripAttentionRequiredTitle =>
+      'ОБВОРНО СТАНЕ: Дефекти од претходниот ден';
 
   @override
   String dvirPreTripBusNumber(Object busNumber) {
@@ -642,16 +673,20 @@ class AppLocalizationsMk extends AppLocalizations {
   }
 
   @override
-  String get dvirPreTripNoPriorDefects => 'Не се регистрирани претходно неисправности';
+  String get dvirPreTripNoPriorDefects =>
+      'Не се регистрирани претходно неисправности';
 
   @override
-  String get dvirPreTripNoPriorDefectsMessage => 'Овој автомобил бил пријавен чист во претходната инспекција по сметата по патувањето.';
+  String get dvirPreTripNoPriorDefectsMessage =>
+      'Овој автомобил бил пријавен чист во претходната инспекција по сметата по патувањето.';
 
   @override
-  String get dvirPreTripNoRepairsNeeded => 'Нема потреба од поправки за безбедно работење.';
+  String get dvirPreTripNoRepairsNeeded =>
+      'Нема потреба од поправки за безбедно работење.';
 
   @override
-  String get dvirPreTripOutOfServiceMessage => 'Овој автомобил е исклучен од употреба за поправка/удржување.';
+  String get dvirPreTripOutOfServiceMessage =>
+      'Овој автомобил е исклучен од употреба за поправка/удржување.';
 
   @override
   String get dvirPreTripOutofServiceButton => 'Возора од употреба';
@@ -670,7 +705,8 @@ class AppLocalizationsMk extends AppLocalizations {
   String get dvirPreTripReportNewDefectsButton => 'Доклад за нови дефекти';
 
   @override
-  String get dvirPreTripReportNewDefectsDisabled => 'Сообќањето на нови дефекти е оневозможено за време на поправките.';
+  String get dvirPreTripReportNewDefectsDisabled =>
+      'Сообќањето на нови дефекти е оневозможено за време на поправките.';
 
   @override
   String dvirPreTripResolutionStatus(Object status) {
@@ -678,7 +714,8 @@ class AppLocalizationsMk extends AppLocalizations {
   }
 
   @override
-  String get dvirPreTripResolutionTitle => 'Резолуција на пот-администрацијата за транспорт';
+  String get dvirPreTripResolutionTitle =>
+      'Резолуција на пот-администрацијата за транспорт';
 
   @override
   String get dvirPreTripReturnToHomeButton => 'Вратете се дома';
@@ -731,7 +768,8 @@ class AppLocalizationsMk extends AppLocalizations {
   String get forgotPasswordSend => 'Пораќај';
 
   @override
-  String get forgotPasswordSuccess => 'Ако е-поштата постои, е испратена линк за рестартација.';
+  String get forgotPasswordSuccess =>
+      'Ако е-поштата постои, е испратена линк за рестартација.';
 
   @override
   String get genericBack => 'ВКРЕД';
@@ -781,7 +819,8 @@ class AppLocalizationsMk extends AppLocalizations {
   String get homeDispatchBlockedTitle => 'Известување блокирано';
 
   @override
-  String get homeErrorNoRoutesPreTrip => 'Нема достапни маршрути за пре- патување.';
+  String get homeErrorNoRoutesPreTrip =>
+      'Нема достапни маршрути за пре- патување.';
 
   @override
   String homeFailedToStartTrip(Object error) {
@@ -815,7 +854,8 @@ class AppLocalizationsMk extends AppLocalizations {
   String get homeMenuReportDefects => 'Report Defects';
 
   @override
-  String get homeErrorNoRoutesReportDefects => 'No routes available to report defects';
+  String get homeErrorNoRoutesReportDefects =>
+      'No routes available to report defects';
 
   @override
   String get homeNoRoutes => 'Нема достапни маршрути';
@@ -833,10 +873,12 @@ class AppLocalizationsMk extends AppLocalizations {
   String get homeTitle => 'Домот';
 
   @override
-  String get homeVehicleOutOfServiceDefault => 'Возењето на возилото е исклучено од сервисот.';
+  String get homeVehicleOutOfServiceDefault =>
+      'Возењето на возилото е исклучено од сервисот.';
 
   @override
-  String get homeVehicleReady => 'Возобновувањето на возилото е подготвено и проверено за безбедно работење.';
+  String get homeVehicleReady =>
+      'Возобновувањето на возилото е подготвено и проверено за безбедно работење.';
 
   @override
   String get languageTitle => 'Јазичка';
@@ -857,7 +899,8 @@ class AppLocalizationsMk extends AppLocalizations {
   String get loginErrorFailed => 'Пробовав повторно.';
 
   @override
-  String get loginErrorInvalidEmailOrPhone => 'Ве молиме внесете валиден имејл или телефонски број';
+  String get loginErrorInvalidEmailOrPhone =>
+      'Ве молиме внесете валиден имејл или телефонски број';
 
   @override
   String get loginForgotPassword => 'Заборави го лозинката?';
@@ -881,7 +924,8 @@ class AppLocalizationsMk extends AppLocalizations {
   String get mapNo => 'Не, не.';
 
   @override
-  String get mapReconnectMessage => 'Објавување на локацијата често не успева, ве молиме проверете ја вашата интернет.';
+  String get mapReconnectMessage =>
+      'Објавување на локацијата често не успева, ве молиме проверете ја вашата интернет.';
 
   @override
   String get mapReconnectTitle => 'Следувач';
@@ -936,7 +980,8 @@ class AppLocalizationsMk extends AppLocalizations {
   String get stopsSubmittedSuccess => 'Подадена успешно';
 
   @override
-  String stopsSummary(Object done, Object selected, Object status, Object total) {
+  String stopsSummary(
+      Object done, Object selected, Object status, Object total) {
     return '$selected избрани · $done/$total $status';
   }
 
@@ -964,7 +1009,8 @@ class AppLocalizationsMk extends AppLocalizations {
   String get tripConfirmTitle => 'Следувач';
 
   @override
-  String get tripErrorLocationRequired => 'За да започнете патување, е потребно дозвола за местоположба.';
+  String get tripErrorLocationRequired =>
+      'За да започнете патување, е потребно дозвола за местоположба.';
 
   @override
   String get homeMenuPostCrashReporting => 'Известување по несреќата';
@@ -985,7 +1031,8 @@ class AppLocalizationsMk extends AppLocalizations {
   }
 
   @override
-  String get crashLocationPickerSearchHint => 'Локација на пребарување (на пример, улица Маркет)';
+  String get crashLocationPickerSearchHint =>
+      'Локација на пребарување (на пример, улица Маркет)';
 
   @override
   String get crashLocationPickerTitle => 'Изберете локација на мапата';
@@ -994,7 +1041,8 @@ class AppLocalizationsMk extends AppLocalizations {
   String get crashLocationPickerTooltip => 'Потврдете место';
 
   @override
-  String get incidentDashboardDescription => 'Изберете акција за да продолжите со управување со инциденти или да ги видите претходните извештаи.';
+  String get incidentDashboardDescription =>
+      'Изберете акција за да продолжите со управување со инциденти или да ги видите претходните извештаи.';
 
   @override
   String get incidentDashboardHeadline => 'Сообќање за инциденти по несреќата';
@@ -1003,7 +1051,8 @@ class AppLocalizationsMk extends AppLocalizations {
   String get incidentDashboardLogNew => 'Регистрација Нов Крах';
 
   @override
-  String get incidentDashboardLogNewSubtitle => 'Почнете со нов извештај за несреќата чекор по чекор';
+  String get incidentDashboardLogNewSubtitle =>
+      'Почнете со нов извештај за несреќата чекор по чекор';
 
   @override
   String get incidentDashboardTitle => 'Случај по несреќата';
@@ -1012,13 +1061,15 @@ class AppLocalizationsMk extends AppLocalizations {
   String get incidentDashboardViewHistory => 'Погледнете Историја';
 
   @override
-  String get incidentDashboardViewHistorySubtitle => 'Прогледување на претходните извештаи за несреќа и статус';
+  String get incidentDashboardViewHistorySubtitle =>
+      'Прогледување на претходните извештаи за несреќа и статус';
 
   @override
   String get incidentDetailsAdminLetter => 'Писмо на администраторот';
 
   @override
-  String get incidentDetailsAlcoholCountdown => 'DOT Проверка на алкохолот (ограничување од 2 часа)';
+  String get incidentDetailsAlcoholCountdown =>
+      'DOT Проверка на алкохолот (ограничување од 2 часа)';
 
   @override
   String get incidentDetailsBranchId => 'Идентификација на подружјата';
@@ -1059,7 +1110,8 @@ class AppLocalizationsMk extends AppLocalizations {
   String get incidentDetailsDoeReport => 'Доклад на ДОЕ';
 
   @override
-  String get incidentDetailsDoeReportTitle => 'Доклад на државното ДОЕ (опционален)';
+  String get incidentDetailsDoeReportTitle =>
+      'Доклад на државното ДОЕ (опционален)';
 
   @override
   String get incidentDetailsDriverNotes => 'Ноти на возачот:';
@@ -1068,7 +1120,8 @@ class AppLocalizationsMk extends AppLocalizations {
   String get incidentDetailsDriverUserId => 'ИД на корисникот на возачот';
 
   @override
-  String get incidentDetailsDrugCountdown => 'Дот тест за дрога (ограничување од 8 часа)';
+  String get incidentDetailsDrugCountdown =>
+      'Дот тест за дрога (ограничување од 8 часа)';
 
   @override
   String get incidentDetailsFatalityOccurred => 'Случило се смртност';
@@ -1079,10 +1132,12 @@ class AppLocalizationsMk extends AppLocalizations {
   }
 
   @override
-  String get incidentDetailsInjuriesMedTreatment => 'Жртви кои бараат медицинско лекување';
+  String get incidentDetailsInjuriesMedTreatment =>
+      'Жртви кои бараат медицинско лекување';
 
   @override
-  String get incidentDetailsLawEnforcement => 'Агенција за спроведување на законот';
+  String get incidentDetailsLawEnforcement =>
+      'Агенција за спроведување на законот';
 
   @override
   String get incidentDetailsLoadFailed => 'Не успеа да ги зареди деталите.';
@@ -1107,10 +1162,12 @@ class AppLocalizationsMk extends AppLocalizations {
   String get incidentDetailsNoMediaAttachments => 'Нема фотографии или видеа.';
 
   @override
-  String get incidentDetailsNoStudentsOnboard => 'Никој ученик не бил означен на бордот за време на инцидентот.';
+  String get incidentDetailsNoStudentsOnboard =>
+      'Никој ученик не бил означен на бордот за време на инцидентот.';
 
   @override
-  String get incidentDetailsNotificationsDesc => 'Генерарајте известувачки извештаи и испратете шаблони писма до окружните надгледувачи или администрација.';
+  String get incidentDetailsNotificationsDesc =>
+      'Генерарајте известувачки извештаи и испратете шаблони писма до окружните надгледувачи или администрација.';
 
   @override
   String get incidentDetailsNotificationsTitle => 'Нотификации за пренос';
@@ -1122,7 +1179,8 @@ class AppLocalizationsMk extends AppLocalizations {
   String get incidentDetailsPoliceReport => 'Број на полицискиот извештај';
 
   @override
-  String get incidentDetailsPrePopulatedLetter => 'Презаполни препраќачки писмо:';
+  String get incidentDetailsPrePopulatedLetter =>
+      'Презаполни препраќачки писмо:';
 
   @override
   String get incidentDetailsRegulatoryBasis => 'Регулаторна основа:';
@@ -1131,7 +1189,8 @@ class AppLocalizationsMk extends AppLocalizations {
   String get incidentDetailsRouteId => 'Идентификација на патот';
 
   @override
-  String get incidentDetailsSchoolAdminTitle => 'Нотификација на администрацијата на училиштето';
+  String get incidentDetailsSchoolAdminTitle =>
+      'Нотификација на администрацијата на училиштето';
 
   @override
   String get incidentDetailsStatusPending => 'Во чекање';
@@ -1163,7 +1222,8 @@ class AppLocalizationsMk extends AppLocalizations {
   }
 
   @override
-  String get incidentDetailsTestingRequiredTitle => 'Не е потребно тестирање по несреќата';
+  String get incidentDetailsTestingRequiredTitle =>
+      'Не е потребно тестирање по несреќата';
 
   @override
   String incidentDetailsTimerStatus(Object status) {
@@ -1180,7 +1240,8 @@ class AppLocalizationsMk extends AppLocalizations {
   String get incidentDetailsYes => 'Да, да.';
 
   @override
-  String get incidentHistoryEmpty => 'Нема регистрирани регистри за инциденти за овој автомобил.';
+  String get incidentHistoryEmpty =>
+      'Нема регистрирани регистри за инциденти за овој автомобил.';
 
   @override
   String incidentHistoryFailed(Object error) {
@@ -1188,7 +1249,8 @@ class AppLocalizationsMk extends AppLocalizations {
   }
 
   @override
-  String incidentHistoryItemSubtitle(Object busNumber, Object testingStatus, Object time) {
+  String incidentHistoryItemSubtitle(
+      Object busNumber, Object testingStatus, Object time) {
     return 'Времето: Автобус: V1__';
   }
 
@@ -1221,10 +1283,12 @@ class AppLocalizationsMk extends AppLocalizations {
   }
 
   @override
-  String get incidentIntakeCaptureScenePhoto => 'Зафаќајте ја сцените на инцидентот';
+  String get incidentIntakeCaptureScenePhoto =>
+      'Зафаќајте ја сцените на инцидентот';
 
   @override
-  String get incidentIntakeCitationSubtitle => 'Дали е издадена пријава за сообраќајно прекршување на возачот на училишниот автобус?';
+  String get incidentIntakeCitationSubtitle =>
+      'Дали е издадена пријава за сообраќајно прекршување на возачот на училишниот автобус?';
 
   @override
   String get incidentIntakeCitationTitle => 'Издадени ли цитати?';
@@ -1244,7 +1308,8 @@ class AppLocalizationsMk extends AppLocalizations {
   }
 
   @override
-  String get incidentIntakeDriverNotesHint => 'Внесете дополнителни белешки во врска со судирната...';
+  String get incidentIntakeDriverNotesHint =>
+      'Внесете дополнителни белешки во врска со судирната...';
 
   @override
   String get incidentIntakeDriverNotesTitle => 'Ноти за инциденти со возачот';
@@ -1258,7 +1323,8 @@ class AppLocalizationsMk extends AppLocalizations {
   String get incidentIntakeEvidenceTitle => 'Приклучете докази (Фото) *';
 
   @override
-  String get incidentIntakeFatalitySubtitle => 'Дали се случиле смртни случаи како резултат на несреќата?';
+  String get incidentIntakeFatalitySubtitle =>
+      'Дали се случиле смртни случаи како резултат на несреќата?';
 
   @override
   String get incidentIntakeFatalityTitle => 'Дали се случило смртно?';
@@ -1270,37 +1336,47 @@ class AppLocalizationsMk extends AppLocalizations {
   String get incidentIntakeHistoryTooltip => 'Погледнете Историја';
 
   @override
-  String get incidentIntakeInjuriesSubtitle => 'Дали некој човек е повреден и е потребен од неотложна медицинска помош надвор од местото на несреќата?';
+  String get incidentIntakeInjuriesSubtitle =>
+      'Дали некој човек е повреден и е потребен од неотложна медицинска помош надвор од местото на несреќата?';
 
   @override
-  String get incidentIntakeInjuriesTitle => 'Дали повредите бараат медицинска помош?';
+  String get incidentIntakeInjuriesTitle =>
+      'Дали повредите бараат медицинска помош?';
 
   @override
-  String get incidentIntakeInjuryNotesError => 'За повредени студенти е задолжително да ги запишат нараните.';
+  String get incidentIntakeInjuryNotesError =>
+      'За повредени студенти е задолжително да ги запишат нараните.';
 
   @override
-  String get incidentIntakeInjuryNotesLabel => 'Забележки за повреда / Детални податоци (обврзани) *';
+  String get incidentIntakeInjuryNotesLabel =>
+      'Забележки за повреда / Детални податоци (обврзани) *';
 
   @override
   String get incidentIntakeInjurySeverityLabel => 'Тежест на повредата *';
 
   @override
-  String get incidentIntakeLawEnforcementAgencyError => 'Ве молам влезете во полициската служба.';
+  String get incidentIntakeLawEnforcementAgencyError =>
+      'Ве молам влезете во полициската служба.';
 
   @override
-  String get incidentIntakeLawEnforcementAgencyLabel => 'Агенција за спроведување на законот (на пример, Државна патрула за патишта) *';
+  String get incidentIntakeLawEnforcementAgencyLabel =>
+      'Агенција за спроведување на законот (на пример, Државна патрула за патишта) *';
 
   @override
-  String get incidentIntakeLawEnforcementTitle => 'Правно спроведување и полициски извештај';
+  String get incidentIntakeLawEnforcementTitle =>
+      'Правно спроведување и полициски извештај';
 
   @override
-  String get incidentIntakeLocationDescError => 'Ве молиме внесете опис на локацијата';
+  String get incidentIntakeLocationDescError =>
+      'Ве молиме внесете опис на локацијата';
 
   @override
-  String get incidentIntakeLocationDescLabel => 'Описание на локацијата (на пример, Market St & 5th Ave) *';
+  String get incidentIntakeLocationDescLabel =>
+      'Описание на локацијата (на пример, Market St & 5th Ave) *';
 
   @override
-  String get incidentIntakeMedicalFacilityLabel => 'Медицински објект пренесен во';
+  String get incidentIntakeMedicalFacilityLabel =>
+      'Медицински објект пренесен во';
 
   @override
   String get incidentIntakeNoMatchingStudents => 'Нема соодветни студенти.';
@@ -1309,22 +1385,27 @@ class AppLocalizationsMk extends AppLocalizations {
   String get incidentIntakeNoStudentsFound => 'Нема ученици пронајдени.';
 
   @override
-  String get incidentIntakeNoStudentsOnboard => 'Не смееме да ги имаме учениците.';
+  String get incidentIntakeNoStudentsOnboard =>
+      'Не смееме да ги имаме учениците.';
 
   @override
-  String get incidentIntakeNoStudentsRoute => 'Нема студенти регистрирани за оваа ruta.';
+  String get incidentIntakeNoStudentsRoute =>
+      'Нема студенти регистрирани за оваа ruta.';
 
   @override
-  String get incidentIntakeOfficerNameError => 'Ве молам внесете име на службеникот.';
+  String get incidentIntakeOfficerNameError =>
+      'Ве молам внесете име на службеникот.';
 
   @override
   String get incidentIntakeOfficerNameLabel => 'Име на службеникот *';
 
   @override
-  String get incidentIntakePoliceReportNumberError => 'Ве молам внесете број на полицискиот извештај.';
+  String get incidentIntakePoliceReportNumberError =>
+      'Ве молам внесете број на полицискиот извештај.';
 
   @override
-  String get incidentIntakePoliceReportNumberLabel => 'Полициски број на пријава *';
+  String get incidentIntakePoliceReportNumberLabel =>
+      'Полициски број на пријава *';
 
   @override
   String incidentIntakeRoute(Object routeName) {
@@ -1332,7 +1413,8 @@ class AppLocalizationsMk extends AppLocalizations {
   }
 
   @override
-  String get incidentIntakeRouteDriverInfo => 'Информација за маршрутот и возачот';
+  String get incidentIntakeRouteDriverInfo =>
+      'Информација за маршрутот и возачот';
 
   @override
   String get incidentIntakeSearchInjuredHint => 'Тргнете го раненото дете...';
@@ -1359,7 +1441,8 @@ class AppLocalizationsMk extends AppLocalizations {
   String get incidentIntakeSeveritySevere => 'Сериозни';
 
   @override
-  String get incidentIntakeSeverityTitle => 'Варијабилни на тежеста на несреќата';
+  String get incidentIntakeSeverityTitle =>
+      'Варијабилни на тежеста на несреќата';
 
   @override
   String incidentIntakeStudentId(Object id) {
@@ -1373,7 +1456,8 @@ class AppLocalizationsMk extends AppLocalizations {
   String get incidentIntakeTitle => 'Приема на храна по несреќата';
 
   @override
-  String get incidentIntakeTowedSubtitle => 'Дали било возило оштетено со цел да биде повлечено од местото на несреќата?';
+  String get incidentIntakeTowedSubtitle =>
+      'Дали било возило оштетено со цел да биде повлечено од местото на несреќата?';
 
   @override
   String get incidentIntakeTowedTitle => 'Возење на возилото?';
@@ -1390,7 +1474,8 @@ class AppLocalizationsMk extends AppLocalizations {
   String get dvirPreTripClose => 'БИДНО';
 
   @override
-  String get dvirPreTripDriverCommentsLabel => 'Коментари на возачот / примероци (неопционално)';
+  String get dvirPreTripDriverCommentsLabel =>
+      'Коментари на возачот / примероци (неопционално)';
 
   @override
   String get dvirPreTripNoComments => 'Нема коментари.';
@@ -1412,7 +1497,8 @@ class AppLocalizationsMk extends AppLocalizations {
   String get dvirPreTripSigMissing => 'Не е потпишан.';
 
   @override
-  String get dvirPreTripSignDefectWarning => 'Ве молам потпишете за потврда на поправка на претходните дефекти.';
+  String get dvirPreTripSignDefectWarning =>
+      'Ве молам потпишете за потврда на поправка на претходните дефекти.';
 
   @override
   String get dvirPreTripStepSignOff => 'Подпис';
@@ -1424,7 +1510,8 @@ class AppLocalizationsMk extends AppLocalizations {
   String get dvirPreTripStepVerify => 'Проверка';
 
   @override
-  String get dvirPreTripTapNext => 'Ве молам, кликнете на NEXT за да продолжите.';
+  String get dvirPreTripTapNext =>
+      'Ве молам, кликнете на NEXT за да продолжите.';
 
   @override
   String get dvirPreTripVehicleOutOfService => 'Возорот е исклучен.';
@@ -1436,7 +1523,8 @@ class AppLocalizationsMk extends AppLocalizations {
   String get dvirPreTripVerifiedRepairStatus => 'Проверен статус на поправка:';
 
   @override
-  String get dvirPreTripVerifyCheckWarning => 'Ве молиме проверете дали сите пријавени дефекти се поправени со означување на кутијата до секој дефект.';
+  String get dvirPreTripVerifyCheckWarning =>
+      'Ве молиме проверете дали сите пријавени дефекти се поправени со означување на кутијата до секој дефект.';
 
   @override
   String get dvirPreTripYourComments => 'Вашите коментари:';
@@ -1445,7 +1533,8 @@ class AppLocalizationsMk extends AppLocalizations {
   String get countryPickerNoCountries => 'Нема пронајдени земји';
 
   @override
-  String get countryPickerSearchHint => 'Трсене по име на земјата, код, или број...';
+  String get countryPickerSearchHint =>
+      'Трсене по име на земјата, код, или број...';
 
   @override
   String get countryPickerTitle => 'Изберете земја';
@@ -1469,7 +1558,8 @@ class AppLocalizationsMk extends AppLocalizations {
   String get depotArrivalDetectedTitle => 'Depot Arrival Detected';
 
   @override
-  String get depotArrivalDetectedMessage => 'The bus is parked at the depot. Would you like to end the trip and start the mandatory sleeping child safety check now?';
+  String get depotArrivalDetectedMessage =>
+      'The bus is parked at the depot. Would you like to end the trip and start the mandatory sleeping child safety check now?';
 
   @override
   String get depotArrivalEndTripAndStartCheck => 'End Trip & Start Check';
@@ -1478,19 +1568,24 @@ class AppLocalizationsMk extends AppLocalizations {
   String get childSafetyCheckTitle => 'Mandatory Child Safety Check';
 
   @override
-  String get childSafetyCheckTimeExpiredTitle => 'TIME EXPIRED - DISPATCH ALERTED';
+  String get childSafetyCheckTimeExpiredTitle =>
+      'TIME EXPIRED - DISPATCH ALERTED';
 
   @override
-  String get childSafetyCheckMandatoryPostRouteTitle => 'MANDATORY POST-ROUTE CHECK';
+  String get childSafetyCheckMandatoryPostRouteTitle =>
+      'MANDATORY POST-ROUTE CHECK';
 
   @override
-  String get childSafetyCheckTimeExpiredSubtitle => 'Submit rear inspection immediately to record compliance.';
+  String get childSafetyCheckTimeExpiredSubtitle =>
+      'Submit rear inspection immediately to record compliance.';
 
   @override
-  String get childSafetyCheckMandatoryPostRouteSubtitle => 'Walk down the center aisle to the rear. Inspect under all seats.';
+  String get childSafetyCheckMandatoryPostRouteSubtitle =>
+      'Walk down the center aisle to the rear. Inspect under all seats.';
 
   @override
-  String get childSafetyCheckTimeRemainingHeader => 'Time Remaining to Inspect Bus';
+  String get childSafetyCheckTimeRemainingHeader =>
+      'Time Remaining to Inspect Bus';
 
   @override
   String childSafetyCheckRouteLabel(String routeName) {
@@ -1501,16 +1596,20 @@ class AppLocalizationsMk extends AppLocalizations {
   String get childSafetyCheckInspectionChecklistTitle => 'Inspection Checklist';
 
   @override
-  String get childSafetyCheckStep1 => 'Turn off vehicle engine and secure parking brake.';
+  String get childSafetyCheckStep1 =>
+      'Turn off vehicle engine and secure parking brake.';
 
   @override
-  String get childSafetyCheckStep2 => 'Walk to the rear of the bus, looking under and between every seat.';
+  String get childSafetyCheckStep2 =>
+      'Walk to the rear of the bus, looking under and between every seat.';
 
   @override
-  String get childSafetyCheckStep3 => 'Verify no sleeping or unattended children remain.';
+  String get childSafetyCheckStep3 =>
+      'Verify no sleeping or unattended children remain.';
 
   @override
-  String get childSafetyCheckStep4 => 'Reach the back row and tap Confirm to capture rear GPS fix.';
+  String get childSafetyCheckStep4 =>
+      'Reach the back row and tap Confirm to capture rear GPS fix.';
 
   @override
   String get childSafetyCheckResultTitle => 'Child Inspection Result';
@@ -1522,37 +1621,47 @@ class AppLocalizationsMk extends AppLocalizations {
   String get childSafetyCheckChildFound => 'Child Found';
 
   @override
-  String get childSafetyCheckNumberOfChildrenFound => 'Number of Children Found: ';
+  String get childSafetyCheckNumberOfChildrenFound =>
+      'Number of Children Found: ';
 
   @override
-  String get childSafetyCheckChildDetailsLabel => 'Child details & seat location *';
+  String get childSafetyCheckChildDetailsLabel =>
+      'Child details & seat location *';
 
   @override
-  String get childSafetyCheckChildDetailsHint => 'e.g., Student found sleeping in Row 4 left seat. Safe and awake.';
+  String get childSafetyCheckChildDetailsHint =>
+      'e.g., Student found sleeping in Row 4 left seat. Safe and awake.';
 
   @override
-  String get childSafetyCheckCapturingGps => 'Capturing Rear GPS & Submitting...';
+  String get childSafetyCheckCapturingGps =>
+      'Capturing Rear GPS & Submitting...';
 
   @override
   String get childSafetyCheckConfirmButton => 'CONFIRM REAR INSPECTION';
 
   @override
-  String get childSafetyCheckSubmitReportButton => 'SUBMIT CHILD REPORT & REAR CHECK';
+  String get childSafetyCheckSubmitReportButton =>
+      'SUBMIT CHILD REPORT & REAR CHECK';
 
   @override
-  String get childSafetyCheckNotesRequiredWarning => 'Please enter notes describing the child location.';
+  String get childSafetyCheckNotesRequiredWarning =>
+      'Please enter notes describing the child location.';
 
   @override
-  String get childSafetyCheckSuccessMessage => 'Child Safety Check confirmed successfully. Rear GPS recorded.';
+  String get childSafetyCheckSuccessMessage =>
+      'Child Safety Check confirmed successfully. Rear GPS recorded.';
 
   @override
-  String get childSafetyCheckChildReportedDialogTitle => 'Child Reported on Bus';
+  String get childSafetyCheckChildReportedDialogTitle =>
+      'Child Reported on Bus';
 
   @override
-  String get childSafetyCheckChildReportedDialogBody => 'School dispatch and supervisors have been alerted immediately.\n\nPlease stay with the student and follow district emergency protocol. Do not leave the vehicle until authorized.';
+  String get childSafetyCheckChildReportedDialogBody =>
+      'School dispatch and supervisors have been alerted immediately.\n\nPlease stay with the student and follow district emergency protocol. Do not leave the vehicle until authorized.';
 
   @override
-  String get childSafetyCheckAcknowledgeProceedButton => 'Acknowledge & Proceed';
+  String get childSafetyCheckAcknowledgeProceedButton =>
+      'Acknowledge & Proceed';
 
   @override
   String get homeMenuChildSafetyCheck => 'Child Safety Check';
@@ -1561,7 +1670,8 @@ class AppLocalizationsMk extends AppLocalizations {
   String get childSafetyAwayWarningTitle => 'Away from Depot Location';
 
   @override
-  String get childSafetyAwayWarningBody => 'You are not at the depot location. Please go to the depot location and perform the Child Safety Check there.';
+  String get childSafetyAwayWarningBody =>
+      'You are not at the depot location. Please go to the depot location and perform the Child Safety Check there.';
 
   @override
   String get childSafetyOptionOk => 'OK';
@@ -1570,10 +1680,12 @@ class AppLocalizationsMk extends AppLocalizations {
   String get childSafetyOptionMarkHere => 'No, Mark Here Only';
 
   @override
-  String get childSafetyConfirmAwayTitle => 'Warning: Marking Away from Location';
+  String get childSafetyConfirmAwayTitle =>
+      'Warning: Marking Away from Location';
 
   @override
-  String get childSafetyConfirmAwayBody => 'You are about to mark the Child Safety Check away from the designated depot location. Are you sure you want to proceed?';
+  String get childSafetyConfirmAwayBody =>
+      'You are about to mark the Child Safety Check away from the designated depot location. Are you sure you want to proceed?';
 
   @override
   String get childSafetyOptionCancel => 'Cancel';

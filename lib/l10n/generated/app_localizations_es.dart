@@ -1,3 +1,5 @@
+// ignore: unused_import
+import 'package:intl/intl.dart' as intl;
 import 'app_localizations.dart';
 
 // ignore_for_file: type=lint
@@ -36,7 +38,8 @@ class AppLocalizationsEs extends AppLocalizations {
   }
 
   @override
-  String get childrenNoGuardians => 'No hay tutores autorizados registrados para este niño.';
+  String get childrenNoGuardians =>
+      'No hay tutores autorizados registrados para este niño.';
 
   @override
   String get childrenStatusDropped => 'Dejado';
@@ -66,7 +69,8 @@ class AppLocalizationsEs extends AppLocalizations {
   String get drillChecklistEvacuated => 'Evacuado';
 
   @override
-  String drillChecklistEvacuatedProgress(Object evacuatedCount, Object totalCount) {
+  String drillChecklistEvacuatedProgress(
+      Object evacuatedCount, Object totalCount) {
     return 'Evacuados: $evacuatedCount/$totalCount';
   }
 
@@ -74,7 +78,8 @@ class AppLocalizationsEs extends AppLocalizations {
   String get drillChecklistNoAbsentStudents => 'No hay estudiantes ausentes.';
 
   @override
-  String get drillChecklistNoStudentsOnBus => 'No hay estudiantes marcados en el autobús.';
+  String get drillChecklistNoStudentsOnBus =>
+      'No hay estudiantes marcados en el autobús.';
 
   @override
   String get drillChecklistNotOnBus => 'NO EN EL AUTOBÚS';
@@ -96,7 +101,8 @@ class AppLocalizationsEs extends AppLocalizations {
   }
 
   @override
-  String get drillChecklistTitle => 'Lista de verificación de simulacro de evacuación';
+  String get drillChecklistTitle =>
+      'Lista de verificación de simulacro de evacuación';
 
   @override
   String drillChecklistUnaccountedWarning(Object count) {
@@ -104,22 +110,26 @@ class AppLocalizationsEs extends AppLocalizations {
   }
 
   @override
-  String get drillEvidenceConfirmMessage => '¿Está seguro de que desea enviar este registro de simulacro? Esta acción no se puede deshacer.';
+  String get drillEvidenceConfirmMessage =>
+      '¿Está seguro de que desea enviar este registro de simulacro? Esta acción no se puede deshacer.';
 
   @override
   String get drillEvidenceConfirmSubmission => 'Confirmar envío del simulacro';
 
   @override
-  String get drillEvidenceDriverNotesHint => 'Describa la ejecución del simulacro, el comportamiento de los estudiantes, las rutas de salida utilizadas y cualquier excepción observada...';
+  String get drillEvidenceDriverNotesHint =>
+      'Describa la ejecución del simulacro, el comportamiento de los estudiantes, las rutas de salida utilizadas y cualquier excepción observada...';
 
   @override
-  String get drillEvidenceDriverNotesLabel => 'Notas del conductor (Mínimo 10 caracteres):';
+  String get drillEvidenceDriverNotesLabel =>
+      'Notas del conductor (Mínimo 10 caracteres):';
 
   @override
   String get drillEvidenceFailed => 'Envío fallido';
 
   @override
-  String get drillEvidenceMandatoryWarning => 'Es obligatorio adjuntar al menos 1 foto o video como evidencia para enviar el simulacro.';
+  String get drillEvidenceMandatoryWarning =>
+      'Es obligatorio adjuntar al menos 1 foto o video como evidencia para enviar el simulacro.';
 
   @override
   String get drillEvidenceRecordVideo => 'Grabar video';
@@ -140,7 +150,8 @@ class AppLocalizationsEs extends AppLocalizations {
   String get drillEvidenceSuccess => '¡Envío exitoso!';
 
   @override
-  String get drillEvidenceSuccessMessage => 'El registro del simulacro de evacuación se ha subido correctamente y está pendiente de aprobación.';
+  String get drillEvidenceSuccessMessage =>
+      'El registro del simulacro de evacuación se ha subido correctamente y está pendiente de aprobación.';
 
   @override
   String get drillEvidenceTakePhoto => 'Tomar foto';
@@ -149,7 +160,8 @@ class AppLocalizationsEs extends AppLocalizations {
   String get drillEvidenceTitle => 'Evidencia obligatoria del simulacro';
 
   @override
-  String get drillEvidenceUploading => 'Subiendo evidencia y datos de la lista de verificación';
+  String get drillEvidenceUploading =>
+      'Subiendo evidencia y datos de la lista de verificación';
 
   @override
   String drillRosterBus(Object busNumber) {
@@ -165,7 +177,8 @@ class AppLocalizationsEs extends AppLocalizations {
   String get drillRosterMarkAttendance => 'Marcar asistencia';
 
   @override
-  String get drillRosterNoStudents => 'No hay estudiantes registrados en esta ruta.';
+  String get drillRosterNoStudents =>
+      'No hay estudiantes registrados en esta ruta.';
 
   @override
   String drillRosterPresentCount(Object presentCount, Object totalCount) {
@@ -280,7 +293,8 @@ class AppLocalizationsEs extends AppLocalizations {
   String get drillSummaryStatus => 'Estado';
 
   @override
-  String get drillSummaryStudentLogTitle => 'Registro de evacuación de estudiantes';
+  String get drillSummaryStudentLogTitle =>
+      'Registro de evacuación de estudiantes';
 
   @override
   String drillSummaryTitle(Object id) {
@@ -302,7 +316,8 @@ class AppLocalizationsEs extends AppLocalizations {
   String get drillTypeClassification => 'Elija la clasificación del simulacro:';
 
   @override
-  String get drillTypeCustomHint => 'Ingrese un tipo de simulacro de evacuación personalizado...';
+  String get drillTypeCustomHint =>
+      'Ingrese un tipo de simulacro de evacuación personalizado...';
 
   @override
   String get drillTypeInvalidState => 'Estado de vehículo o ruta no válido.';
@@ -358,7 +373,8 @@ class AppLocalizationsEs extends AppLocalizations {
   String get drillTypeTitle => 'Seleccionar tipo de simulacro';
 
   @override
-  String get drillTypeWarning => 'Asegúrese de que el vehículo esté estacionado de manera segura antes de comenzar la ejecución.';
+  String get drillTypeWarning =>
+      'Asegúrese de que el vehículo esté estacionado de manera segura antes de comenzar la ejecución.';
 
   @override
   String get drillsAssignedVehicle => 'Vehículo asignado';
@@ -380,7 +396,8 @@ class AppLocalizationsEs extends AppLocalizations {
   }
 
   @override
-  String get drillsNoRoutesAvailable => 'No hay rutas disponibles para iniciar un simulacro.';
+  String get drillsNoRoutesAvailable =>
+      'No hay rutas disponibles para iniciar un simulacro.';
 
   @override
   String get drillsShowSummary => 'Mostrar resumen';
@@ -400,7 +417,8 @@ class AppLocalizationsEs extends AppLocalizations {
   String get drillsVehicleOutOfService => 'Vehículo fuera de servicio';
 
   @override
-  String get drillsVehicleOutOfServiceMessage => 'Este vehículo está actualmente fuera de servicio y no se puede utilizar para simulacros.';
+  String get drillsVehicleOutOfServiceMessage =>
+      'Este vehículo está actualmente fuera de servicio y no se puede utilizar para simulacros.';
 
   @override
   String get driverDetailsCdlClassLabel => 'Clase CDL';
@@ -493,7 +511,8 @@ class AppLocalizationsEs extends AppLocalizations {
   String get driverDetailsTitle => 'Detalles del conductor';
 
   @override
-  String get dvirCategoryBusSafetySystems => 'Sistemas de seguridad del autobús';
+  String get dvirCategoryBusSafetySystems =>
+      'Sistemas de seguridad del autobús';
 
   @override
   String get dvirCategoryCouplingDevices => 'Dispositivos de acoplamiento';
@@ -514,7 +533,8 @@ class AppLocalizationsEs extends AppLocalizations {
   String get dvirCategoryParkingBrake => 'Freno de mano';
 
   @override
-  String get dvirCategoryPassengerSeating => 'Asientos y retenciones para pasajeros';
+  String get dvirCategoryPassengerSeating =>
+      'Asientos y retenciones para pasajeros';
 
   @override
   String get dvirCategoryServiceBrakes => 'Frenos de servicio';
@@ -554,22 +574,26 @@ class AppLocalizationsEs extends AppLocalizations {
   }
 
   @override
-  String get dvirPostTripNotesDefectHint => 'Ingrese detalles del problema de seguridad...';
+  String get dvirPostTripNotesDefectHint =>
+      'Ingrese detalles del problema de seguridad...';
 
   @override
-  String get dvirPostTripNotesLabel => 'NOTAS (OBLIGATORIAS PARA DEFECTO) Y FOTO';
+  String get dvirPostTripNotesLabel =>
+      'NOTAS (OBLIGATORIAS PARA DEFECTO) Y FOTO';
 
   @override
   String get dvirPostTripPhotoLabel => 'PHOTO (OPTIONAL)';
 
   @override
-  String get dvirPostTripNotesPassedHint => 'Seleccione DEFECTO para ingresar los detalles del problema...';
+  String get dvirPostTripNotesPassedHint =>
+      'Seleccione DEFECTO para ingresar los detalles del problema...';
 
   @override
   String get dvirPostTripOdometerHeader => 'Lectura actual del odómetro';
 
   @override
-  String get dvirPostTripOdometerInstructions => 'Ingrese el kilometraje exactamente como se muestra en el panel de instrumentos:';
+  String get dvirPostTripOdometerInstructions =>
+      'Ingrese el kilometraje exactamente como se muestra en el panel de instrumentos:';
 
   @override
   String get dvirPostTripOdometerLabel => 'Odómetro (Millas/Km)';
@@ -578,7 +602,8 @@ class AppLocalizationsEs extends AppLocalizations {
   String get dvirPostTripOdometerTitle => 'MÉTRICA DE TIEMPO DE FUNCIONAMIENTO';
 
   @override
-  String get dvirPostTripOdometerWarning => 'Por favor, ingrese la lectura del odómetro antes de continuar.';
+  String get dvirPostTripOdometerWarning =>
+      'Por favor, ingrese la lectura del odómetro antes de continuar.';
 
   @override
   String get dvirPostTripPassButton => 'APROBADO';
@@ -593,10 +618,12 @@ class AppLocalizationsEs extends AppLocalizations {
   String get dvirPostTripSignatureCaptured => 'Firma capturada.';
 
   @override
-  String get dvirPostTripSignatureCert => 'Certifico que este informe de inspección del vehículo se ha completado en cumplimiento de las regulaciones FMCSA 396.11.';
+  String get dvirPostTripSignatureCert =>
+      'Certifico que este informe de inspección del vehículo se ha completado en cumplimiento de las regulaciones FMCSA 396.11.';
 
   @override
-  String get dvirPostTripSignatureTitle => 'Verificación de la firma del conductor';
+  String get dvirPostTripSignatureTitle =>
+      'Verificación de la firma del conductor';
 
   @override
   String get dvirPostTripSubmitButton => 'ENVIAR INSPECCIÓN';
@@ -615,10 +642,12 @@ class AppLocalizationsEs extends AppLocalizations {
   }
 
   @override
-  String get dvirPreTripAcknowledgmentText => 'Reconozco que he revisado el último informe de defectos enviado y he verificado las reparaciones (si las hubiera) y declaro que el autobús es seguro para operar.';
+  String get dvirPreTripAcknowledgmentText =>
+      'Reconozco que he revisado el último informe de defectos enviado y he verificado las reparaciones (si las hubiera) y declaro que el autobús es seguro para operar.';
 
   @override
-  String get dvirPreTripActiveMessage => 'Este vehículo está Activo y no tiene defectos abiertos. Ha sido verificado y es seguro para su operación.';
+  String get dvirPreTripActiveMessage =>
+      'Este vehículo está Activo y no tiene defectos abiertos. Ha sido verificado y es seguro para su operación.';
 
   @override
   String dvirPreTripActiveRoute(Object routeName) {
@@ -626,7 +655,8 @@ class AppLocalizationsEs extends AppLocalizations {
   }
 
   @override
-  String get dvirPreTripAttentionRequiredTitle => 'ATENCIÓN REQUERIDA: DEFECTOS PREVIOS REGISTRADOS';
+  String get dvirPreTripAttentionRequiredTitle =>
+      'ATENCIÓN REQUERIDA: DEFECTOS PREVIOS REGISTRADOS';
 
   @override
   String dvirPreTripBusNumber(Object busNumber) {
@@ -645,13 +675,16 @@ class AppLocalizationsEs extends AppLocalizations {
   String get dvirPreTripNoPriorDefects => 'Sin defectos previos registrados';
 
   @override
-  String get dvirPreTripNoPriorDefectsMessage => 'Este vehículo fue reportado sin defectos en la inspección del turno posterior al viaje anterior.';
+  String get dvirPreTripNoPriorDefectsMessage =>
+      'Este vehículo fue reportado sin defectos en la inspección del turno posterior al viaje anterior.';
 
   @override
-  String get dvirPreTripNoRepairsNeeded => 'No se requieren reparaciones para una operación segura.';
+  String get dvirPreTripNoRepairsNeeded =>
+      'No se requieren reparaciones para una operación segura.';
 
   @override
-  String get dvirPreTripOutOfServiceMessage => 'Este vehículo está Fuera de Servicio por reparaciones/mantenimiento. El personal del taller debe resolver los problemas de seguridad antes del despacho.';
+  String get dvirPreTripOutOfServiceMessage =>
+      'Este vehículo está Fuera de Servicio por reparaciones/mantenimiento. El personal del taller debe resolver los problemas de seguridad antes del despacho.';
 
   @override
   String get dvirPreTripOutofServiceButton => 'VEHÍCULO FUERA DE SERVICIO';
@@ -670,7 +703,8 @@ class AppLocalizationsEs extends AppLocalizations {
   String get dvirPreTripReportNewDefectsButton => 'REPORTAR NUEVOS DEFECTOS';
 
   @override
-  String get dvirPreTripReportNewDefectsDisabled => 'El reporte de nuevos defectos está deshabilitado durante las reparaciones.';
+  String get dvirPreTripReportNewDefectsDisabled =>
+      'El reporte de nuevos defectos está deshabilitado durante las reparaciones.';
 
   @override
   String dvirPreTripResolutionStatus(Object status) {
@@ -687,7 +721,8 @@ class AppLocalizationsEs extends AppLocalizations {
   String get dvirPreTripSignOffTitle => 'FIRMA PARA PROCEDER A LA INSPECCIÓN';
 
   @override
-  String get dvirPreTripSignedSuccess => 'Verificación firmada con éxito. Previo al viaje desbloqueado.';
+  String get dvirPreTripSignedSuccess =>
+      'Verificación firmada con éxito. Previo al viaje desbloqueado.';
 
   @override
   String get dvirPreTripSubmitVerificationButton => 'ENVIAR VERIFICACIÓN';
@@ -725,13 +760,15 @@ class AppLocalizationsEs extends AppLocalizations {
   String get forgotPasswordEmailLabel => 'Correo electrónico';
 
   @override
-  String get forgotPasswordInvalidEmail => 'Por favor, introduzca un correo válido';
+  String get forgotPasswordInvalidEmail =>
+      'Por favor, introduzca un correo válido';
 
   @override
   String get forgotPasswordSend => 'Enviar';
 
   @override
-  String get forgotPasswordSuccess => 'Si ese correo existe, se ha enviado un enlace de restablecimiento.';
+  String get forgotPasswordSuccess =>
+      'Si ese correo existe, se ha enviado un enlace de restablecimiento.';
 
   @override
   String get genericBack => 'ATRÁS';
@@ -781,7 +818,8 @@ class AppLocalizationsEs extends AppLocalizations {
   String get homeDispatchBlockedTitle => 'Despacho bloqueado';
 
   @override
-  String get homeErrorNoRoutesPreTrip => 'No hay rutas disponibles para realizar la inspección previa.';
+  String get homeErrorNoRoutesPreTrip =>
+      'No hay rutas disponibles para realizar la inspección previa.';
 
   @override
   String homeFailedToStartTrip(Object error) {
@@ -815,7 +853,8 @@ class AppLocalizationsEs extends AppLocalizations {
   String get homeMenuReportDefects => 'Report Defects';
 
   @override
-  String get homeErrorNoRoutesReportDefects => 'No routes available to report defects';
+  String get homeErrorNoRoutesReportDefects =>
+      'No routes available to report defects';
 
   @override
   String get homeNoRoutes => 'No hay rutas disponibles';
@@ -833,10 +872,12 @@ class AppLocalizationsEs extends AppLocalizations {
   String get homeTitle => 'Inicio';
 
   @override
-  String get homeVehicleOutOfServiceDefault => 'El vehículo está actualmente FUERA DE SERVICIO.';
+  String get homeVehicleOutOfServiceDefault =>
+      'El vehículo está actualmente FUERA DE SERVICIO.';
 
   @override
-  String get homeVehicleReady => 'El vehículo está listo y verificado para operar con seguridad.';
+  String get homeVehicleReady =>
+      'El vehículo está listo y verificado para operar con seguridad.';
 
   @override
   String get languageTitle => 'Idioma';
@@ -845,19 +886,23 @@ class AppLocalizationsEs extends AppLocalizations {
   String get loginButton => 'Iniciar sesión';
 
   @override
-  String get loginEmailOrPhoneLabel => 'Correo electrónico o número de teléfono';
+  String get loginEmailOrPhoneLabel =>
+      'Correo electrónico o número de teléfono';
 
   @override
   String get loginErrorEnterPassword => 'Por favor, introduzca la contraseña';
 
   @override
-  String get loginErrorEnterUsername => 'Por favor, introduzca el nombre de usuario';
+  String get loginErrorEnterUsername =>
+      'Por favor, introduzca el nombre de usuario';
 
   @override
-  String get loginErrorFailed => 'Inicio de sesión fallido. Por favor, inténtelo de nuevo.';
+  String get loginErrorFailed =>
+      'Inicio de sesión fallido. Por favor, inténtelo de nuevo.';
 
   @override
-  String get loginErrorInvalidEmailOrPhone => 'Por favor, introduzca un correo o número válido';
+  String get loginErrorInvalidEmailOrPhone =>
+      'Por favor, introduzca un correo o número válido';
 
   @override
   String get loginForgotPassword => '¿Olvidó su contraseña?';
@@ -881,7 +926,8 @@ class AppLocalizationsEs extends AppLocalizations {
   String get mapNo => 'No';
 
   @override
-  String get mapReconnectMessage => 'La actualización de la ubicación falla con frecuencia, verifique su internet.';
+  String get mapReconnectMessage =>
+      'La actualización de la ubicación falla con frecuencia, verifique su internet.';
 
   @override
   String get mapReconnectTitle => 'Rastreador';
@@ -919,7 +965,8 @@ class AppLocalizationsEs extends AppLocalizations {
   String get stopsDefaultLabel => 'Parada';
 
   @override
-  String get stopsGenericError => 'Algo salió mal. Por favor, inténtelo de nuevo.';
+  String get stopsGenericError =>
+      'Algo salió mal. Por favor, inténtelo de nuevo.';
 
   @override
   String get stopsStatusComplete => 'completo';
@@ -936,7 +983,8 @@ class AppLocalizationsEs extends AppLocalizations {
   String get stopsSubmittedSuccess => 'Enviado con éxito';
 
   @override
-  String stopsSummary(Object done, Object selected, Object status, Object total) {
+  String stopsSummary(
+      Object done, Object selected, Object status, Object total) {
     return '$selected seleccionados · $done/$total $status';
   }
 
@@ -964,7 +1012,8 @@ class AppLocalizationsEs extends AppLocalizations {
   String get tripConfirmTitle => 'Rastreador';
 
   @override
-  String get tripErrorLocationRequired => 'Se requiere permiso de ubicación para iniciar un viaje.';
+  String get tripErrorLocationRequired =>
+      'Se requiere permiso de ubicación para iniciar un viaje.';
 
   @override
   String get homeMenuPostCrashReporting => 'Reporte posterior a choque';
@@ -985,7 +1034,8 @@ class AppLocalizationsEs extends AppLocalizations {
   }
 
   @override
-  String get crashLocationPickerSearchHint => 'Buscar ubicación (ej. Calle Market)';
+  String get crashLocationPickerSearchHint =>
+      'Buscar ubicación (ej. Calle Market)';
 
   @override
   String get crashLocationPickerTitle => 'Seleccione ubicación en el mapa';
@@ -994,7 +1044,8 @@ class AppLocalizationsEs extends AppLocalizations {
   String get crashLocationPickerTooltip => 'Confirmar ubicación';
 
   @override
-  String get incidentDashboardDescription => 'Seleccione una acción para continuar con la gestión del incidente o ver reportes pasados.';
+  String get incidentDashboardDescription =>
+      'Seleccione una acción para continuar con la gestión del incidente o ver reportes pasados.';
 
   @override
   String get incidentDashboardHeadline => 'Reporte de incidentes por choque';
@@ -1003,7 +1054,8 @@ class AppLocalizationsEs extends AppLocalizations {
   String get incidentDashboardLogNew => 'Registrar nuevo choque';
 
   @override
-  String get incidentDashboardLogNewSubtitle => 'Iniciar un nuevo reporte paso a paso';
+  String get incidentDashboardLogNewSubtitle =>
+      'Iniciar un nuevo reporte paso a paso';
 
   @override
   String get incidentDashboardTitle => 'Incidente posterior a choque';
@@ -1012,13 +1064,15 @@ class AppLocalizationsEs extends AppLocalizations {
   String get incidentDashboardViewHistory => 'Ver historial';
 
   @override
-  String get incidentDashboardViewHistorySubtitle => 'Ver reportes y estados de choques anteriores';
+  String get incidentDashboardViewHistorySubtitle =>
+      'Ver reportes y estados de choques anteriores';
 
   @override
   String get incidentDetailsAdminLetter => 'Carta administrativa';
 
   @override
-  String get incidentDetailsAlcoholCountdown => 'Cuenta regresiva DOT alcohol (límite de 2 horas)';
+  String get incidentDetailsAlcoholCountdown =>
+      'Cuenta regresiva DOT alcohol (límite de 2 horas)';
 
   @override
   String get incidentDetailsBranchId => 'ID de sucursal';
@@ -1048,7 +1102,8 @@ class AppLocalizationsEs extends AppLocalizations {
   String get incidentDetailsCopyToClipboard => 'Copiar al portapapeles';
 
   @override
-  String get incidentDetailsCrashCitationInfo => 'Información de choque y citación';
+  String get incidentDetailsCrashCitationInfo =>
+      'Información de choque y citación';
 
   @override
   String incidentDetailsDateTime(Object dateTime) {
@@ -1059,7 +1114,8 @@ class AppLocalizationsEs extends AppLocalizations {
   String get incidentDetailsDoeReport => 'Reporte del DOE';
 
   @override
-  String get incidentDetailsDoeReportTitle => 'Reporte estatal del DOE (opcional)';
+  String get incidentDetailsDoeReportTitle =>
+      'Reporte estatal del DOE (opcional)';
 
   @override
   String get incidentDetailsDriverNotes => 'Notas del conductor:';
@@ -1068,7 +1124,8 @@ class AppLocalizationsEs extends AppLocalizations {
   String get incidentDetailsDriverUserId => 'ID de usuario del conductor';
 
   @override
-  String get incidentDetailsDrugCountdown => 'Cuenta regresiva DOT drogas (límite de 8 horas)';
+  String get incidentDetailsDrugCountdown =>
+      'Cuenta regresiva DOT drogas (límite de 8 horas)';
 
   @override
   String get incidentDetailsFatalityOccurred => 'Ocurrió fatalidad';
@@ -1079,7 +1136,8 @@ class AppLocalizationsEs extends AppLocalizations {
   }
 
   @override
-  String get incidentDetailsInjuriesMedTreatment => 'Lesiones que requieren tratamiento médico';
+  String get incidentDetailsInjuriesMedTreatment =>
+      'Lesiones que requieren tratamiento médico';
 
   @override
   String get incidentDetailsLawEnforcement => 'Agencia de orden público';
@@ -1104,16 +1162,20 @@ class AppLocalizationsEs extends AppLocalizations {
   String get incidentDetailsNo => 'No';
 
   @override
-  String get incidentDetailsNoMediaAttachments => 'No se adjuntaron fotos o videos.';
+  String get incidentDetailsNoMediaAttachments =>
+      'No se adjuntaron fotos o videos.';
 
   @override
-  String get incidentDetailsNoStudentsOnboard => 'No se marcaron estudiantes a bordo durante el incidente.';
+  String get incidentDetailsNoStudentsOnboard =>
+      'No se marcaron estudiantes a bordo durante el incidente.';
 
   @override
-  String get incidentDetailsNotificationsDesc => 'Generar reportes de notificación y enviar cartas a los supervisores del distrito o a la administración.';
+  String get incidentDetailsNotificationsDesc =>
+      'Generar reportes de notificación y enviar cartas a los supervisores del distrito o a la administración.';
 
   @override
-  String get incidentDetailsNotificationsTitle => 'Notificaciones de transmisión';
+  String get incidentDetailsNotificationsTitle =>
+      'Notificaciones de transmisión';
 
   @override
   String get incidentDetailsOfficer => 'Detalles del oficial';
@@ -1122,7 +1184,8 @@ class AppLocalizationsEs extends AppLocalizations {
   String get incidentDetailsPoliceReport => 'Número de reporte policial';
 
   @override
-  String get incidentDetailsPrePopulatedLetter => 'Carta de transmisión precargada:';
+  String get incidentDetailsPrePopulatedLetter =>
+      'Carta de transmisión precargada:';
 
   @override
   String get incidentDetailsRegulatoryBasis => 'Base regulatoria:';
@@ -1131,7 +1194,8 @@ class AppLocalizationsEs extends AppLocalizations {
   String get incidentDetailsRouteId => 'ID de ruta';
 
   @override
-  String get incidentDetailsSchoolAdminTitle => 'Notificación al administrador escolar';
+  String get incidentDetailsSchoolAdminTitle =>
+      'Notificación al administrador escolar';
 
   @override
   String get incidentDetailsStatusPending => 'Pendiente';
@@ -1163,7 +1227,8 @@ class AppLocalizationsEs extends AppLocalizations {
   }
 
   @override
-  String get incidentDetailsTestingRequiredTitle => 'Se requiere prueba DOT post-choque';
+  String get incidentDetailsTestingRequiredTitle =>
+      'Se requiere prueba DOT post-choque';
 
   @override
   String incidentDetailsTimerStatus(Object status) {
@@ -1180,7 +1245,8 @@ class AppLocalizationsEs extends AppLocalizations {
   String get incidentDetailsYes => 'Sí';
 
   @override
-  String get incidentHistoryEmpty => 'No hay registros de incidentes para este vehículo.';
+  String get incidentHistoryEmpty =>
+      'No hay registros de incidentes para este vehículo.';
 
   @override
   String incidentHistoryFailed(Object error) {
@@ -1188,7 +1254,8 @@ class AppLocalizationsEs extends AppLocalizations {
   }
 
   @override
-  String incidentHistoryItemSubtitle(Object busNumber, Object testingStatus, Object time) {
+  String incidentHistoryItemSubtitle(
+      Object busNumber, Object testingStatus, Object time) {
     return 'Hora: $time Autobús: $busNumber Pruebas: $testingStatus';
   }
 
@@ -1224,7 +1291,8 @@ class AppLocalizationsEs extends AppLocalizations {
   String get incidentIntakeCaptureScenePhoto => 'Capturar foto de la escena';
 
   @override
-  String get incidentIntakeCitationSubtitle => '¿Se emitió una citación por infracción de tráfico en movimiento al conductor?';
+  String get incidentIntakeCitationSubtitle =>
+      '¿Se emitió una citación por infracción de tráfico en movimiento al conductor?';
 
   @override
   String get incidentIntakeCitationTitle => '¿Citación emitida?';
@@ -1244,10 +1312,12 @@ class AppLocalizationsEs extends AppLocalizations {
   }
 
   @override
-  String get incidentIntakeDriverNotesHint => 'Ingrese notas adicionales sobre la colisión...';
+  String get incidentIntakeDriverNotesHint =>
+      'Ingrese notas adicionales sobre la colisión...';
 
   @override
-  String get incidentIntakeDriverNotesTitle => 'Notas del conductor sobre el incidente';
+  String get incidentIntakeDriverNotesTitle =>
+      'Notas del conductor sobre el incidente';
 
   @override
   String incidentIntakeErrorRoutePassengers(Object error) {
@@ -1258,7 +1328,8 @@ class AppLocalizationsEs extends AppLocalizations {
   String get incidentIntakeEvidenceTitle => 'Adjuntar evidencia (Fotos) *';
 
   @override
-  String get incidentIntakeFatalitySubtitle => '¿Ocurrió alguna fatalidad como resultado de este choque?';
+  String get incidentIntakeFatalitySubtitle =>
+      '¿Ocurrió alguna fatalidad como resultado de este choque?';
 
   @override
   String get incidentIntakeFatalityTitle => '¿Ocurrió una fatalidad?';
@@ -1270,61 +1341,77 @@ class AppLocalizationsEs extends AppLocalizations {
   String get incidentIntakeHistoryTooltip => 'Ver historial';
 
   @override
-  String get incidentIntakeInjuriesSubtitle => '¿Alguien sufrió una lesión física que requiere tratamiento médico inmediato fuera de la escena?';
+  String get incidentIntakeInjuriesSubtitle =>
+      '¿Alguien sufrió una lesión física que requiere tratamiento médico inmediato fuera de la escena?';
 
   @override
-  String get incidentIntakeInjuriesTitle => '¿Lesiones que requieren tratamiento médico?';
+  String get incidentIntakeInjuriesTitle =>
+      '¿Lesiones que requieren tratamiento médico?';
 
   @override
-  String get incidentIntakeInjuryNotesError => 'Las notas de lesiones son obligatorias';
+  String get incidentIntakeInjuryNotesError =>
+      'Las notas de lesiones son obligatorias';
 
   @override
-  String get incidentIntakeInjuryNotesLabel => 'Notas/detalles de la lesión (obligatorio) *';
+  String get incidentIntakeInjuryNotesLabel =>
+      'Notas/detalles de la lesión (obligatorio) *';
 
   @override
   String get incidentIntakeInjurySeverityLabel => 'Gravedad de la lesión *';
 
   @override
-  String get incidentIntakeLawEnforcementAgencyError => 'Por favor ingrese la agencia de orden público';
+  String get incidentIntakeLawEnforcementAgencyError =>
+      'Por favor ingrese la agencia de orden público';
 
   @override
-  String get incidentIntakeLawEnforcementAgencyLabel => 'Agencia de orden público (ej. Patrulla de Carreteras)*';
+  String get incidentIntakeLawEnforcementAgencyLabel =>
+      'Agencia de orden público (ej. Patrulla de Carreteras)*';
 
   @override
-  String get incidentIntakeLawEnforcementTitle => 'Orden público y reporte policial';
+  String get incidentIntakeLawEnforcementTitle =>
+      'Orden público y reporte policial';
 
   @override
-  String get incidentIntakeLocationDescError => 'Por favor ingrese la descripción de la ubicación';
+  String get incidentIntakeLocationDescError =>
+      'Por favor ingrese la descripción de la ubicación';
 
   @override
-  String get incidentIntakeLocationDescLabel => 'Descripción (ej. Calle Market y 5ta Avenida) *';
+  String get incidentIntakeLocationDescLabel =>
+      'Descripción (ej. Calle Market y 5ta Avenida) *';
 
   @override
-  String get incidentIntakeMedicalFacilityLabel => 'Instalación médica transportada a';
+  String get incidentIntakeMedicalFacilityLabel =>
+      'Instalación médica transportada a';
 
   @override
-  String get incidentIntakeNoMatchingStudents => 'No hay estudiantes coincidentes.';
+  String get incidentIntakeNoMatchingStudents =>
+      'No hay estudiantes coincidentes.';
 
   @override
   String get incidentIntakeNoStudentsFound => 'No se encontraron estudiantes.';
 
   @override
-  String get incidentIntakeNoStudentsOnboard => 'No hay estudiantes a bordo, presione SIGUIENTE para continuar.';
+  String get incidentIntakeNoStudentsOnboard =>
+      'No hay estudiantes a bordo, presione SIGUIENTE para continuar.';
 
   @override
-  String get incidentIntakeNoStudentsRoute => 'No hay estudiantes registrados en esta ruta.';
+  String get incidentIntakeNoStudentsRoute =>
+      'No hay estudiantes registrados en esta ruta.';
 
   @override
-  String get incidentIntakeOfficerNameError => 'Por favor ingrese el nombre del oficial.';
+  String get incidentIntakeOfficerNameError =>
+      'Por favor ingrese el nombre del oficial.';
 
   @override
   String get incidentIntakeOfficerNameLabel => 'Nombre del oficial*';
 
   @override
-  String get incidentIntakePoliceReportNumberError => 'Por favor ingrese el número de reporte policial';
+  String get incidentIntakePoliceReportNumberError =>
+      'Por favor ingrese el número de reporte policial';
 
   @override
-  String get incidentIntakePoliceReportNumberLabel => 'Número de reporte policial *';
+  String get incidentIntakePoliceReportNumberLabel =>
+      'Número de reporte policial *';
 
   @override
   String incidentIntakeRoute(Object routeName) {
@@ -1373,7 +1460,8 @@ class AppLocalizationsEs extends AppLocalizations {
   String get incidentIntakeTitle => 'Ingreso de incidente por choque';
 
   @override
-  String get incidentIntakeTowedSubtitle => '¿Algún vehículo recibió daños incapacitantes que requirieron ser remolcado?';
+  String get incidentIntakeTowedSubtitle =>
+      '¿Algún vehículo recibió daños incapacitantes que requirieron ser remolcado?';
 
   @override
   String get incidentIntakeTowedTitle => '¿Vehículo remolcado?';
@@ -1390,7 +1478,8 @@ class AppLocalizationsEs extends AppLocalizations {
   String get dvirPreTripClose => 'Cerrar';
 
   @override
-  String get dvirPreTripDriverCommentsLabel => 'Comentarios / notas del conductor (opcional)';
+  String get dvirPreTripDriverCommentsLabel =>
+      'Comentarios / notas del conductor (opcional)';
 
   @override
   String get dvirPreTripNoComments => 'No se añadieron comentarios.';
@@ -1412,7 +1501,8 @@ class AppLocalizationsEs extends AppLocalizations {
   String get dvirPreTripSigMissing => 'Falta la firma.';
 
   @override
-  String get dvirPreTripSignDefectWarning => 'Firme para verificar la reparación de defectos previos.';
+  String get dvirPreTripSignDefectWarning =>
+      'Firme para verificar la reparación de defectos previos.';
 
   @override
   String get dvirPreTripStepSignOff => 'Firmar';
@@ -1433,10 +1523,12 @@ class AppLocalizationsEs extends AppLocalizations {
   String get dvirPreTripVehicleReady => 'Vehículo listo para el servicio';
 
   @override
-  String get dvirPreTripVerifiedRepairStatus => 'Estado de reparación verificado:';
+  String get dvirPreTripVerifiedRepairStatus =>
+      'Estado de reparación verificado:';
 
   @override
-  String get dvirPreTripVerifyCheckWarning => 'Verifique que todos los defectos reportados hayan sido reparados marcando la casilla junto a cada defecto.';
+  String get dvirPreTripVerifyCheckWarning =>
+      'Verifique que todos los defectos reportados hayan sido reparados marcando la casilla junto a cada defecto.';
 
   @override
   String get dvirPreTripYourComments => 'Sus comentarios:';
@@ -1445,7 +1537,8 @@ class AppLocalizationsEs extends AppLocalizations {
   String get countryPickerNoCountries => 'No se encontraron países';
 
   @override
-  String get countryPickerSearchHint => 'Buscar por nombre, código o prefijo telefónico...';
+  String get countryPickerSearchHint =>
+      'Buscar por nombre, código o prefijo telefónico...';
 
   @override
   String get countryPickerTitle => 'Seleccione país';
@@ -1460,7 +1553,8 @@ class AppLocalizationsEs extends AppLocalizations {
   String get mapStartLocation => 'Ubicación inicial';
 
   @override
-  String get stopsNoChangesToUndo => 'No hay cambios disponibles para deshacer.';
+  String get stopsNoChangesToUndo =>
+      'No hay cambios disponibles para deshacer.';
 
   @override
   String get stopsNoStopsAvailable => 'No hay paradas disponibles.';
@@ -1469,7 +1563,8 @@ class AppLocalizationsEs extends AppLocalizations {
   String get depotArrivalDetectedTitle => 'Depot Arrival Detected';
 
   @override
-  String get depotArrivalDetectedMessage => 'The bus is parked at the depot. Would you like to end the trip and start the mandatory sleeping child safety check now?';
+  String get depotArrivalDetectedMessage =>
+      'The bus is parked at the depot. Would you like to end the trip and start the mandatory sleeping child safety check now?';
 
   @override
   String get depotArrivalEndTripAndStartCheck => 'End Trip & Start Check';
@@ -1478,19 +1573,24 @@ class AppLocalizationsEs extends AppLocalizations {
   String get childSafetyCheckTitle => 'Mandatory Child Safety Check';
 
   @override
-  String get childSafetyCheckTimeExpiredTitle => 'TIME EXPIRED - DISPATCH ALERTED';
+  String get childSafetyCheckTimeExpiredTitle =>
+      'TIME EXPIRED - DISPATCH ALERTED';
 
   @override
-  String get childSafetyCheckMandatoryPostRouteTitle => 'MANDATORY POST-ROUTE CHECK';
+  String get childSafetyCheckMandatoryPostRouteTitle =>
+      'MANDATORY POST-ROUTE CHECK';
 
   @override
-  String get childSafetyCheckTimeExpiredSubtitle => 'Submit rear inspection immediately to record compliance.';
+  String get childSafetyCheckTimeExpiredSubtitle =>
+      'Submit rear inspection immediately to record compliance.';
 
   @override
-  String get childSafetyCheckMandatoryPostRouteSubtitle => 'Walk down the center aisle to the rear. Inspect under all seats.';
+  String get childSafetyCheckMandatoryPostRouteSubtitle =>
+      'Walk down the center aisle to the rear. Inspect under all seats.';
 
   @override
-  String get childSafetyCheckTimeRemainingHeader => 'Time Remaining to Inspect Bus';
+  String get childSafetyCheckTimeRemainingHeader =>
+      'Time Remaining to Inspect Bus';
 
   @override
   String childSafetyCheckRouteLabel(String routeName) {
@@ -1501,16 +1601,20 @@ class AppLocalizationsEs extends AppLocalizations {
   String get childSafetyCheckInspectionChecklistTitle => 'Inspection Checklist';
 
   @override
-  String get childSafetyCheckStep1 => 'Turn off vehicle engine and secure parking brake.';
+  String get childSafetyCheckStep1 =>
+      'Turn off vehicle engine and secure parking brake.';
 
   @override
-  String get childSafetyCheckStep2 => 'Walk to the rear of the bus, looking under and between every seat.';
+  String get childSafetyCheckStep2 =>
+      'Walk to the rear of the bus, looking under and between every seat.';
 
   @override
-  String get childSafetyCheckStep3 => 'Verify no sleeping or unattended children remain.';
+  String get childSafetyCheckStep3 =>
+      'Verify no sleeping or unattended children remain.';
 
   @override
-  String get childSafetyCheckStep4 => 'Reach the back row and tap Confirm to capture rear GPS fix.';
+  String get childSafetyCheckStep4 =>
+      'Reach the back row and tap Confirm to capture rear GPS fix.';
 
   @override
   String get childSafetyCheckResultTitle => 'Child Inspection Result';
@@ -1522,37 +1626,47 @@ class AppLocalizationsEs extends AppLocalizations {
   String get childSafetyCheckChildFound => 'Child Found';
 
   @override
-  String get childSafetyCheckNumberOfChildrenFound => 'Number of Children Found: ';
+  String get childSafetyCheckNumberOfChildrenFound =>
+      'Number of Children Found: ';
 
   @override
-  String get childSafetyCheckChildDetailsLabel => 'Child details & seat location *';
+  String get childSafetyCheckChildDetailsLabel =>
+      'Child details & seat location *';
 
   @override
-  String get childSafetyCheckChildDetailsHint => 'e.g., Student found sleeping in Row 4 left seat. Safe and awake.';
+  String get childSafetyCheckChildDetailsHint =>
+      'e.g., Student found sleeping in Row 4 left seat. Safe and awake.';
 
   @override
-  String get childSafetyCheckCapturingGps => 'Capturing Rear GPS & Submitting...';
+  String get childSafetyCheckCapturingGps =>
+      'Capturing Rear GPS & Submitting...';
 
   @override
   String get childSafetyCheckConfirmButton => 'CONFIRM REAR INSPECTION';
 
   @override
-  String get childSafetyCheckSubmitReportButton => 'SUBMIT CHILD REPORT & REAR CHECK';
+  String get childSafetyCheckSubmitReportButton =>
+      'SUBMIT CHILD REPORT & REAR CHECK';
 
   @override
-  String get childSafetyCheckNotesRequiredWarning => 'Please enter notes describing the child location.';
+  String get childSafetyCheckNotesRequiredWarning =>
+      'Please enter notes describing the child location.';
 
   @override
-  String get childSafetyCheckSuccessMessage => 'Child Safety Check confirmed successfully. Rear GPS recorded.';
+  String get childSafetyCheckSuccessMessage =>
+      'Child Safety Check confirmed successfully. Rear GPS recorded.';
 
   @override
-  String get childSafetyCheckChildReportedDialogTitle => 'Child Reported on Bus';
+  String get childSafetyCheckChildReportedDialogTitle =>
+      'Child Reported on Bus';
 
   @override
-  String get childSafetyCheckChildReportedDialogBody => 'School dispatch and supervisors have been alerted immediately.\n\nPlease stay with the student and follow district emergency protocol. Do not leave the vehicle until authorized.';
+  String get childSafetyCheckChildReportedDialogBody =>
+      'School dispatch and supervisors have been alerted immediately.\n\nPlease stay with the student and follow district emergency protocol. Do not leave the vehicle until authorized.';
 
   @override
-  String get childSafetyCheckAcknowledgeProceedButton => 'Acknowledge & Proceed';
+  String get childSafetyCheckAcknowledgeProceedButton =>
+      'Acknowledge & Proceed';
 
   @override
   String get homeMenuChildSafetyCheck => 'Child Safety Check';
@@ -1561,7 +1675,8 @@ class AppLocalizationsEs extends AppLocalizations {
   String get childSafetyAwayWarningTitle => 'Away from Depot Location';
 
   @override
-  String get childSafetyAwayWarningBody => 'You are not at the depot location. Please go to the depot location and perform the Child Safety Check there.';
+  String get childSafetyAwayWarningBody =>
+      'You are not at the depot location. Please go to the depot location and perform the Child Safety Check there.';
 
   @override
   String get childSafetyOptionOk => 'OK';
@@ -1570,10 +1685,12 @@ class AppLocalizationsEs extends AppLocalizations {
   String get childSafetyOptionMarkHere => 'No, Mark Here Only';
 
   @override
-  String get childSafetyConfirmAwayTitle => 'Warning: Marking Away from Location';
+  String get childSafetyConfirmAwayTitle =>
+      'Warning: Marking Away from Location';
 
   @override
-  String get childSafetyConfirmAwayBody => 'You are about to mark the Child Safety Check away from the designated depot location. Are you sure you want to proceed?';
+  String get childSafetyConfirmAwayBody =>
+      'You are about to mark the Child Safety Check away from the designated depot location. Are you sure you want to proceed?';
 
   @override
   String get childSafetyOptionCancel => 'Cancel';

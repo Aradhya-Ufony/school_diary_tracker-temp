@@ -23,7 +23,7 @@ dependencies:
   go_router: ^14.2.0
 
   # Localization
-  intl: ^0.19.0
+  intl: ^0.20.2
 
   # Networking (Step 2) — replaces the Android app's hand-rolled
   # HttpURLConnection/AsyncTask networking with a proper typed client.

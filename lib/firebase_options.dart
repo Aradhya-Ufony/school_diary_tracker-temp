@@ -26,10 +26,7 @@ class DefaultFirebaseOptions {
       case TargetPlatform.android:
         return android;
       case TargetPlatform.iOS:
-        throw UnsupportedError(
-          'DefaultFirebaseOptions have not been configured for ios - '
-          'you can reconfigure this by running the FlutterFire CLI again.',
-        );
+        return ios;
       case TargetPlatform.macOS:
         throw UnsupportedError(
           'DefaultFirebaseOptions have not been configured for macos - '
@@ -59,5 +56,17 @@ class DefaultFirebaseOptions {
     projectId: 'pacific-song-523',
     databaseURL: 'https://pacific-song-523.firebaseio.com',
     storageBucket: 'pacific-song-523.firebasestorage.app',
+  );
+
+  static const FirebaseOptions ios = FirebaseOptions(
+    apiKey: 'AIzaSyBDy-qvu0wwY4D3eH6031EFoAAIdMsFrKY',
+    appId: '1:137452521998:ios:83a30602730517ec908a5f',
+    messagingSenderId: '137452521998',
+    projectId: 'pacific-song-523',
+    databaseURL: 'https://pacific-song-523.firebaseio.com',
+    storageBucket: 'pacific-song-523.firebasestorage.app',
+    androidClientId: '137452521998-2t9ljgbk11ops78gqerbugsn7utbeq80.apps.googleusercontent.com',
+    iosClientId: '137452521998-g08dsjrj0lthmntprjt7e9ljc8c97dpo.apps.googleusercontent.com',
+    iosBundleId: 'com.ufony.SDTracker',
   );
 }

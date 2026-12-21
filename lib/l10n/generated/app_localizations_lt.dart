@@ -1,3 +1,5 @@
+// ignore: unused_import
+import 'package:intl/intl.dart' as intl;
 import 'app_localizations.dart';
 
 // ignore_for_file: type=lint
@@ -36,7 +38,8 @@ class AppLocalizationsLt extends AppLocalizations {
   }
 
   @override
-  String get childrenNoGuardians => 'Nėra įgalioti globėjai, kurie būtų šio vaiko.';
+  String get childrenNoGuardians =>
+      'Nėra įgalioti globėjai, kurie būtų šio vaiko.';
 
   @override
   String get childrenStatusDropped => 'Išleistas';
@@ -66,7 +69,8 @@ class AppLocalizationsLt extends AppLocalizations {
   String get drillChecklistEvacuated => 'Evacuoti';
 
   @override
-  String drillChecklistEvacuatedProgress(Object evacuatedCount, Object totalCount) {
+  String drillChecklistEvacuatedProgress(
+      Object evacuatedCount, Object totalCount) {
     return 'Evakuacija: $evacuatedCount/$totalCount';
   }
 
@@ -74,7 +78,8 @@ class AppLocalizationsLt extends AppLocalizations {
   String get drillChecklistNoAbsentStudents => 'Nėra studentų, kurie nebuvo.';
 
   @override
-  String get drillChecklistNoStudentsOnBus => 'Nėra studentų, pažymėtų autobuse.';
+  String get drillChecklistNoStudentsOnBus =>
+      'Nėra studentų, pažymėtų autobuse.';
 
   @override
   String get drillChecklistNotOnBus => 'Nėra autobusoje';
@@ -96,7 +101,8 @@ class AppLocalizationsLt extends AppLocalizations {
   }
 
   @override
-  String get drillChecklistTitle => 'Evakuacijos treniruotės patikrinimo sąrašas';
+  String get drillChecklistTitle =>
+      'Evakuacijos treniruotės patikrinimo sąrašas';
 
   @override
   String drillChecklistUnaccountedWarning(Object count) {
@@ -104,22 +110,27 @@ class AppLocalizationsLt extends AppLocalizations {
   }
 
   @override
-  String get drillEvidenceConfirmMessage => 'Ar tikrai norite pateikti šį egzaminų žurnalis?';
+  String get drillEvidenceConfirmMessage =>
+      'Ar tikrai norite pateikti šį egzaminų žurnalis?';
 
   @override
   String get drillEvidenceConfirmSubmission => 'Įsteigti išvaržymo pateikimą';
 
   @override
-  String get drillEvidenceDriverNotesHint => 'Aprašykite egzekucijos vykdymą, studentų elgesį, išėjimo kelius ir visus pastebimus išimtis...';
+  String get drillEvidenceDriverNotesHint =>
+      'Aprašykite egzekucijos vykdymą, studentų elgesį, išėjimo kelius ir visus pastebimus išimtis...';
 
   @override
-  String get drillEvidenceDriverNotesLabel => 'Vairuotojo pažymėjimai (minimalus 10 simbolių):';
+  String get drillEvidenceDriverNotesLabel =>
+      'Vairuotojo pažymėjimai (minimalus 10 simbolių):';
 
   @override
-  String get drillEvidenceFailed => 'Nė vienas pareiškimas nesėkmingai pateiktas';
+  String get drillEvidenceFailed =>
+      'Nė vienas pareiškimas nesėkmingai pateiktas';
 
   @override
-  String get drillEvidenceMandatoryWarning => 'Atliekant egzaminą būtina pateikti bent vieną nuotrauką ar vaizdo įrašo įrodymą.';
+  String get drillEvidenceMandatoryWarning =>
+      'Atliekant egzaminą būtina pateikti bent vieną nuotrauką ar vaizdo įrašo įrodymą.';
 
   @override
   String get drillEvidenceRecordVideo => 'Įregistruokite vaizdo įrašą';
@@ -140,7 +151,8 @@ class AppLocalizationsLt extends AppLocalizations {
   String get drillEvidenceSuccess => 'Pasikvietimas sėkmingai!';
 
   @override
-  String get drillEvidenceSuccessMessage => 'Evakuacijos egzaminų žurnalis buvo sėkmingai įkeltas ir laukia patvirtinimo.';
+  String get drillEvidenceSuccessMessage =>
+      'Evakuacijos egzaminų žurnalis buvo sėkmingai įkeltas ir laukia patvirtinimo.';
 
   @override
   String get drillEvidenceTakePhoto => 'Fotografuokite';
@@ -149,7 +161,8 @@ class AppLocalizationsLt extends AppLocalizations {
   String get drillEvidenceTitle => 'Privalomas egzaminas';
 
   @override
-  String get drillEvidenceUploading => 'Įrašyti įrodymus ir patikrinimo sąrašo duomenis';
+  String get drillEvidenceUploading =>
+      'Įrašyti įrodymus ir patikrinimo sąrašo duomenis';
 
   @override
   String drillRosterBus(Object busNumber) {
@@ -165,7 +178,8 @@ class AppLocalizationsLt extends AppLocalizations {
   String get drillRosterMarkAttendance => 'Įtarimas';
 
   @override
-  String get drillRosterNoStudents => 'Nėra studentų, užsiregistruotų šiuo maršrutu.';
+  String get drillRosterNoStudents =>
+      'Nėra studentų, užsiregistruotų šiuo maršrutu.';
 
   @override
   String drillRosterPresentCount(Object presentCount, Object totalCount) {
@@ -238,7 +252,8 @@ class AppLocalizationsLt extends AppLocalizations {
   }
 
   @override
-  String get drillSummaryEvidenceTitle => 'Įrodymai, pridedami prie žiniasklaidos';
+  String get drillSummaryEvidenceTitle =>
+      'Įrodymai, pridedami prie žiniasklaidos';
 
   @override
   String get drillSummaryGps => 'GPS koordinatai';
@@ -302,10 +317,12 @@ class AppLocalizationsLt extends AppLocalizations {
   String get drillTypeClassification => 'Pasirinkite varžybų klasifikaciją:';
 
   @override
-  String get drillTypeCustomHint => 'Įveskite specialių evakuovimo drill tipo...';
+  String get drillTypeCustomHint =>
+      'Įveskite specialių evakuovimo drill tipo...';
 
   @override
-  String get drillTypeInvalidState => 'Neįgali transporto priemonės ar maršruto būklė.';
+  String get drillTypeInvalidState =>
+      'Neįgali transporto priemonės ar maršruto būklė.';
 
   @override
   String get drillTypeNameBusFire => 'Autobuso gaisras';
@@ -358,7 +375,8 @@ class AppLocalizationsLt extends AppLocalizations {
   String get drillTypeTitle => 'Pasirinkite išvaržymo tipą';
 
   @override
-  String get drillTypeWarning => 'Įsitikinkite, kad transporto priemonė yra saugiai pastatyta prieš pradedant įvykdyti įvykdymą.';
+  String get drillTypeWarning =>
+      'Įsitikinkite, kad transporto priemonė yra saugiai pastatyta prieš pradedant įvykdyti įvykdymą.';
 
   @override
   String get drillsAssignedVehicle => 'Paskirtinis transporto priemonė';
@@ -380,7 +398,8 @@ class AppLocalizationsLt extends AppLocalizations {
   }
 
   @override
-  String get drillsNoRoutesAvailable => 'Nėra maršrutų, kurie galėtų pradėti varžymą.';
+  String get drillsNoRoutesAvailable =>
+      'Nėra maršrutų, kurie galėtų pradėti varžymą.';
 
   @override
   String get drillsShowSummary => 'Paskaitos santrauka';
@@ -400,7 +419,8 @@ class AppLocalizationsLt extends AppLocalizations {
   String get drillsVehicleOutOfService => 'Vairuočių eksploatavimas';
 
   @override
-  String get drillsVehicleOutOfServiceMessage => 'Šis transporto priemonė šiuo metu nėra eksploatuojama ir negali būti naudojama treniruošiams.';
+  String get drillsVehicleOutOfServiceMessage =>
+      'Šis transporto priemonė šiuo metu nėra eksploatuojama ir negali būti naudojama treniruošiams.';
 
   @override
   String get driverDetailsCdlClassLabel => 'CDL klasė';
@@ -487,7 +507,8 @@ class AppLocalizationsLt extends AppLocalizations {
   }
 
   @override
-  String get driverDetailsTapToView => 'Paspauskite , kad pamatytumėte DL dokumentą';
+  String get driverDetailsTapToView =>
+      'Paspauskite , kad pamatytumėte DL dokumentą';
 
   @override
   String get driverDetailsTitle => 'Vairuotojo duomenys';
@@ -505,7 +526,8 @@ class AppLocalizationsLt extends AppLocalizations {
   String get dvirCategoryHorn => 'Rūkas';
 
   @override
-  String get dvirCategoryLightingReflectors => 'Apšvietimo prietaisai ir reflektoriai';
+  String get dvirCategoryLightingReflectors =>
+      'Apšvietimo prietaisai ir reflektoriai';
 
   @override
   String get dvirCategoryMirrors => 'Paskutinio regėjimo veidrodžiai';
@@ -541,7 +563,8 @@ class AppLocalizationsLt extends AppLocalizations {
   String get dvirPostTripDefectButton => 'DEFEKTAS';
 
   @override
-  String get dvirPostTripDefectWithoutPhotoTitle => 'Apie klaidą pranešti be nuotraukos';
+  String get dvirPostTripDefectWithoutPhotoTitle =>
+      'Apie klaidą pranešti be nuotraukos';
 
   @override
   String dvirPostTripDefectWithoutPhotoWarning(Object zones) {
@@ -554,22 +577,26 @@ class AppLocalizationsLt extends AppLocalizations {
   }
 
   @override
-  String get dvirPostTripNotesDefectHint => 'Įveskite informaciją apie saugumo problemą...';
+  String get dvirPostTripNotesDefectHint =>
+      'Įveskite informaciją apie saugumo problemą...';
 
   @override
-  String get dvirPostTripNotesLabel => 'NORAS (PASTAVYKĖS dėl defektų) ir FOTOS';
+  String get dvirPostTripNotesLabel =>
+      'NORAS (PASTAVYKĖS dėl defektų) ir FOTOS';
 
   @override
   String get dvirPostTripPhotoLabel => 'PHOTO (OPTIONAL)';
 
   @override
-  String get dvirPostTripNotesPassedHint => 'Pasirinkite \"DEFECT\" įvesti saugos problemų duomenis...';
+  String get dvirPostTripNotesPassedHint =>
+      'Pasirinkite \"DEFECT\" įvesti saugos problemų duomenis...';
 
   @override
   String get dvirPostTripOdometerHeader => 'Bendras odometro skaitymas';
 
   @override
-  String get dvirPostTripOdometerInstructions => 'Įveskite kilometro skaičių, kaip nurodyta autobuso prietaiso panele:';
+  String get dvirPostTripOdometerInstructions =>
+      'Įveskite kilometro skaičių, kaip nurodyta autobuso prietaiso panele:';
 
   @override
   String get dvirPostTripOdometerLabel => 'Odometeris (miles)';
@@ -578,7 +605,8 @@ class AppLocalizationsLt extends AppLocalizations {
   String get dvirPostTripOdometerTitle => 'Vairuočių bėgimo laikas';
 
   @override
-  String get dvirPostTripOdometerWarning => 'Prieš pradedant, įveskite kilometrometro skaitymo duomenis.';
+  String get dvirPostTripOdometerWarning =>
+      'Prieš pradedant, įveskite kilometrometro skaitymo duomenis.';
 
   @override
   String get dvirPostTripPassButton => 'Pasėdis';
@@ -593,7 +621,8 @@ class AppLocalizationsLt extends AppLocalizations {
   String get dvirPostTripSignatureCaptured => 'Pažymėdas užfiksuotas.';
 
   @override
-  String get dvirPostTripSignatureCert => 'Įstatysiu, kad šis transporto priemonės apvažiavimo patikrinimo sąrašas buvo baigtas pagal FMCSA 396.11 taisykles.';
+  String get dvirPostTripSignatureCert =>
+      'Įstatysiu, kad šis transporto priemonės apvažiavimo patikrinimo sąrašas buvo baigtas pagal FMCSA 396.11 taisykles.';
 
   @override
   String get dvirPostTripSignatureTitle => 'Vairuotojo parašo tikrinimas';
@@ -615,10 +644,12 @@ class AppLocalizationsLt extends AppLocalizations {
   }
 
   @override
-  String get dvirPreTripAcknowledgmentText => 'Pripažįstu, kad peržiūrėjau paskutinę pateiktą klaidų ataskaitą ir patikrinu taisymus (jei yra) ir patvirtinau, kad autobusas yra saugus eksploatuoti.';
+  String get dvirPreTripAcknowledgmentText =>
+      'Pripažįstu, kad peržiūrėjau paskutinę pateiktą klaidų ataskaitą ir patikrinu taisymus (jei yra) ir patvirtinau, kad autobusas yra saugus eksploatuoti.';
 
   @override
-  String get dvirPreTripActiveMessage => 'Šis transporto priemonė yra aktyvi ir neturi atvirų defektų.';
+  String get dvirPreTripActiveMessage =>
+      'Šis transporto priemonė yra aktyvi ir neturi atvirų defektų.';
 
   @override
   String dvirPreTripActiveRoute(Object routeName) {
@@ -626,7 +657,8 @@ class AppLocalizationsLt extends AppLocalizations {
   }
 
   @override
-  String get dvirPreTripAttentionRequiredTitle => 'ATSIKLAMAS: ankstesnių dienų defektų užfiksuotas';
+  String get dvirPreTripAttentionRequiredTitle =>
+      'ATSIKLAMAS: ankstesnių dienų defektų užfiksuotas';
 
   @override
   String dvirPreTripBusNumber(Object busNumber) {
@@ -645,13 +677,16 @@ class AppLocalizationsLt extends AppLocalizations {
   String get dvirPreTripNoPriorDefects => 'Nėra įrašytų ankstesnių trūkumų';
 
   @override
-  String get dvirPreTripNoPriorDefectsMessage => 'Ši transporto priemonė buvo pranešta apie švarią ankstesniame po kelionės darbo posėdžio patikrinime.';
+  String get dvirPreTripNoPriorDefectsMessage =>
+      'Ši transporto priemonė buvo pranešta apie švarią ankstesniame po kelionės darbo posėdžio patikrinime.';
 
   @override
-  String get dvirPreTripNoRepairsNeeded => 'Nereikia remonto, kad būtų saugiai veikiama.';
+  String get dvirPreTripNoRepairsNeeded =>
+      'Nereikia remonto, kad būtų saugiai veikiama.';
 
   @override
-  String get dvirPreTripOutOfServiceMessage => 'Šis transporto priemonė yra užstrigta remonto ir priežiūros tikslais.';
+  String get dvirPreTripOutOfServiceMessage =>
+      'Šis transporto priemonė yra užstrigta remonto ir priežiūros tikslais.';
 
   @override
   String get dvirPreTripOutofServiceButton => 'NESVARDYTI VIAUGINĖ';
@@ -670,7 +705,8 @@ class AppLocalizationsLt extends AppLocalizations {
   String get dvirPreTripReportNewDefectsButton => 'NESESKARKYTI NESKARKYTI';
 
   @override
-  String get dvirPreTripReportNewDefectsDisabled => 'Atnaujinimo metu negali pranešti apie naujus defektus.';
+  String get dvirPreTripReportNewDefectsDisabled =>
+      'Atnaujinimo metu negali pranešti apie naujus defektus.';
 
   @override
   String dvirPreTripResolutionStatus(Object status) {
@@ -713,25 +749,30 @@ class AppLocalizationsLt extends AppLocalizations {
   String get dvirSigSave => 'SAVEDAMAS PRIEKS';
 
   @override
-  String get dvirSigTapToDraw => 'Įdiegimas, kad būtų galima ištrinti pasirašymą (NORKOMAS)';
+  String get dvirSigTapToDraw =>
+      'Įdiegimas, kad būtų galima ištrinti pasirašymą (NORKOMAS)';
 
   @override
-  String get dvirSigWatermark => 'Įrašykite vertikaliai (nuo apačios iki viršaus)';
+  String get dvirSigWatermark =>
+      'Įrašykite vertikaliai (nuo apačios iki viršaus)';
 
   @override
   String get forgotPasswordCancel => 'Atšaukti';
 
   @override
-  String get forgotPasswordEmailLabel => 'Pašto pašto pašto pašto pašto pašto pašto pašto pašto pašto pašto pašto pašto pašto pašto pašto pašto pašto pašto pašto pašto pašto pašto pašto pašto pašto pašto pašto pašto pašto pašto pašto pašto pašto pašto pašto pašto pašto pašto pašto pašto pašto pašto pašto pašto pašto pašto pašto pašto pašto pašto pašto pašto pašto pašto pašto pašto pašto pašto pašto pašto pašto pašto';
+  String get forgotPasswordEmailLabel =>
+      'Pašto pašto pašto pašto pašto pašto pašto pašto pašto pašto pašto pašto pašto pašto pašto pašto pašto pašto pašto pašto pašto pašto pašto pašto pašto pašto pašto pašto pašto pašto pašto pašto pašto pašto pašto pašto pašto pašto pašto pašto pašto pašto pašto pašto pašto pašto pašto pašto pašto pašto pašto pašto pašto pašto pašto pašto pašto pašto pašto pašto pašto pašto pašto';
 
   @override
-  String get forgotPasswordInvalidEmail => 'Įveskite galiojančią el. pašto paštą';
+  String get forgotPasswordInvalidEmail =>
+      'Įveskite galiojančią el. pašto paštą';
 
   @override
   String get forgotPasswordSend => 'Siųskite';
 
   @override
-  String get forgotPasswordSuccess => 'Jei šis el. paštas yra, buvo išsiųstas atsisakymo nuorodos.';
+  String get forgotPasswordSuccess =>
+      'Jei šis el. paštas yra, buvo išsiųstas atsisakymo nuorodos.';
 
   @override
   String get genericBack => 'Atvykimas';
@@ -781,7 +822,8 @@ class AppLocalizationsLt extends AppLocalizations {
   String get homeDispatchBlockedTitle => 'Išdavimo užblokuotas';
 
   @override
-  String get homeErrorNoRoutesPreTrip => 'Nėra maršrutų, skirtų vykdyti \"Pre-Trip\".';
+  String get homeErrorNoRoutesPreTrip =>
+      'Nėra maršrutų, skirtų vykdyti \"Pre-Trip\".';
 
   @override
   String homeFailedToStartTrip(Object error) {
@@ -815,13 +857,15 @@ class AppLocalizationsLt extends AppLocalizations {
   String get homeMenuReportDefects => 'Report Defects';
 
   @override
-  String get homeErrorNoRoutesReportDefects => 'No routes available to report defects';
+  String get homeErrorNoRoutesReportDefects =>
+      'No routes available to report defects';
 
   @override
   String get homeNoRoutes => 'Nėra maršrutų';
 
   @override
-  String get homeReviewVerifyPreTrip => 'Peržiūrėkite ir patikrinkite kelionės pradžią';
+  String get homeReviewVerifyPreTrip =>
+      'Peržiūrėkite ir patikrinkite kelionės pradžią';
 
   @override
   String get homeSearchHint => 'Ieškos maršrutos';
@@ -833,10 +877,12 @@ class AppLocalizationsLt extends AppLocalizations {
   String get homeTitle => 'Namie';
 
   @override
-  String get homeVehicleOutOfServiceDefault => 'Vairuočių eksploatacija šiuo metu yra uždaryta.';
+  String get homeVehicleOutOfServiceDefault =>
+      'Vairuočių eksploatacija šiuo metu yra uždaryta.';
 
   @override
-  String get homeVehicleReady => 'Vairuočiai paruošti ir patikrinti saugiai veikti.';
+  String get homeVehicleReady =>
+      'Vairuočiai paruošti ir patikrinti saugiai veikti.';
 
   @override
   String get languageTitle => 'Kalba';
@@ -857,7 +903,8 @@ class AppLocalizationsLt extends AppLocalizations {
   String get loginErrorFailed => 'Įėjimas nesulaužęs, bandyk dar kartą.';
 
   @override
-  String get loginErrorInvalidEmailOrPhone => 'Įveskite galiojančią elektroninę pašto paštą arba telefono numerį';
+  String get loginErrorInvalidEmailOrPhone =>
+      'Įveskite galiojančią elektroninę pašto paštą arba telefono numerį';
 
   @override
   String get loginForgotPassword => 'Pamiršote slaptažodį?';
@@ -881,7 +928,8 @@ class AppLocalizationsLt extends AppLocalizations {
   String get mapNo => 'Ne, ne.';
 
   @override
-  String get mapReconnectMessage => 'Dažnai nesugebėjant atnaujinti vietos, patikrinkite savo internetą.';
+  String get mapReconnectMessage =>
+      'Dažnai nesugebėjant atnaujinti vietos, patikrinkite savo internetą.';
 
   @override
   String get mapReconnectTitle => 'Paslauginėtojas';
@@ -936,7 +984,8 @@ class AppLocalizationsLt extends AppLocalizations {
   String get stopsSubmittedSuccess => 'Sėkmingai pateiktas';
 
   @override
-  String stopsSummary(Object done, Object selected, Object status, Object total) {
+  String stopsSummary(
+      Object done, Object selected, Object status, Object total) {
     return 'Išrinktas _______ _______ _______ _______ _______ _______ _______ _______ _______ _______ _______ _______ _______ _______ _______ _______ _______ _______ _______ _______ _______ _______ _______ _______ _______ _______ _______ _______ _______ _______ _______ _______ _______ _______ _______ _______ _______ _______ _______ _______ _______';
   }
 
@@ -964,7 +1013,8 @@ class AppLocalizationsLt extends AppLocalizations {
   String get tripConfirmTitle => 'Paslauginėtojas';
 
   @override
-  String get tripErrorLocationRequired => 'Reikia leidimo į vietą, kad pradėtumėte kelionę.';
+  String get tripErrorLocationRequired =>
+      'Reikia leidimo į vietą, kad pradėtumėte kelionę.';
 
   @override
   String get homeMenuPostCrashReporting => 'Paskutinio įvykio pranešimas';
@@ -985,7 +1035,8 @@ class AppLocalizationsLt extends AppLocalizations {
   }
 
   @override
-  String get crashLocationPickerSearchHint => 'Ieškos vieta (pvz., Rinkos gatvė)';
+  String get crashLocationPickerSearchHint =>
+      'Ieškos vieta (pvz., Rinkos gatvė)';
 
   @override
   String get crashLocationPickerTitle => 'Pasirinkite vietą žemėlapyje';
@@ -994,7 +1045,8 @@ class AppLocalizationsLt extends AppLocalizations {
   String get crashLocationPickerTooltip => 'Įstatymas';
 
   @override
-  String get incidentDashboardDescription => 'Pasirinkite veiksmus, kuriais siekiama toliau valdyti incidentus arba peržiūrėti ankstesnius pranešimus.';
+  String get incidentDashboardDescription =>
+      'Pasirinkite veiksmus, kuriais siekiama toliau valdyti incidentus arba peržiūrėti ankstesnius pranešimus.';
 
   @override
   String get incidentDashboardHeadline => 'Paskutinio įvykio pranešimas';
@@ -1003,7 +1055,8 @@ class AppLocalizationsLt extends AppLocalizations {
   String get incidentDashboardLogNew => 'Naujasis \" Crash \" įrašas';
 
   @override
-  String get incidentDashboardLogNewSubtitle => 'Pradėti naują žingsnio po žingsnio įvykio ataskaitą';
+  String get incidentDashboardLogNewSubtitle =>
+      'Pradėti naują žingsnio po žingsnio įvykio ataskaitą';
 
   @override
   String get incidentDashboardTitle => 'Po avarijos įvykis';
@@ -1012,13 +1065,15 @@ class AppLocalizationsLt extends AppLocalizations {
   String get incidentDashboardViewHistory => 'Žiūrėkite istoriją';
 
   @override
-  String get incidentDashboardViewHistorySubtitle => 'Žiūrėti ankstesnius avarijų pranešimus ir būklę';
+  String get incidentDashboardViewHistorySubtitle =>
+      'Žiūrėti ankstesnius avarijų pranešimus ir būklę';
 
   @override
   String get incidentDetailsAdminLetter => 'Adminų laiškas';
 
   @override
-  String get incidentDetailsAlcoholCountdown => 'DOT Alkoholio bandymo atsiskaitymas (2 valandų riba)';
+  String get incidentDetailsAlcoholCountdown =>
+      'DOT Alkoholio bandymo atsiskaitymas (2 valandų riba)';
 
   @override
   String get incidentDetailsBranchId => 'Filialo identifikacija';
@@ -1059,7 +1114,8 @@ class AppLocalizationsLt extends AppLocalizations {
   String get incidentDetailsDoeReport => 'DOE ataskaita';
 
   @override
-  String get incidentDetailsDoeReportTitle => 'Valstybės DOE ataskaita (nepriimtinė)';
+  String get incidentDetailsDoeReportTitle =>
+      'Valstybės DOE ataskaita (nepriimtinė)';
 
   @override
   String get incidentDetailsDriverNotes => 'Vairuotojo pažymėjimai:';
@@ -1068,7 +1124,8 @@ class AppLocalizationsLt extends AppLocalizations {
   String get incidentDetailsDriverUserId => 'Vairuotojo naudotojo ID';
 
   @override
-  String get incidentDetailsDrugCountdown => 'DOT vaistų testų atšaukimo (8 valandų riba)';
+  String get incidentDetailsDrugCountdown =>
+      'DOT vaistų testų atšaukimo (8 valandų riba)';
 
   @override
   String get incidentDetailsFatalityOccurred => 'Nustojo mirtinas įvykis';
@@ -1079,10 +1136,12 @@ class AppLocalizationsLt extends AppLocalizations {
   }
 
   @override
-  String get incidentDetailsInjuriesMedTreatment => 'Sunkiai, kuriems reikia gydyti';
+  String get incidentDetailsInjuriesMedTreatment =>
+      'Sunkiai, kuriems reikia gydyti';
 
   @override
-  String get incidentDetailsLawEnforcement => 'Teisės vykdymo užtikrinimo agentūra';
+  String get incidentDetailsLawEnforcement =>
+      'Teisės vykdymo užtikrinimo agentūra';
 
   @override
   String get incidentDetailsLoadFailed => 'Nesugebėsiu įkrauti detalių.';
@@ -1104,13 +1163,16 @@ class AppLocalizationsLt extends AppLocalizations {
   String get incidentDetailsNo => 'Ne';
 
   @override
-  String get incidentDetailsNoMediaAttachments => 'Nėra nuotraukų ar vaizdo įrašų.';
+  String get incidentDetailsNoMediaAttachments =>
+      'Nėra nuotraukų ar vaizdo įrašų.';
 
   @override
-  String get incidentDetailsNoStudentsOnboard => 'Nėra jokių studentų, kurie būtų pažymėti laive.';
+  String get incidentDetailsNoStudentsOnboard =>
+      'Nėra jokių studentų, kurie būtų pažymėti laive.';
 
   @override
-  String get incidentDetailsNotificationsDesc => 'Generuoja pranešimų ataskaitas ir siunčia šablonus laiškus rajono priežiūros institucijoms ar administracijai.';
+  String get incidentDetailsNotificationsDesc =>
+      'Generuoja pranešimų ataskaitas ir siunčia šablonus laiškus rajono priežiūros institucijoms ar administracijai.';
 
   @override
   String get incidentDetailsNotificationsTitle => 'Perdavimo pranešimai';
@@ -1122,7 +1184,8 @@ class AppLocalizationsLt extends AppLocalizations {
   String get incidentDetailsPoliceReport => 'Policijos pranešimo numeris';
 
   @override
-  String get incidentDetailsPrePopulatedLetter => 'Iš anksto užpildytas perdavimo laiškas:';
+  String get incidentDetailsPrePopulatedLetter =>
+      'Iš anksto užpildytas perdavimo laiškas:';
 
   @override
   String get incidentDetailsRegulatoryBasis => 'Reglamentacinis pagrindas:';
@@ -1131,7 +1194,8 @@ class AppLocalizationsLt extends AppLocalizations {
   String get incidentDetailsRouteId => 'Kelio identifikacija';
 
   @override
-  String get incidentDetailsSchoolAdminTitle => 'Mokyklos administratoriaus pranešimas';
+  String get incidentDetailsSchoolAdminTitle =>
+      'Mokyklos administratoriaus pranešimas';
 
   @override
   String get incidentDetailsStatusPending => 'Laukiama';
@@ -1163,7 +1227,8 @@ class AppLocalizationsLt extends AppLocalizations {
   }
 
   @override
-  String get incidentDetailsTestingRequiredTitle => 'NEKONOMINAS NEKONOMINAS TESTINGAS';
+  String get incidentDetailsTestingRequiredTitle =>
+      'NEKONOMINAS NEKONOMINAS TESTINGAS';
 
   @override
   String incidentDetailsTimerStatus(Object status) {
@@ -1180,7 +1245,8 @@ class AppLocalizationsLt extends AppLocalizations {
   String get incidentDetailsYes => 'Taip.';
 
   @override
-  String get incidentHistoryEmpty => 'Nėra incidentų įrašų apie šį transporto priemonę.';
+  String get incidentHistoryEmpty =>
+      'Nėra incidentų įrašų apie šį transporto priemonę.';
 
   @override
   String incidentHistoryFailed(Object error) {
@@ -1188,7 +1254,8 @@ class AppLocalizationsLt extends AppLocalizations {
   }
 
   @override
-  String incidentHistoryItemSubtitle(Object busNumber, Object testingStatus, Object time) {
+  String incidentHistoryItemSubtitle(
+      Object busNumber, Object testingStatus, Object time) {
     return 'Laikas: V0 bus: V1';
   }
 
@@ -1224,7 +1291,8 @@ class AppLocalizationsLt extends AppLocalizations {
   String get incidentIntakeCaptureScenePhoto => 'Įtraukite įvykio vietą';
 
   @override
-  String get incidentIntakeCitationSubtitle => 'Ar mokyklinio autobuso vairuotojui buvo išduotas judantis eismo pažeidimo įvedimas?';
+  String get incidentIntakeCitationSubtitle =>
+      'Ar mokyklinio autobuso vairuotojui buvo išduotas judantis eismo pažeidimo įvedimas?';
 
   @override
   String get incidentIntakeCitationTitle => 'Ar išleistas citatas?';
@@ -1244,7 +1312,8 @@ class AppLocalizationsLt extends AppLocalizations {
   }
 
   @override
-  String get incidentIntakeDriverNotesHint => 'Įrašykite papildomus pastabas dėl susidūrimo...';
+  String get incidentIntakeDriverNotesHint =>
+      'Įrašykite papildomus pastabas dėl susidūrimo...';
 
   @override
   String get incidentIntakeDriverNotesTitle => 'Vairuotojo įvykio įrašai';
@@ -1258,7 +1327,8 @@ class AppLocalizationsLt extends AppLocalizations {
   String get incidentIntakeEvidenceTitle => 'Prijungkite įrodymus (fotos) *';
 
   @override
-  String get incidentIntakeFatalitySubtitle => 'Ar dėl to atsitiko mirtingi žmonės?';
+  String get incidentIntakeFatalitySubtitle =>
+      'Ar dėl to atsitiko mirtingi žmonės?';
 
   @override
   String get incidentIntakeFatalityTitle => 'Ar įvyko mirtingumas?';
@@ -1270,34 +1340,41 @@ class AppLocalizationsLt extends AppLocalizations {
   String get incidentIntakeHistoryTooltip => 'Žiūrėkite istoriją';
 
   @override
-  String get incidentIntakeInjuriesSubtitle => 'Ar kažkas buvo sužeistas ir iš vietos ištrūkė nedelsiant gydyti?';
+  String get incidentIntakeInjuriesSubtitle =>
+      'Ar kažkas buvo sužeistas ir iš vietos ištrūkė nedelsiant gydyti?';
 
   @override
   String get incidentIntakeInjuriesTitle => 'Ar reikia gydyti sužeistas?';
 
   @override
-  String get incidentIntakeInjuryNotesError => 'Žaidimų užsikrėtusiems studentams privalomi pranešimai apie sužalojimą';
+  String get incidentIntakeInjuryNotesError =>
+      'Žaidimų užsikrėtusiems studentams privalomi pranešimai apie sužalojimą';
 
   @override
-  String get incidentIntakeInjuryNotesLabel => 'Žalos įrašai / duomenys (privalomi) *';
+  String get incidentIntakeInjuryNotesLabel =>
+      'Žalos įrašai / duomenys (privalomi) *';
 
   @override
   String get incidentIntakeInjurySeverityLabel => 'Skaudimo sunkumas *';
 
   @override
-  String get incidentIntakeLawEnforcementAgencyError => 'Prašome įvesti teisėsaugos agentūrą.';
+  String get incidentIntakeLawEnforcementAgencyError =>
+      'Prašome įvesti teisėsaugos agentūrą.';
 
   @override
-  String get incidentIntakeLawEnforcementAgencyLabel => 'Teisės vykdymo užtikrinimo agentūra (pvz., Valstybės greitkelių patruliavimas) *';
+  String get incidentIntakeLawEnforcementAgencyLabel =>
+      'Teisės vykdymo užtikrinimo agentūra (pvz., Valstybės greitkelių patruliavimas) *';
 
   @override
-  String get incidentIntakeLawEnforcementTitle => 'Teisės vykdymo užtikrinimo ir policijos ataskaita';
+  String get incidentIntakeLawEnforcementTitle =>
+      'Teisės vykdymo užtikrinimo ir policijos ataskaita';
 
   @override
   String get incidentIntakeLocationDescError => 'Įveskite vietos aprašymą';
 
   @override
-  String get incidentIntakeLocationDescLabel => 'Vietovės aprašymas (pvz., Market St ir 5th Ave) *';
+  String get incidentIntakeLocationDescLabel =>
+      'Vietovės aprašymas (pvz., Market St ir 5th Ave) *';
 
   @override
   String get incidentIntakeMedicalFacilityLabel => 'Į medicinos įstaigą';
@@ -1309,22 +1386,27 @@ class AppLocalizationsLt extends AppLocalizations {
   String get incidentIntakeNoStudentsFound => 'Nėra jokių studentų.';
 
   @override
-  String get incidentIntakeNoStudentsOnboard => 'Nėra mokinių, prašome paspausti \"NEXT\".';
+  String get incidentIntakeNoStudentsOnboard =>
+      'Nėra mokinių, prašome paspausti \"NEXT\".';
 
   @override
-  String get incidentIntakeNoStudentsRoute => 'Nėra studentų, užregistruotų šiam maršrutu.';
+  String get incidentIntakeNoStudentsRoute =>
+      'Nėra studentų, užregistruotų šiam maršrutu.';
 
   @override
-  String get incidentIntakeOfficerNameError => 'Prašome įvesti pareigūno vardą.';
+  String get incidentIntakeOfficerNameError =>
+      'Prašome įvesti pareigūno vardą.';
 
   @override
   String get incidentIntakeOfficerNameLabel => 'Pareigūnų vardas *';
 
   @override
-  String get incidentIntakePoliceReportNumberError => 'Prašome nurodyti policijos pranešimo numerį.';
+  String get incidentIntakePoliceReportNumberError =>
+      'Prašome nurodyti policijos pranešimo numerį.';
 
   @override
-  String get incidentIntakePoliceReportNumberLabel => 'Policijos pranešimo numeris *';
+  String get incidentIntakePoliceReportNumberLabel =>
+      'Policijos pranešimo numeris *';
 
   @override
   String incidentIntakeRoute(Object routeName) {
@@ -1373,7 +1455,8 @@ class AppLocalizationsLt extends AppLocalizations {
   String get incidentIntakeTitle => 'Įskaičiuojama po avarijos';
 
   @override
-  String get incidentIntakeTowedSubtitle => 'Ar kažkoks automobilis buvo sugadintas, todėl jį reikia nuvesti iš įvykio vietos?';
+  String get incidentIntakeTowedSubtitle =>
+      'Ar kažkoks automobilis buvo sugadintas, todėl jį reikia nuvesti iš įvykio vietos?';
 
   @override
   String get incidentIntakeTowedTitle => 'Vairuotė nuvažiuota?';
@@ -1390,7 +1473,8 @@ class AppLocalizationsLt extends AppLocalizations {
   String get dvirPreTripClose => 'NESKRIEBI';
 
   @override
-  String get dvirPreTripDriverCommentsLabel => 'Vairuotojo pastabos / pastabos (Nuogaliojamas)';
+  String get dvirPreTripDriverCommentsLabel =>
+      'Vairuotojo pastabos / pastabos (Nuogaliojamas)';
 
   @override
   String get dvirPreTripNoComments => 'Nėra jokių pastabų.';
@@ -1412,7 +1496,8 @@ class AppLocalizationsLt extends AppLocalizations {
   String get dvirPreTripSigMissing => 'Nėra pasirašymo.';
 
   @override
-  String get dvirPreTripSignDefectWarning => 'Prašome pasirašyti, kad patvirtintumėte ankstesnių defektų taisymą.';
+  String get dvirPreTripSignDefectWarning =>
+      'Prašome pasirašyti, kad patvirtintumėte ankstesnių defektų taisymą.';
 
   @override
   String get dvirPreTripStepSignOff => 'Pasiraša';
@@ -1427,7 +1512,8 @@ class AppLocalizationsLt extends AppLocalizations {
   String get dvirPreTripTapNext => 'Paskelbėkite \"Next\".';
 
   @override
-  String get dvirPreTripVehicleOutOfService => 'Vairuočių eksploatacija uždaryta';
+  String get dvirPreTripVehicleOutOfService =>
+      'Vairuočių eksploatacija uždaryta';
 
   @override
   String get dvirPreTripVehicleReady => 'Vairuoklis paruoštas tarnybai';
@@ -1436,7 +1522,8 @@ class AppLocalizationsLt extends AppLocalizations {
   String get dvirPreTripVerifiedRepairStatus => 'Įtikrinta remonto būklė:';
 
   @override
-  String get dvirPreTripVerifyCheckWarning => 'Įžvelkite, ar visi pranešimai apie defektus buvo ištaisyti, pažymėdami laukelį šalia kiekvieno defekto.';
+  String get dvirPreTripVerifyCheckWarning =>
+      'Įžvelkite, ar visi pranešimai apie defektus buvo ištaisyti, pažymėdami laukelį šalia kiekvieno defekto.';
 
   @override
   String get dvirPreTripYourComments => 'Jūsų pastabos:';
@@ -1445,7 +1532,8 @@ class AppLocalizationsLt extends AppLocalizations {
   String get countryPickerNoCountries => 'Nėra rastų šalių';
 
   @override
-  String get countryPickerSearchHint => 'Paieška pagal šalies vardą, kodą ar skambučio kodą...';
+  String get countryPickerSearchHint =>
+      'Paieška pagal šalies vardą, kodą ar skambučio kodą...';
 
   @override
   String get countryPickerTitle => 'Pasirinkta šalis';
@@ -1460,7 +1548,8 @@ class AppLocalizationsLt extends AppLocalizations {
   String get mapStartLocation => 'Pradėti vieta';
 
   @override
-  String get stopsNoChangesToUndo => 'Nėra jokių pakeitimų, kuriuos galima atšaukti.';
+  String get stopsNoChangesToUndo =>
+      'Nėra jokių pakeitimų, kuriuos galima atšaukti.';
 
   @override
   String get stopsNoStopsAvailable => 'Nėra jokių sustabdymo.';
@@ -1469,7 +1558,8 @@ class AppLocalizationsLt extends AppLocalizations {
   String get depotArrivalDetectedTitle => 'Depot Arrival Detected';
 
   @override
-  String get depotArrivalDetectedMessage => 'The bus is parked at the depot. Would you like to end the trip and start the mandatory sleeping child safety check now?';
+  String get depotArrivalDetectedMessage =>
+      'The bus is parked at the depot. Would you like to end the trip and start the mandatory sleeping child safety check now?';
 
   @override
   String get depotArrivalEndTripAndStartCheck => 'End Trip & Start Check';
@@ -1478,19 +1568,24 @@ class AppLocalizationsLt extends AppLocalizations {
   String get childSafetyCheckTitle => 'Mandatory Child Safety Check';
 
   @override
-  String get childSafetyCheckTimeExpiredTitle => 'TIME EXPIRED - DISPATCH ALERTED';
+  String get childSafetyCheckTimeExpiredTitle =>
+      'TIME EXPIRED - DISPATCH ALERTED';
 
   @override
-  String get childSafetyCheckMandatoryPostRouteTitle => 'MANDATORY POST-ROUTE CHECK';
+  String get childSafetyCheckMandatoryPostRouteTitle =>
+      'MANDATORY POST-ROUTE CHECK';
 
   @override
-  String get childSafetyCheckTimeExpiredSubtitle => 'Submit rear inspection immediately to record compliance.';
+  String get childSafetyCheckTimeExpiredSubtitle =>
+      'Submit rear inspection immediately to record compliance.';
 
   @override
-  String get childSafetyCheckMandatoryPostRouteSubtitle => 'Walk down the center aisle to the rear. Inspect under all seats.';
+  String get childSafetyCheckMandatoryPostRouteSubtitle =>
+      'Walk down the center aisle to the rear. Inspect under all seats.';
 
   @override
-  String get childSafetyCheckTimeRemainingHeader => 'Time Remaining to Inspect Bus';
+  String get childSafetyCheckTimeRemainingHeader =>
+      'Time Remaining to Inspect Bus';
 
   @override
   String childSafetyCheckRouteLabel(String routeName) {
@@ -1501,16 +1596,20 @@ class AppLocalizationsLt extends AppLocalizations {
   String get childSafetyCheckInspectionChecklistTitle => 'Inspection Checklist';
 
   @override
-  String get childSafetyCheckStep1 => 'Turn off vehicle engine and secure parking brake.';
+  String get childSafetyCheckStep1 =>
+      'Turn off vehicle engine and secure parking brake.';
 
   @override
-  String get childSafetyCheckStep2 => 'Walk to the rear of the bus, looking under and between every seat.';
+  String get childSafetyCheckStep2 =>
+      'Walk to the rear of the bus, looking under and between every seat.';
 
   @override
-  String get childSafetyCheckStep3 => 'Verify no sleeping or unattended children remain.';
+  String get childSafetyCheckStep3 =>
+      'Verify no sleeping or unattended children remain.';
 
   @override
-  String get childSafetyCheckStep4 => 'Reach the back row and tap Confirm to capture rear GPS fix.';
+  String get childSafetyCheckStep4 =>
+      'Reach the back row and tap Confirm to capture rear GPS fix.';
 
   @override
   String get childSafetyCheckResultTitle => 'Child Inspection Result';
@@ -1522,37 +1621,47 @@ class AppLocalizationsLt extends AppLocalizations {
   String get childSafetyCheckChildFound => 'Child Found';
 
   @override
-  String get childSafetyCheckNumberOfChildrenFound => 'Number of Children Found: ';
+  String get childSafetyCheckNumberOfChildrenFound =>
+      'Number of Children Found: ';
 
   @override
-  String get childSafetyCheckChildDetailsLabel => 'Child details & seat location *';
+  String get childSafetyCheckChildDetailsLabel =>
+      'Child details & seat location *';
 
   @override
-  String get childSafetyCheckChildDetailsHint => 'e.g., Student found sleeping in Row 4 left seat. Safe and awake.';
+  String get childSafetyCheckChildDetailsHint =>
+      'e.g., Student found sleeping in Row 4 left seat. Safe and awake.';
 
   @override
-  String get childSafetyCheckCapturingGps => 'Capturing Rear GPS & Submitting...';
+  String get childSafetyCheckCapturingGps =>
+      'Capturing Rear GPS & Submitting...';
 
   @override
   String get childSafetyCheckConfirmButton => 'CONFIRM REAR INSPECTION';
 
   @override
-  String get childSafetyCheckSubmitReportButton => 'SUBMIT CHILD REPORT & REAR CHECK';
+  String get childSafetyCheckSubmitReportButton =>
+      'SUBMIT CHILD REPORT & REAR CHECK';
 
   @override
-  String get childSafetyCheckNotesRequiredWarning => 'Please enter notes describing the child location.';
+  String get childSafetyCheckNotesRequiredWarning =>
+      'Please enter notes describing the child location.';
 
   @override
-  String get childSafetyCheckSuccessMessage => 'Child Safety Check confirmed successfully. Rear GPS recorded.';
+  String get childSafetyCheckSuccessMessage =>
+      'Child Safety Check confirmed successfully. Rear GPS recorded.';
 
   @override
-  String get childSafetyCheckChildReportedDialogTitle => 'Child Reported on Bus';
+  String get childSafetyCheckChildReportedDialogTitle =>
+      'Child Reported on Bus';
 
   @override
-  String get childSafetyCheckChildReportedDialogBody => 'School dispatch and supervisors have been alerted immediately.\n\nPlease stay with the student and follow district emergency protocol. Do not leave the vehicle until authorized.';
+  String get childSafetyCheckChildReportedDialogBody =>
+      'School dispatch and supervisors have been alerted immediately.\n\nPlease stay with the student and follow district emergency protocol. Do not leave the vehicle until authorized.';
 
   @override
-  String get childSafetyCheckAcknowledgeProceedButton => 'Acknowledge & Proceed';
+  String get childSafetyCheckAcknowledgeProceedButton =>
+      'Acknowledge & Proceed';
 
   @override
   String get homeMenuChildSafetyCheck => 'Child Safety Check';
@@ -1561,7 +1670,8 @@ class AppLocalizationsLt extends AppLocalizations {
   String get childSafetyAwayWarningTitle => 'Away from Depot Location';
 
   @override
-  String get childSafetyAwayWarningBody => 'You are not at the depot location. Please go to the depot location and perform the Child Safety Check there.';
+  String get childSafetyAwayWarningBody =>
+      'You are not at the depot location. Please go to the depot location and perform the Child Safety Check there.';
 
   @override
   String get childSafetyOptionOk => 'OK';
@@ -1570,10 +1680,12 @@ class AppLocalizationsLt extends AppLocalizations {
   String get childSafetyOptionMarkHere => 'No, Mark Here Only';
 
   @override
-  String get childSafetyConfirmAwayTitle => 'Warning: Marking Away from Location';
+  String get childSafetyConfirmAwayTitle =>
+      'Warning: Marking Away from Location';
 
   @override
-  String get childSafetyConfirmAwayBody => 'You are about to mark the Child Safety Check away from the designated depot location. Are you sure you want to proceed?';
+  String get childSafetyConfirmAwayBody =>
+      'You are about to mark the Child Safety Check away from the designated depot location. Are you sure you want to proceed?';
 
   @override
   String get childSafetyOptionCancel => 'Cancel';

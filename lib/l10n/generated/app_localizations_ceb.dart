@@ -1,3 +1,5 @@
+// ignore: unused_import
+import 'package:intl/intl.dart' as intl;
 import 'app_localizations.dart';
 
 // ignore_for_file: type=lint
@@ -36,7 +38,8 @@ class AppLocalizationsCeb extends AppLocalizations {
   }
 
   @override
-  String get childrenNoGuardians => 'Walay awtorisado nga mga tigbantay nga narehistro alang niini nga bata.';
+  String get childrenNoGuardians =>
+      'Walay awtorisado nga mga tigbantay nga narehistro alang niini nga bata.';
 
   @override
   String get childrenStatusDropped => 'Gihulog';
@@ -66,15 +69,18 @@ class AppLocalizationsCeb extends AppLocalizations {
   String get drillChecklistEvacuated => 'Gipabakwit';
 
   @override
-  String drillChecklistEvacuatedProgress(Object evacuatedCount, Object totalCount) {
+  String drillChecklistEvacuatedProgress(
+      Object evacuatedCount, Object totalCount) {
     return 'Gipabakwit: $evacuatedCount/$totalCount';
   }
 
   @override
-  String get drillChecklistNoAbsentStudents => 'Walay absent nga mga estudyante.';
+  String get drillChecklistNoAbsentStudents =>
+      'Walay absent nga mga estudyante.';
 
   @override
-  String get drillChecklistNoStudentsOnBus => 'Walay mga estudyante nga gimarkahan sa bus.';
+  String get drillChecklistNoStudentsOnBus =>
+      'Walay mga estudyante nga gimarkahan sa bus.';
 
   @override
   String get drillChecklistNotOnBus => 'WALA SA BUS';
@@ -104,22 +110,27 @@ class AppLocalizationsCeb extends AppLocalizations {
   }
 
   @override
-  String get drillEvidenceConfirmMessage => 'Sigurado ka ba nga gusto nimong isumite kini nga drill log? Kini nga aksyon dili na mabawi.';
+  String get drillEvidenceConfirmMessage =>
+      'Sigurado ka ba nga gusto nimong isumite kini nga drill log? Kini nga aksyon dili na mabawi.';
 
   @override
-  String get drillEvidenceConfirmSubmission => 'Kumpirmahi ang Pagsumite sa Drill';
+  String get drillEvidenceConfirmSubmission =>
+      'Kumpirmahi ang Pagsumite sa Drill';
 
   @override
-  String get drillEvidenceDriverNotesHint => 'Ihulagway ang pagpatuman sa drill, kinaiya sa estudyante, mga agianan sa paggawas nga gigamit, ug bisan unsang mga eksepsiyon nga naobserbahan...';
+  String get drillEvidenceDriverNotesHint =>
+      'Ihulagway ang pagpatuman sa drill, kinaiya sa estudyante, mga agianan sa paggawas nga gigamit, ug bisan unsang mga eksepsiyon nga naobserbahan...';
 
   @override
-  String get drillEvidenceDriverNotesLabel => 'Mga Nota sa Driver (Minimum 10 ka karakter):';
+  String get drillEvidenceDriverNotesLabel =>
+      'Mga Nota sa Driver (Minimum 10 ka karakter):';
 
   @override
   String get drillEvidenceFailed => 'Napakyas ang Pagsumite';
 
   @override
-  String get drillEvidenceMandatoryWarning => 'Kinahanglan ang labing menos 1 ka litrato o video nga ebidensya aron isumite ang drill.';
+  String get drillEvidenceMandatoryWarning =>
+      'Kinahanglan ang labing menos 1 ka litrato o video nga ebidensya aron isumite ang drill.';
 
   @override
   String get drillEvidenceRecordVideo => 'Irehistro ang Video';
@@ -140,7 +151,8 @@ class AppLocalizationsCeb extends AppLocalizations {
   String get drillEvidenceSuccess => 'Malampuson ang Pagsumite!';
 
   @override
-  String get drillEvidenceSuccessMessage => 'Ang evacuation drill log malampusong na-upload ug naghuwat sa pag-apruba.';
+  String get drillEvidenceSuccessMessage =>
+      'Ang evacuation drill log malampusong na-upload ug naghuwat sa pag-apruba.';
 
   @override
   String get drillEvidenceTakePhoto => 'Pagkuha og Litrato';
@@ -149,7 +161,8 @@ class AppLocalizationsCeb extends AppLocalizations {
   String get drillEvidenceTitle => 'Mandatory nga Ebidensya sa Drill';
 
   @override
-  String get drillEvidenceUploading => 'Gi-upload ang ebidensya ug data sa checklist';
+  String get drillEvidenceUploading =>
+      'Gi-upload ang ebidensya ug data sa checklist';
 
   @override
   String drillRosterBus(Object busNumber) {
@@ -165,7 +178,8 @@ class AppLocalizationsCeb extends AppLocalizations {
   String get drillRosterMarkAttendance => 'Markahi ang Pagtambong';
 
   @override
-  String get drillRosterNoStudents => 'Walay mga estudyante nga narehistro niini nga ruta.';
+  String get drillRosterNoStudents =>
+      'Walay mga estudyante nga narehistro niini nga ruta.';
 
   @override
   String drillRosterPresentCount(Object presentCount, Object totalCount) {
@@ -238,7 +252,8 @@ class AppLocalizationsCeb extends AppLocalizations {
   }
 
   @override
-  String get drillSummaryEvidenceTitle => 'Mga Attachment sa Media sa Ebidensya';
+  String get drillSummaryEvidenceTitle =>
+      'Mga Attachment sa Media sa Ebidensya';
 
   @override
   String get drillSummaryGps => 'Mga Koordinasyon sa GPS';
@@ -302,10 +317,12 @@ class AppLocalizationsCeb extends AppLocalizations {
   String get drillTypeClassification => 'Pilia ang klasipikasyon sa drill:';
 
   @override
-  String get drillTypeCustomHint => 'Isulod ang custom nga klase sa evacuation drill...';
+  String get drillTypeCustomHint =>
+      'Isulod ang custom nga klase sa evacuation drill...';
 
   @override
-  String get drillTypeInvalidState => 'Dili balido nga estado sa sakyanan o ruta.';
+  String get drillTypeInvalidState =>
+      'Dili balido nga estado sa sakyanan o ruta.';
 
   @override
   String get drillTypeNameBusFire => 'Sunog sa Bus';
@@ -314,7 +331,8 @@ class AppLocalizationsCeb extends AppLocalizations {
   String get drillTypeNameDangerZone => 'Delikado nga Sona';
 
   @override
-  String get drillTypeNameDriverIncapacitation => 'Pagka-incapacitate sa Driver';
+  String get drillTypeNameDriverIncapacitation =>
+      'Pagka-incapacitate sa Driver';
 
   @override
   String get drillTypeNameEquipmentOrientation => 'Orientasyon sa Kagamitan';
@@ -352,13 +370,15 @@ class AppLocalizationsCeb extends AppLocalizations {
   String get drillTypeSelectRoute => 'Pilia ang Ruta:';
 
   @override
-  String get drillTypeSpecifyCustom => 'Ipiho ang Deskripsyon sa Klase sa Drill:';
+  String get drillTypeSpecifyCustom =>
+      'Ipiho ang Deskripsyon sa Klase sa Drill:';
 
   @override
   String get drillTypeTitle => 'Pilia ang Klase sa Drill';
 
   @override
-  String get drillTypeWarning => 'Siguroha nga ang sakyanan nakaparada nga luwas sa dili pa magsugod sa pagpatuman.';
+  String get drillTypeWarning =>
+      'Siguroha nga ang sakyanan nakaparada nga luwas sa dili pa magsugod sa pagpatuman.';
 
   @override
   String get drillsAssignedVehicle => 'Gi-assign nga Sakyanan';
@@ -380,7 +400,8 @@ class AppLocalizationsCeb extends AppLocalizations {
   }
 
   @override
-  String get drillsNoRoutesAvailable => 'Walay mga ruta nga anaa aron magsugod og drill.';
+  String get drillsNoRoutesAvailable =>
+      'Walay mga ruta nga anaa aron magsugod og drill.';
 
   @override
   String get drillsShowSummary => 'Ipakita ang Summary';
@@ -400,7 +421,8 @@ class AppLocalizationsCeb extends AppLocalizations {
   String get drillsVehicleOutOfService => 'Sakyanan Wala sa Serbisyo';
 
   @override
-  String get drillsVehicleOutOfServiceMessage => 'Kini nga sakyanan kasamtangang wala sa serbisyo ug dili magamit alang sa mga drills.';
+  String get drillsVehicleOutOfServiceMessage =>
+      'Kini nga sakyanan kasamtangang wala sa serbisyo ug dili magamit alang sa mga drills.';
 
   @override
   String get driverDetailsCdlClassLabel => 'Klase sa CDL';
@@ -487,13 +509,15 @@ class AppLocalizationsCeb extends AppLocalizations {
   }
 
   @override
-  String get driverDetailsTapToView => 'Pindota aron Tan-awon ang Dokumento sa DL';
+  String get driverDetailsTapToView =>
+      'Pindota aron Tan-awon ang Dokumento sa DL';
 
   @override
   String get driverDetailsTitle => 'Mga Detalye sa Driver';
 
   @override
-  String get dvirCategoryBusSafetySystems => 'Mga Sistema sa Kaluwasan nga Espesipiko sa Bus';
+  String get dvirCategoryBusSafetySystems =>
+      'Mga Sistema sa Kaluwasan nga Espesipiko sa Bus';
 
   @override
   String get dvirCategoryCouplingDevices => 'Mga Device sa Pagkonektar';
@@ -505,7 +529,8 @@ class AppLocalizationsCeb extends AppLocalizations {
   String get dvirCategoryHorn => 'Baho';
 
   @override
-  String get dvirCategoryLightingReflectors => 'Mga Device sa Pagdan-ag ug Reflector';
+  String get dvirCategoryLightingReflectors =>
+      'Mga Device sa Pagdan-ag ug Reflector';
 
   @override
   String get dvirCategoryMirrors => 'Mga Salamin sa Luyo';
@@ -514,7 +539,8 @@ class AppLocalizationsCeb extends AppLocalizations {
   String get dvirCategoryParkingBrake => 'Parking Brake';
 
   @override
-  String get dvirCategoryPassengerSeating => 'Paglingkod ug Restraints sa Pasahero';
+  String get dvirCategoryPassengerSeating =>
+      'Paglingkod ug Restraints sa Pasahero';
 
   @override
   String get dvirCategoryServiceBrakes => 'Mga Service Brake';
@@ -541,7 +567,8 @@ class AppLocalizationsCeb extends AppLocalizations {
   String get dvirPostTripDefectButton => 'DEPEKTO';
 
   @override
-  String get dvirPostTripDefectWithoutPhotoTitle => 'Pagreport sa Depekto nga Walay Litrato';
+  String get dvirPostTripDefectWithoutPhotoTitle =>
+      'Pagreport sa Depekto nga Walay Litrato';
 
   @override
   String dvirPostTripDefectWithoutPhotoWarning(Object zones) {
@@ -554,31 +581,37 @@ class AppLocalizationsCeb extends AppLocalizations {
   }
 
   @override
-  String get dvirPostTripNotesDefectHint => 'Isulod ang mga detalye sa kabalaka sa kaluwasan...';
+  String get dvirPostTripNotesDefectHint =>
+      'Isulod ang mga detalye sa kabalaka sa kaluwasan...';
 
   @override
-  String get dvirPostTripNotesLabel => 'MGA NOTA (MANDATORY SA DEPEKTO) & LITRATO';
+  String get dvirPostTripNotesLabel =>
+      'MGA NOTA (MANDATORY SA DEPEKTO) & LITRATO';
 
   @override
   String get dvirPostTripPhotoLabel => 'PHOTO (OPTIONAL)';
 
   @override
-  String get dvirPostTripNotesPassedHint => 'Pilia ang DEPEKTO aron isulod ang mga detalye sa kabalaka sa kaluwasan...';
+  String get dvirPostTripNotesPassedHint =>
+      'Pilia ang DEPEKTO aron isulod ang mga detalye sa kabalaka sa kaluwasan...';
 
   @override
   String get dvirPostTripOdometerHeader => 'Kasalukuyang Pagbasa sa Odometer';
 
   @override
-  String get dvirPostTripOdometerInstructions => 'Isulod ang pagbasa sa mileage eksakto sama sa gipakita sa instrument panel sa bus:';
+  String get dvirPostTripOdometerInstructions =>
+      'Isulod ang pagbasa sa mileage eksakto sama sa gipakita sa instrument panel sa bus:';
 
   @override
   String get dvirPostTripOdometerLabel => 'Odometer (Milya)';
 
   @override
-  String get dvirPostTripOdometerTitle => 'METRIC SA ORAS SA PAGDAGAN SA SAKYANAN';
+  String get dvirPostTripOdometerTitle =>
+      'METRIC SA ORAS SA PAGDAGAN SA SAKYANAN';
 
   @override
-  String get dvirPostTripOdometerWarning => 'Palihug isulod ang pagbasa sa odometer sa dili pa mopadayon.';
+  String get dvirPostTripOdometerWarning =>
+      'Palihug isulod ang pagbasa sa odometer sa dili pa mopadayon.';
 
   @override
   String get dvirPostTripPassButton => 'PASAR';
@@ -593,7 +626,8 @@ class AppLocalizationsCeb extends AppLocalizations {
   String get dvirPostTripSignatureCaptured => 'Nakuha ang pirma.';
 
   @override
-  String get dvirPostTripSignatureCert => 'Ako nagpamatuod nga kini nga report sa checklist sa paglakaw-lakaw sa sakyanan nahuman subay sa mga regulasyon sa FMCSA 396.11.';
+  String get dvirPostTripSignatureCert =>
+      'Ako nagpamatuod nga kini nga report sa checklist sa paglakaw-lakaw sa sakyanan nahuman subay sa mga regulasyon sa FMCSA 396.11.';
 
   @override
   String get dvirPostTripSignatureTitle => 'Pag-verify sa Pirma sa Driver';
@@ -615,10 +649,12 @@ class AppLocalizationsCeb extends AppLocalizations {
   }
 
   @override
-  String get dvirPreTripAcknowledgmentText => 'Ako nagpamatuod nga akong nasusi ang katapusang gisumite nga report sa depekto ug napamatud-an ang mga pag-ayo (kung aduna man) ug nagpahayag nga ang bus luwas alang sa operasyon.';
+  String get dvirPreTripAcknowledgmentText =>
+      'Ako nagpamatuod nga akong nasusi ang katapusang gisumite nga report sa depekto ug napamatud-an ang mga pag-ayo (kung aduna man) ug nagpahayag nga ang bus luwas alang sa operasyon.';
 
   @override
-  String get dvirPreTripActiveMessage => 'Kini nga sakyanan Aktibo ug walay bukas nga depekto. Kini napamatud-an ug luwas alang sa operasyon.';
+  String get dvirPreTripActiveMessage =>
+      'Kini nga sakyanan Aktibo ug walay bukas nga depekto. Kini napamatud-an ug luwas alang sa operasyon.';
 
   @override
   String dvirPreTripActiveRoute(Object routeName) {
@@ -626,7 +662,8 @@ class AppLocalizationsCeb extends AppLocalizations {
   }
 
   @override
-  String get dvirPreTripAttentionRequiredTitle => 'KINAHANGLAN ANG PAGTAGAD: MGA DEPEKTO SA MIAGING ADLAW NGA NALISTA';
+  String get dvirPreTripAttentionRequiredTitle =>
+      'KINAHANGLAN ANG PAGTAGAD: MGA DEPEKTO SA MIAGING ADLAW NGA NALISTA';
 
   @override
   String dvirPreTripBusNumber(Object busNumber) {
@@ -642,16 +679,20 @@ class AppLocalizationsCeb extends AppLocalizations {
   }
 
   @override
-  String get dvirPreTripNoPriorDefects => 'Walay Nalista nga mga Depekto Kaniadto';
+  String get dvirPreTripNoPriorDefects =>
+      'Walay Nalista nga mga Depekto Kaniadto';
 
   @override
-  String get dvirPreTripNoPriorDefectsMessage => 'Kini nga sakyanan gi-report nga limpyo sa miaging post-trip shift inspection.';
+  String get dvirPreTripNoPriorDefectsMessage =>
+      'Kini nga sakyanan gi-report nga limpyo sa miaging post-trip shift inspection.';
 
   @override
-  String get dvirPreTripNoRepairsNeeded => 'Walay kinahanglan nga pag-ayo alang sa luwas nga operasyon.';
+  String get dvirPreTripNoRepairsNeeded =>
+      'Walay kinahanglan nga pag-ayo alang sa luwas nga operasyon.';
 
   @override
-  String get dvirPreTripOutOfServiceMessage => 'Kini nga sakyanan Wala sa Serbisyo alang sa pag-ayo/maintenance. Ang mga kabalaka sa kaluwasan kinahanglang sulbaron sa mga kawani sa tindahan sa dili pa ipadala.';
+  String get dvirPreTripOutOfServiceMessage =>
+      'Kini nga sakyanan Wala sa Serbisyo alang sa pag-ayo/maintenance. Ang mga kabalaka sa kaluwasan kinahanglang sulbaron sa mga kawani sa tindahan sa dili pa ipadala.';
 
   @override
   String get dvirPreTripOutofServiceButton => 'SAKYANAN WALA SA SERBISYO';
@@ -667,10 +708,12 @@ class AppLocalizationsCeb extends AppLocalizations {
   }
 
   @override
-  String get dvirPreTripReportNewDefectsButton => 'I-REPORT ANG BAG-ONG MGA DEPEKTO';
+  String get dvirPreTripReportNewDefectsButton =>
+      'I-REPORT ANG BAG-ONG MGA DEPEKTO';
 
   @override
-  String get dvirPreTripReportNewDefectsDisabled => 'Ang pagreport sa bag-ong mga depekto gi-disable atol sa pag-ayo.';
+  String get dvirPreTripReportNewDefectsDisabled =>
+      'Ang pagreport sa bag-ong mga depekto gi-disable atol sa pag-ayo.';
 
   @override
   String dvirPreTripResolutionStatus(Object status) {
@@ -687,7 +730,8 @@ class AppLocalizationsCeb extends AppLocalizations {
   String get dvirPreTripSignOffTitle => 'PIRMAHI ARON MOPADAYON SA WALKAROUND';
 
   @override
-  String get dvirPreTripSignedSuccess => 'Malampusong napirmahan ang verification. Na-unlock ang Pre-Trip.';
+  String get dvirPreTripSignedSuccess =>
+      'Malampusong napirmahan ang verification. Na-unlock ang Pre-Trip.';
 
   @override
   String get dvirPreTripSubmitVerificationButton => 'ISUMITE ANG VERIFICATION';
@@ -713,10 +757,12 @@ class AppLocalizationsCeb extends AppLocalizations {
   String get dvirSigSave => 'I-SAVE ANG PIRMA';
 
   @override
-  String get dvirSigTapToDraw => 'PINDOTA ARON IDROWING ANG PIRMA (KINAHANGLAN)';
+  String get dvirSigTapToDraw =>
+      'PINDOTA ARON IDROWING ANG PIRMA (KINAHANGLAN)';
 
   @override
-  String get dvirSigWatermark => 'Pirmahi nga Vertikal (Gikan sa Ubos Paingon sa Ibabaw)';
+  String get dvirSigWatermark =>
+      'Pirmahi nga Vertikal (Gikan sa Ubos Paingon sa Ibabaw)';
 
   @override
   String get forgotPasswordCancel => 'Kanselahon';
@@ -725,13 +771,15 @@ class AppLocalizationsCeb extends AppLocalizations {
   String get forgotPasswordEmailLabel => 'Email';
 
   @override
-  String get forgotPasswordInvalidEmail => 'Palihug isulod ang balido nga email';
+  String get forgotPasswordInvalidEmail =>
+      'Palihug isulod ang balido nga email';
 
   @override
   String get forgotPasswordSend => 'Ipadala';
 
   @override
-  String get forgotPasswordSuccess => 'Kung kana nga email naglungtad, usa ka reset link ang gipadala.';
+  String get forgotPasswordSuccess =>
+      'Kung kana nga email naglungtad, usa ka reset link ang gipadala.';
 
   @override
   String get genericBack => 'BALIK';
@@ -781,7 +829,8 @@ class AppLocalizationsCeb extends AppLocalizations {
   String get homeDispatchBlockedTitle => 'Nababag ang Dispatch';
 
   @override
-  String get homeErrorNoRoutesPreTrip => 'Walay mga ruta nga anaa aron himoon ang Pre-Trip.';
+  String get homeErrorNoRoutesPreTrip =>
+      'Walay mga ruta nga anaa aron himoon ang Pre-Trip.';
 
   @override
   String homeFailedToStartTrip(Object error) {
@@ -815,7 +864,8 @@ class AppLocalizationsCeb extends AppLocalizations {
   String get homeMenuReportDefects => 'Report Defects';
 
   @override
-  String get homeErrorNoRoutesReportDefects => 'No routes available to report defects';
+  String get homeErrorNoRoutesReportDefects =>
+      'No routes available to report defects';
 
   @override
   String get homeNoRoutes => 'Walay mga ruta nga anaa';
@@ -833,10 +883,12 @@ class AppLocalizationsCeb extends AppLocalizations {
   String get homeTitle => 'Home';
 
   @override
-  String get homeVehicleOutOfServiceDefault => 'Ang sakyanan kasamtangang WALA_SA_SERBISYO.';
+  String get homeVehicleOutOfServiceDefault =>
+      'Ang sakyanan kasamtangang WALA_SA_SERBISYO.';
 
   @override
-  String get homeVehicleReady => 'Ang sakyanan andam na ug napamatud-an alang sa luwas nga operasyon.';
+  String get homeVehicleReady =>
+      'Ang sakyanan andam na ug napamatud-an alang sa luwas nga operasyon.';
 
   @override
   String get languageTitle => 'Pinulongan';
@@ -857,7 +909,8 @@ class AppLocalizationsCeb extends AppLocalizations {
   String get loginErrorFailed => 'Napakyas ang login. Palihug sulayi pag-usab.';
 
   @override
-  String get loginErrorInvalidEmailOrPhone => 'Palihug isulod ang balido nga email o numero sa telepono';
+  String get loginErrorInvalidEmailOrPhone =>
+      'Palihug isulod ang balido nga email o numero sa telepono';
 
   @override
   String get loginForgotPassword => 'Nakalimot sa password?';
@@ -881,7 +934,8 @@ class AppLocalizationsCeb extends AppLocalizations {
   String get mapNo => 'Dili';
 
   @override
-  String get mapReconnectMessage => 'Kanunay nga napakyas ang pag-update sa lokasyon, Palihug susiha ang imong internet.';
+  String get mapReconnectMessage =>
+      'Kanunay nga napakyas ang pag-update sa lokasyon, Palihug susiha ang imong internet.';
 
   @override
   String get mapReconnectTitle => 'Tracker';
@@ -919,7 +973,8 @@ class AppLocalizationsCeb extends AppLocalizations {
   String get stopsDefaultLabel => 'Hunong';
 
   @override
-  String get stopsGenericError => 'Adunay sayop nga nahitabo. Palihug sulayi pag-usab.';
+  String get stopsGenericError =>
+      'Adunay sayop nga nahitabo. Palihug sulayi pag-usab.';
 
   @override
   String get stopsStatusComplete => 'kompleto';
@@ -936,7 +991,8 @@ class AppLocalizationsCeb extends AppLocalizations {
   String get stopsSubmittedSuccess => 'Malampusong gisumite';
 
   @override
-  String stopsSummary(Object done, Object selected, Object status, Object total) {
+  String stopsSummary(
+      Object done, Object selected, Object status, Object total) {
     return '$selected napili · $done/$total $status';
   }
 
@@ -964,7 +1020,8 @@ class AppLocalizationsCeb extends AppLocalizations {
   String get tripConfirmTitle => 'Tracker';
 
   @override
-  String get tripErrorLocationRequired => 'Kinahanglan ang permiso sa lokasyon aron magsugod og biyahe.';
+  String get tripErrorLocationRequired =>
+      'Kinahanglan ang permiso sa lokasyon aron magsugod og biyahe.';
 
   @override
   String get homeMenuPostCrashReporting => 'Post-Crash Report';
@@ -985,7 +1042,8 @@ class AppLocalizationsCeb extends AppLocalizations {
   }
 
   @override
-  String get crashLocationPickerSearchHint => 'Search Location (e.g. Market St.)';
+  String get crashLocationPickerSearchHint =>
+      'Search Location (e.g. Market St.)';
 
   @override
   String get crashLocationPickerTitle => 'Select Location on Map';
@@ -994,7 +1052,8 @@ class AppLocalizationsCeb extends AppLocalizations {
   String get crashLocationPickerTooltip => 'Confirm location';
 
   @override
-  String get incidentDashboardDescription => 'Select an action to proceed with incident management or view past reports.';
+  String get incidentDashboardDescription =>
+      'Select an action to proceed with incident management or view past reports.';
 
   @override
   String get incidentDashboardHeadline => 'Post-Crash Incident Reporting';
@@ -1003,7 +1062,8 @@ class AppLocalizationsCeb extends AppLocalizations {
   String get incidentDashboardLogNew => 'Log new crash';
 
   @override
-  String get incidentDashboardLogNewSubtitle => 'Initiate a new step by step crash report';
+  String get incidentDashboardLogNewSubtitle =>
+      'Initiate a new step by step crash report';
 
   @override
   String get incidentDashboardTitle => 'Post-Crash Incident';
@@ -1012,13 +1072,15 @@ class AppLocalizationsCeb extends AppLocalizations {
   String get incidentDashboardViewHistory => 'View History';
 
   @override
-  String get incidentDashboardViewHistorySubtitle => 'View previous crash reports and status';
+  String get incidentDashboardViewHistorySubtitle =>
+      'View previous crash reports and status';
 
   @override
   String get incidentDetailsAdminLetter => 'Admin Letter';
 
   @override
-  String get incidentDetailsAlcoholCountdown => 'DOT Alcohol Test Countdown (2-hour limit)';
+  String get incidentDetailsAlcoholCountdown =>
+      'DOT Alcohol Test Countdown (2-hour limit)';
 
   @override
   String get incidentDetailsBranchId => 'Branch ID';
@@ -1068,7 +1130,8 @@ class AppLocalizationsCeb extends AppLocalizations {
   String get incidentDetailsDriverUserId => 'Driver user ID';
 
   @override
-  String get incidentDetailsDrugCountdown => 'DOT Drug Test Countdown (8-hour limit)';
+  String get incidentDetailsDrugCountdown =>
+      'DOT Drug Test Countdown (8-hour limit)';
 
   @override
   String get incidentDetailsFatalityOccurred => 'Fatality Occurred';
@@ -1079,7 +1142,8 @@ class AppLocalizationsCeb extends AppLocalizations {
   }
 
   @override
-  String get incidentDetailsInjuriesMedTreatment => 'Injuries Requiring Medical Treatment';
+  String get incidentDetailsInjuriesMedTreatment =>
+      'Injuries Requiring Medical Treatment';
 
   @override
   String get incidentDetailsLawEnforcement => 'Law enforcement agency';
@@ -1104,13 +1168,16 @@ class AppLocalizationsCeb extends AppLocalizations {
   String get incidentDetailsNo => 'No';
 
   @override
-  String get incidentDetailsNoMediaAttachments => 'No photos or videos attached.';
+  String get incidentDetailsNoMediaAttachments =>
+      'No photos or videos attached.';
 
   @override
-  String get incidentDetailsNoStudentsOnboard => 'No students were marked onboard during the incident.';
+  String get incidentDetailsNoStudentsOnboard =>
+      'No students were marked onboard during the incident.';
 
   @override
-  String get incidentDetailsNotificationsDesc => 'Generate notification reports and send templated letters to district supervisors or administration.';
+  String get incidentDetailsNotificationsDesc =>
+      'Generate notification reports and send templated letters to district supervisors or administration.';
 
   @override
   String get incidentDetailsNotificationsTitle => 'Transmittal Notifications';
@@ -1122,7 +1189,8 @@ class AppLocalizationsCeb extends AppLocalizations {
   String get incidentDetailsPoliceReport => 'Police Report Number';
 
   @override
-  String get incidentDetailsPrePopulatedLetter => 'Pre-populated transmission letter:';
+  String get incidentDetailsPrePopulatedLetter =>
+      'Pre-populated transmission letter:';
 
   @override
   String get incidentDetailsRegulatoryBasis => 'Regulatory Basis:';
@@ -1163,7 +1231,8 @@ class AppLocalizationsCeb extends AppLocalizations {
   }
 
   @override
-  String get incidentDetailsTestingRequiredTitle => 'DOT post-crash testing required';
+  String get incidentDetailsTestingRequiredTitle =>
+      'DOT post-crash testing required';
 
   @override
   String incidentDetailsTimerStatus(Object status) {
@@ -1180,7 +1249,8 @@ class AppLocalizationsCeb extends AppLocalizations {
   String get incidentDetailsYes => 'Yes';
 
   @override
-  String get incidentHistoryEmpty => 'No incident logs registered for this vehicle.';
+  String get incidentHistoryEmpty =>
+      'No incident logs registered for this vehicle.';
 
   @override
   String incidentHistoryFailed(Object error) {
@@ -1188,7 +1258,8 @@ class AppLocalizationsCeb extends AppLocalizations {
   }
 
   @override
-  String incidentHistoryItemSubtitle(Object busNumber, Object testingStatus, Object time) {
+  String incidentHistoryItemSubtitle(
+      Object busNumber, Object testingStatus, Object time) {
     return 'Time: $time Bus: $busNumber Testing: $testingStatus';
   }
 
@@ -1224,7 +1295,8 @@ class AppLocalizationsCeb extends AppLocalizations {
   String get incidentIntakeCaptureScenePhoto => 'Capture Incident Scene Photo';
 
   @override
-  String get incidentIntakeCitationSubtitle => 'Was a moving traffic violation citation issued to the school bus driver?';
+  String get incidentIntakeCitationSubtitle =>
+      'Was a moving traffic violation citation issued to the school bus driver?';
 
   @override
   String get incidentIntakeCitationTitle => 'Citation Issued?';
@@ -1244,7 +1316,8 @@ class AppLocalizationsCeb extends AppLocalizations {
   }
 
   @override
-  String get incidentIntakeDriverNotesHint => 'Enter any additional notes regarding the collision...';
+  String get incidentIntakeDriverNotesHint =>
+      'Enter any additional notes regarding the collision...';
 
   @override
   String get incidentIntakeDriverNotesTitle => 'Driver Incident Notes';
@@ -1258,7 +1331,8 @@ class AppLocalizationsCeb extends AppLocalizations {
   String get incidentIntakeEvidenceTitle => 'Attach Evidence (Photos) *';
 
   @override
-  String get incidentIntakeFatalitySubtitle => 'Did any fatalities occur as a result of this crash?';
+  String get incidentIntakeFatalitySubtitle =>
+      'Did any fatalities occur as a result of this crash?';
 
   @override
   String get incidentIntakeFatalityTitle => 'Fatality Occurred?';
@@ -1270,37 +1344,47 @@ class AppLocalizationsCeb extends AppLocalizations {
   String get incidentIntakeHistoryTooltip => 'View history';
 
   @override
-  String get incidentIntakeInjuriesSubtitle => 'Did any person get a physical injury requiring immediate medical treatment away from the scene?';
+  String get incidentIntakeInjuriesSubtitle =>
+      'Did any person get a physical injury requiring immediate medical treatment away from the scene?';
 
   @override
-  String get incidentIntakeInjuriesTitle => 'Injuries Requiring Medical Treatment?';
+  String get incidentIntakeInjuriesTitle =>
+      'Injuries Requiring Medical Treatment?';
 
   @override
-  String get incidentIntakeInjuryNotesError => 'Injury notes are mandatory for injured students';
+  String get incidentIntakeInjuryNotesError =>
+      'Injury notes are mandatory for injured students';
 
   @override
-  String get incidentIntakeInjuryNotesLabel => 'Injury notes / details (mandatory) *';
+  String get incidentIntakeInjuryNotesLabel =>
+      'Injury notes / details (mandatory) *';
 
   @override
   String get incidentIntakeInjurySeverityLabel => 'Injury Severity *';
 
   @override
-  String get incidentIntakeLawEnforcementAgencyError => 'Please enter law enforcement agency';
+  String get incidentIntakeLawEnforcementAgencyError =>
+      'Please enter law enforcement agency';
 
   @override
-  String get incidentIntakeLawEnforcementAgencyLabel => 'Law enforcement agency (e.g. State Highway Patrol)*';
+  String get incidentIntakeLawEnforcementAgencyLabel =>
+      'Law enforcement agency (e.g. State Highway Patrol)*';
 
   @override
-  String get incidentIntakeLawEnforcementTitle => 'Law enforcement and police report';
+  String get incidentIntakeLawEnforcementTitle =>
+      'Law enforcement and police report';
 
   @override
-  String get incidentIntakeLocationDescError => 'Please enter location description';
+  String get incidentIntakeLocationDescError =>
+      'Please enter location description';
 
   @override
-  String get incidentIntakeLocationDescLabel => 'Location Description (e.g. Market St & 5th Ave) *';
+  String get incidentIntakeLocationDescLabel =>
+      'Location Description (e.g. Market St & 5th Ave) *';
 
   @override
-  String get incidentIntakeMedicalFacilityLabel => 'Medical facility transported to';
+  String get incidentIntakeMedicalFacilityLabel =>
+      'Medical facility transported to';
 
   @override
   String get incidentIntakeNoMatchingStudents => 'No matching students.';
@@ -1309,19 +1393,23 @@ class AppLocalizationsCeb extends AppLocalizations {
   String get incidentIntakeNoStudentsFound => 'No students found.';
 
   @override
-  String get incidentIntakeNoStudentsOnboard => 'No students on board, please press NEXT to continue.';
+  String get incidentIntakeNoStudentsOnboard =>
+      'No students on board, please press NEXT to continue.';
 
   @override
-  String get incidentIntakeNoStudentsRoute => 'No students registered for this route.';
+  String get incidentIntakeNoStudentsRoute =>
+      'No students registered for this route.';
 
   @override
-  String get incidentIntakeOfficerNameError => 'Please enter the officer\'s name.';
+  String get incidentIntakeOfficerNameError =>
+      'Please enter the officer\'s name.';
 
   @override
   String get incidentIntakeOfficerNameLabel => 'Officer name*';
 
   @override
-  String get incidentIntakePoliceReportNumberError => 'Please enter the police report number';
+  String get incidentIntakePoliceReportNumberError =>
+      'Please enter the police report number';
 
   @override
   String get incidentIntakePoliceReportNumberLabel => 'Police report number *';
@@ -1373,7 +1461,8 @@ class AppLocalizationsCeb extends AppLocalizations {
   String get incidentIntakeTitle => 'Post-Crash Incident Intake';
 
   @override
-  String get incidentIntakeTowedSubtitle => 'Did any vehicle receive disabling damage requiring it to be towed from the scene?';
+  String get incidentIntakeTowedSubtitle =>
+      'Did any vehicle receive disabling damage requiring it to be towed from the scene?';
 
   @override
   String get incidentIntakeTowedTitle => 'Vehicle towed?';
@@ -1390,7 +1479,8 @@ class AppLocalizationsCeb extends AppLocalizations {
   String get dvirPreTripClose => 'Close up';
 
   @override
-  String get dvirPreTripDriverCommentsLabel => 'Driver comments / notes (optional)';
+  String get dvirPreTripDriverCommentsLabel =>
+      'Driver comments / notes (optional)';
 
   @override
   String get dvirPreTripNoComments => 'No comments added.';
@@ -1412,7 +1502,8 @@ class AppLocalizationsCeb extends AppLocalizations {
   String get dvirPreTripSigMissing => 'Signature is missing.';
 
   @override
-  String get dvirPreTripSignDefectWarning => 'Please sign to verify repair of previous defects.';
+  String get dvirPreTripSignDefectWarning =>
+      'Please sign to verify repair of previous defects.';
 
   @override
   String get dvirPreTripStepSignOff => 'Sign off';
@@ -1436,7 +1527,8 @@ class AppLocalizationsCeb extends AppLocalizations {
   String get dvirPreTripVerifiedRepairStatus => 'Verified Repair Status:';
 
   @override
-  String get dvirPreTripVerifyCheckWarning => 'Please verify that all reported defects have been repaired by checking the box next to each defect.';
+  String get dvirPreTripVerifyCheckWarning =>
+      'Please verify that all reported defects have been repaired by checking the box next to each defect.';
 
   @override
   String get dvirPreTripYourComments => 'Your comments:';
@@ -1445,7 +1537,8 @@ class AppLocalizationsCeb extends AppLocalizations {
   String get countryPickerNoCountries => 'No countries found';
 
   @override
-  String get countryPickerSearchHint => 'Search by country name, code, or dial code...';
+  String get countryPickerSearchHint =>
+      'Search by country name, code, or dial code...';
 
   @override
   String get countryPickerTitle => 'Select country';
@@ -1469,7 +1562,8 @@ class AppLocalizationsCeb extends AppLocalizations {
   String get depotArrivalDetectedTitle => 'Depot Arrival Detected';
 
   @override
-  String get depotArrivalDetectedMessage => 'The bus is parked at the depot. Would you like to end the trip and start the mandatory sleeping child safety check now?';
+  String get depotArrivalDetectedMessage =>
+      'The bus is parked at the depot. Would you like to end the trip and start the mandatory sleeping child safety check now?';
 
   @override
   String get depotArrivalEndTripAndStartCheck => 'End Trip & Start Check';
@@ -1478,19 +1572,24 @@ class AppLocalizationsCeb extends AppLocalizations {
   String get childSafetyCheckTitle => 'Mandatory Child Safety Check';
 
   @override
-  String get childSafetyCheckTimeExpiredTitle => 'TIME EXPIRED - DISPATCH ALERTED';
+  String get childSafetyCheckTimeExpiredTitle =>
+      'TIME EXPIRED - DISPATCH ALERTED';
 
   @override
-  String get childSafetyCheckMandatoryPostRouteTitle => 'MANDATORY POST-ROUTE CHECK';
+  String get childSafetyCheckMandatoryPostRouteTitle =>
+      'MANDATORY POST-ROUTE CHECK';
 
   @override
-  String get childSafetyCheckTimeExpiredSubtitle => 'Submit rear inspection immediately to record compliance.';
+  String get childSafetyCheckTimeExpiredSubtitle =>
+      'Submit rear inspection immediately to record compliance.';
 
   @override
-  String get childSafetyCheckMandatoryPostRouteSubtitle => 'Walk down the center aisle to the rear. Inspect under all seats.';
+  String get childSafetyCheckMandatoryPostRouteSubtitle =>
+      'Walk down the center aisle to the rear. Inspect under all seats.';
 
   @override
-  String get childSafetyCheckTimeRemainingHeader => 'Time Remaining to Inspect Bus';
+  String get childSafetyCheckTimeRemainingHeader =>
+      'Time Remaining to Inspect Bus';
 
   @override
   String childSafetyCheckRouteLabel(String routeName) {
@@ -1501,16 +1600,20 @@ class AppLocalizationsCeb extends AppLocalizations {
   String get childSafetyCheckInspectionChecklistTitle => 'Inspection Checklist';
 
   @override
-  String get childSafetyCheckStep1 => 'Turn off vehicle engine and secure parking brake.';
+  String get childSafetyCheckStep1 =>
+      'Turn off vehicle engine and secure parking brake.';
 
   @override
-  String get childSafetyCheckStep2 => 'Walk to the rear of the bus, looking under and between every seat.';
+  String get childSafetyCheckStep2 =>
+      'Walk to the rear of the bus, looking under and between every seat.';
 
   @override
-  String get childSafetyCheckStep3 => 'Verify no sleeping or unattended children remain.';
+  String get childSafetyCheckStep3 =>
+      'Verify no sleeping or unattended children remain.';
 
   @override
-  String get childSafetyCheckStep4 => 'Reach the back row and tap Confirm to capture rear GPS fix.';
+  String get childSafetyCheckStep4 =>
+      'Reach the back row and tap Confirm to capture rear GPS fix.';
 
   @override
   String get childSafetyCheckResultTitle => 'Child Inspection Result';
@@ -1522,37 +1625,47 @@ class AppLocalizationsCeb extends AppLocalizations {
   String get childSafetyCheckChildFound => 'Child Found';
 
   @override
-  String get childSafetyCheckNumberOfChildrenFound => 'Number of Children Found: ';
+  String get childSafetyCheckNumberOfChildrenFound =>
+      'Number of Children Found: ';
 
   @override
-  String get childSafetyCheckChildDetailsLabel => 'Child details & seat location *';
+  String get childSafetyCheckChildDetailsLabel =>
+      'Child details & seat location *';
 
   @override
-  String get childSafetyCheckChildDetailsHint => 'e.g., Student found sleeping in Row 4 left seat. Safe and awake.';
+  String get childSafetyCheckChildDetailsHint =>
+      'e.g., Student found sleeping in Row 4 left seat. Safe and awake.';
 
   @override
-  String get childSafetyCheckCapturingGps => 'Capturing Rear GPS & Submitting...';
+  String get childSafetyCheckCapturingGps =>
+      'Capturing Rear GPS & Submitting...';
 
   @override
   String get childSafetyCheckConfirmButton => 'CONFIRM REAR INSPECTION';
 
   @override
-  String get childSafetyCheckSubmitReportButton => 'SUBMIT CHILD REPORT & REAR CHECK';
+  String get childSafetyCheckSubmitReportButton =>
+      'SUBMIT CHILD REPORT & REAR CHECK';
 
   @override
-  String get childSafetyCheckNotesRequiredWarning => 'Please enter notes describing the child location.';
+  String get childSafetyCheckNotesRequiredWarning =>
+      'Please enter notes describing the child location.';
 
   @override
-  String get childSafetyCheckSuccessMessage => 'Child Safety Check confirmed successfully. Rear GPS recorded.';
+  String get childSafetyCheckSuccessMessage =>
+      'Child Safety Check confirmed successfully. Rear GPS recorded.';
 
   @override
-  String get childSafetyCheckChildReportedDialogTitle => 'Child Reported on Bus';
+  String get childSafetyCheckChildReportedDialogTitle =>
+      'Child Reported on Bus';
 
   @override
-  String get childSafetyCheckChildReportedDialogBody => 'School dispatch and supervisors have been alerted immediately.\n\nPlease stay with the student and follow district emergency protocol. Do not leave the vehicle until authorized.';
+  String get childSafetyCheckChildReportedDialogBody =>
+      'School dispatch and supervisors have been alerted immediately.\n\nPlease stay with the student and follow district emergency protocol. Do not leave the vehicle until authorized.';
 
   @override
-  String get childSafetyCheckAcknowledgeProceedButton => 'Acknowledge & Proceed';
+  String get childSafetyCheckAcknowledgeProceedButton =>
+      'Acknowledge & Proceed';
 
   @override
   String get homeMenuChildSafetyCheck => 'Child Safety Check';
@@ -1561,7 +1674,8 @@ class AppLocalizationsCeb extends AppLocalizations {
   String get childSafetyAwayWarningTitle => 'Away from Depot Location';
 
   @override
-  String get childSafetyAwayWarningBody => 'You are not at the depot location. Please go to the depot location and perform the Child Safety Check there.';
+  String get childSafetyAwayWarningBody =>
+      'You are not at the depot location. Please go to the depot location and perform the Child Safety Check there.';
 
   @override
   String get childSafetyOptionOk => 'OK';
@@ -1570,10 +1684,12 @@ class AppLocalizationsCeb extends AppLocalizations {
   String get childSafetyOptionMarkHere => 'No, Mark Here Only';
 
   @override
-  String get childSafetyConfirmAwayTitle => 'Warning: Marking Away from Location';
+  String get childSafetyConfirmAwayTitle =>
+      'Warning: Marking Away from Location';
 
   @override
-  String get childSafetyConfirmAwayBody => 'You are about to mark the Child Safety Check away from the designated depot location. Are you sure you want to proceed?';
+  String get childSafetyConfirmAwayBody =>
+      'You are about to mark the Child Safety Check away from the designated depot location. Are you sure you want to proceed?';
 
   @override
   String get childSafetyOptionCancel => 'Cancel';

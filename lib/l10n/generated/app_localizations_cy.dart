@@ -1,3 +1,5 @@
+// ignore: unused_import
+import 'package:intl/intl.dart' as intl;
 import 'app_localizations.dart';
 
 // ignore_for_file: type=lint
@@ -36,7 +38,8 @@ class AppLocalizationsCy extends AppLocalizations {
   }
 
   @override
-  String get childrenNoGuardians => 'Nid oes gofalwyr awdurdodol ar fail ar gyfer y plentyn hwn.';
+  String get childrenNoGuardians =>
+      'Nid oes gofalwyr awdurdodol ar fail ar gyfer y plentyn hwn.';
 
   @override
   String get childrenStatusDropped => 'Wedi\'i ddisgwyl';
@@ -66,7 +69,8 @@ class AppLocalizationsCy extends AppLocalizations {
   String get drillChecklistEvacuated => 'Ewacuwyd';
 
   @override
-  String drillChecklistEvacuatedProgress(Object evacuatedCount, Object totalCount) {
+  String drillChecklistEvacuatedProgress(
+      Object evacuatedCount, Object totalCount) {
     return 'Ewacuwyd: $evacuatedCount/$totalCount';
   }
 
@@ -74,13 +78,15 @@ class AppLocalizationsCy extends AppLocalizations {
   String get drillChecklistNoAbsentStudents => 'Nid oes myfyrwyr absenol.';
 
   @override
-  String get drillChecklistNoStudentsOnBus => 'Nid oes myfyrwyr wedi eu nodi ar y bws.';
+  String get drillChecklistNoStudentsOnBus =>
+      'Nid oes myfyrwyr wedi eu nodi ar y bws.';
 
   @override
   String get drillChecklistNotOnBus => 'Nid ar BUS';
 
   @override
-  String get drillChecklistOnBusNotEvacuated => 'Ar BUS  Nid yw\'n cael ei ryddhau';
+  String get drillChecklistOnBusNotEvacuated =>
+      'Ar BUS  Nid yw\'n cael ei ryddhau';
 
   @override
   String drillChecklistOnBusTitle(Object count) {
@@ -104,22 +110,26 @@ class AppLocalizationsCy extends AppLocalizations {
   }
 
   @override
-  String get drillEvidenceConfirmMessage => 'Ydych chi\'n siŵr eich bod am gyflwyno\'r log yr ymyrryd?';
+  String get drillEvidenceConfirmMessage =>
+      'Ydych chi\'n siŵr eich bod am gyflwyno\'r log yr ymyrryd?';
 
   @override
   String get drillEvidenceConfirmSubmission => 'Cytunwch y Cyflwyniad y Dros';
 
   @override
-  String get drillEvidenceDriverNotesHint => 'Disgrifiwch weithredu\'r ymosodiad, ymddygiad myfyrwyr, llwybrau allanol a ddefnyddir, a unrhyw eithriadau a welwyd...';
+  String get drillEvidenceDriverNotesHint =>
+      'Disgrifiwch weithredu\'r ymosodiad, ymddygiad myfyrwyr, llwybrau allanol a ddefnyddir, a unrhyw eithriadau a welwyd...';
 
   @override
-  String get drillEvidenceDriverNotesLabel => 'Nodynnau y gyrrwr (Minimwm 10 cymeriadau):';
+  String get drillEvidenceDriverNotesLabel =>
+      'Nodynnau y gyrrwr (Minimwm 10 cymeriadau):';
 
   @override
   String get drillEvidenceFailed => 'Ymuniaeth Gwrthodedig';
 
   @override
-  String get drillEvidenceMandatoryWarning => 'Mae\'n gorfodol cyflwyno o leiaf 1 dystiolaeth llun neu fideo i\'r bore.';
+  String get drillEvidenceMandatoryWarning =>
+      'Mae\'n gorfodol cyflwyno o leiaf 1 dystiolaeth llun neu fideo i\'r bore.';
 
   @override
   String get drillEvidenceRecordVideo => 'Grŵp o Fideo';
@@ -140,7 +150,8 @@ class AppLocalizationsCy extends AppLocalizations {
   String get drillEvidenceSuccess => 'Mae\'r Cyfyngiad yn llwyddiannus!';
 
   @override
-  String get drillEvidenceSuccessMessage => 'Mae\'r log yr ymyrryd ymosodiad wedi\'i lawrlwytho yn llwyddiannus ac mae\'n aros i gymeradwyo.';
+  String get drillEvidenceSuccessMessage =>
+      'Mae\'r log yr ymyrryd ymosodiad wedi\'i lawrlwytho yn llwyddiannus ac mae\'n aros i gymeradwyo.';
 
   @override
   String get drillEvidenceTakePhoto => 'Gwirwedd';
@@ -149,7 +160,8 @@ class AppLocalizationsCy extends AppLocalizations {
   String get drillEvidenceTitle => 'Dystiolaeth Ddirfodol o\'r Dros';
 
   @override
-  String get drillEvidenceUploading => 'I lawrlwytho dystiolaeth a data rhestr archwilio';
+  String get drillEvidenceUploading =>
+      'I lawrlwytho dystiolaeth a data rhestr archwilio';
 
   @override
   String drillRosterBus(Object busNumber) {
@@ -165,7 +177,8 @@ class AppLocalizationsCy extends AppLocalizations {
   String get drillRosterMarkAttendance => 'Mae Mark yn bresennol';
 
   @override
-  String get drillRosterNoStudents => 'Nid oes myfyrwyr wedi cofrestru ar y llwybr hwn.';
+  String get drillRosterNoStudents =>
+      'Nid oes myfyrwyr wedi cofrestru ar y llwybr hwn.';
 
   @override
   String drillRosterPresentCount(Object presentCount, Object totalCount) {
@@ -305,7 +318,8 @@ class AppLocalizationsCy extends AppLocalizations {
   String get drillTypeCustomHint => 'Rhowch fath o drill ymosodiad addasu...';
 
   @override
-  String get drillTypeInvalidState => 'Staed y cerbyd neu\'r llwybr yn anghywir.';
+  String get drillTypeInvalidState =>
+      'Staed y cerbyd neu\'r llwybr yn anghywir.';
 
   @override
   String get drillTypeNameBusFire => 'Tân Bus';
@@ -358,7 +372,8 @@ class AppLocalizationsCy extends AppLocalizations {
   String get drillTypeTitle => 'Dewiswch Dtip y Drill';
 
   @override
-  String get drillTypeWarning => 'Sicrhau bod cerbyd wedi\'i pharcio\'n ddiogel cyn dechrau\'r weithredu.';
+  String get drillTypeWarning =>
+      'Sicrhau bod cerbyd wedi\'i pharcio\'n ddiogel cyn dechrau\'r weithredu.';
 
   @override
   String get drillsAssignedVehicle => 'Cerdyn wedi\'i gymwys';
@@ -380,7 +395,8 @@ class AppLocalizationsCy extends AppLocalizations {
   }
 
   @override
-  String get drillsNoRoutesAvailable => 'Nid oes llwybrau ar gael i ddechrau\'r ymyrryd.';
+  String get drillsNoRoutesAvailable =>
+      'Nid oes llwybrau ar gael i ddechrau\'r ymyrryd.';
 
   @override
   String get drillsShowSummary => 'Mae\'r arddangosfa yn cael ei gyfyngu';
@@ -400,7 +416,8 @@ class AppLocalizationsCy extends AppLocalizations {
   String get drillsVehicleOutOfService => 'Y Cerdyn Wedi\'i Gweithredu';
 
   @override
-  String get drillsVehicleOutOfServiceMessage => 'Mae\'r cerbyd hwn ar hyn o bryd ar gael ac ni ellir ei ddefnyddio ar gyfer ymyrraeth.';
+  String get drillsVehicleOutOfServiceMessage =>
+      'Mae\'r cerbyd hwn ar hyn o bryd ar gael ac ni ellir ei ddefnyddio ar gyfer ymyrraeth.';
 
   @override
   String get driverDetailsCdlClassLabel => 'Class CDL';
@@ -514,7 +531,8 @@ class AppLocalizationsCy extends AppLocalizations {
   String get dvirCategoryParkingBrake => 'Brws Parcio';
 
   @override
-  String get dvirCategoryPassengerSeating => 'Seitiau a\'r Cyfyngiadau ar gyfer Pasgenwyr';
+  String get dvirCategoryPassengerSeating =>
+      'Seitiau a\'r Cyfyngiadau ar gyfer Pasgenwyr';
 
   @override
   String get dvirCategoryServiceBrakes => 'Brwsiau gwasanaeth';
@@ -541,7 +559,8 @@ class AppLocalizationsCy extends AppLocalizations {
   String get dvirPostTripDefectButton => 'Defekt';
 
   @override
-  String get dvirPostTripDefectWithoutPhotoTitle => 'Mae\'r adroddiad am ddiffyg heb ddelwedd';
+  String get dvirPostTripDefectWithoutPhotoTitle =>
+      'Mae\'r adroddiad am ddiffyg heb ddelwedd';
 
   @override
   String dvirPostTripDefectWithoutPhotoWarning(Object zones) {
@@ -554,7 +573,8 @@ class AppLocalizationsCy extends AppLocalizations {
   }
 
   @override
-  String get dvirPostTripNotesDefectHint => 'Rhowch manylion y pryderon diogelwch...';
+  String get dvirPostTripNotesDefectHint =>
+      'Rhowch manylion y pryderon diogelwch...';
 
   @override
   String get dvirPostTripNotesLabel => 'NOTICE (MANDATORY ON DEFECT) & FHOTO';
@@ -563,13 +583,15 @@ class AppLocalizationsCy extends AppLocalizations {
   String get dvirPostTripPhotoLabel => 'PHOTO (OPTIONAL)';
 
   @override
-  String get dvirPostTripNotesPassedHint => 'Seleiwch DEFECT i roi manylion am bryderon diogelwch...';
+  String get dvirPostTripNotesPassedHint =>
+      'Seleiwch DEFECT i roi manylion am bryderon diogelwch...';
 
   @override
   String get dvirPostTripOdometerHeader => 'Darllen y Odometer Gorau';
 
   @override
-  String get dvirPostTripOdometerInstructions => 'Rhowch y canllaw o\'r millai yn union fel y dangosir ar y panel instrument y bus:';
+  String get dvirPostTripOdometerInstructions =>
+      'Rhowch y canllaw o\'r millai yn union fel y dangosir ar y panel instrument y bus:';
 
   @override
   String get dvirPostTripOdometerLabel => 'Odometer (Mile)';
@@ -578,13 +600,15 @@ class AppLocalizationsCy extends AppLocalizations {
   String get dvirPostTripOdometerTitle => 'YMERCYL RUN TIME';
 
   @override
-  String get dvirPostTripOdometerWarning => 'Rhowch y canllaw o\'r odometer cyn parhau.';
+  String get dvirPostTripOdometerWarning =>
+      'Rhowch y canllaw o\'r odometer cyn parhau.';
 
   @override
   String get dvirPostTripPassButton => 'Pas';
 
   @override
-  String get dvirPostTripPhotoAttached => 'Ffocws wedi\'i gysylltu\'n llwyddiannus.';
+  String get dvirPostTripPhotoAttached =>
+      'Ffocws wedi\'i gysylltu\'n llwyddiannus.';
 
   @override
   String get dvirPostTripProgressLabel => 'Cynnydd y Archwiliad';
@@ -593,7 +617,8 @@ class AppLocalizationsCy extends AppLocalizations {
   String get dvirPostTripSignatureCaptured => 'Argrafwyd ar-lein.';
 
   @override
-  String get dvirPostTripSignatureCert => 'Rwy\'n cadarnhau bod y adroddiad rhestr archwilio cerdded o\'r cerbyd hwn wedi\'i gwblhau yn unol â rheoliadau FMCSA 396.11.';
+  String get dvirPostTripSignatureCert =>
+      'Rwy\'n cadarnhau bod y adroddiad rhestr archwilio cerdded o\'r cerbyd hwn wedi\'i gwblhau yn unol â rheoliadau FMCSA 396.11.';
 
   @override
   String get dvirPostTripSignatureTitle => 'Gwirio arwyddion y gyrrwr';
@@ -615,10 +640,12 @@ class AppLocalizationsCy extends AppLocalizations {
   }
 
   @override
-  String get dvirPreTripAcknowledgmentText => 'Rwy\'n cydnabod fy mod wedi adolygu\'r adroddiad diffyg olaf a gyflwynwyd ac wedi gwirio\'r atgyweirio (os oes) a dweud bod y bys yn ddiogel i\'w weithredu.';
+  String get dvirPreTripAcknowledgmentText =>
+      'Rwy\'n cydnabod fy mod wedi adolygu\'r adroddiad diffyg olaf a gyflwynwyd ac wedi gwirio\'r atgyweirio (os oes) a dweud bod y bys yn ddiogel i\'w weithredu.';
 
   @override
-  String get dvirPreTripActiveMessage => 'Mae\'r cerbyd hwn yn Gweithredol ac nid oes ganddo ddiffektau agored.';
+  String get dvirPreTripActiveMessage =>
+      'Mae\'r cerbyd hwn yn Gweithredol ac nid oes ganddo ddiffektau agored.';
 
   @override
   String dvirPreTripActiveRoute(Object routeName) {
@@ -626,7 +653,8 @@ class AppLocalizationsCy extends AppLocalizations {
   }
 
   @override
-  String get dvirPreTripAttentionRequiredTitle => 'YMYTHYCH: Defedion y diwrnod blaenorol';
+  String get dvirPreTripAttentionRequiredTitle =>
+      'YMYTHYCH: Defedion y diwrnod blaenorol';
 
   @override
   String dvirPreTripBusNumber(Object busNumber) {
@@ -642,16 +670,20 @@ class AppLocalizationsCy extends AppLocalizations {
   }
 
   @override
-  String get dvirPreTripNoPriorDefects => 'Nid oes unrhyw ddiffygiau blaenorol wedi\'u cofnodi';
+  String get dvirPreTripNoPriorDefects =>
+      'Nid oes unrhyw ddiffygiau blaenorol wedi\'u cofnodi';
 
   @override
-  String get dvirPreTripNoPriorDefectsMessage => 'Cafodd y cerbyd hwn ei adrodd yn glinyd yn yr archwilio gwersyll ôl y daith flaenorol.';
+  String get dvirPreTripNoPriorDefectsMessage =>
+      'Cafodd y cerbyd hwn ei adrodd yn glinyd yn yr archwilio gwersyll ôl y daith flaenorol.';
 
   @override
-  String get dvirPreTripNoRepairsNeeded => 'Nid oes angen trafnidiaeth ar gyfer gweithredu diogel.';
+  String get dvirPreTripNoRepairsNeeded =>
+      'Nid oes angen trafnidiaeth ar gyfer gweithredu diogel.';
 
   @override
-  String get dvirPreTripOutOfServiceMessage => 'Mae\'r cerbyd hwn wedi\'i ddi-dorfod ar gyfer atgyweirio/garwain. Mae\'n rhaid i staff y siop ddatrys pryderon diogelwch cyn ei anfon.';
+  String get dvirPreTripOutOfServiceMessage =>
+      'Mae\'r cerbyd hwn wedi\'i ddi-dorfod ar gyfer atgyweirio/garwain. Mae\'n rhaid i staff y siop ddatrys pryderon diogelwch cyn ei anfon.';
 
   @override
   String get dvirPreTripOutofServiceButton => 'YWYCLION O\'r Gwasanaeth';
@@ -667,10 +699,12 @@ class AppLocalizationsCy extends AppLocalizations {
   }
 
   @override
-  String get dvirPreTripReportNewDefectsButton => 'Raport Y Gweithgareddau Gweithredol';
+  String get dvirPreTripReportNewDefectsButton =>
+      'Raport Y Gweithgareddau Gweithredol';
 
   @override
-  String get dvirPreTripReportNewDefectsDisabled => 'Mae adrodd am ddiffygiau newydd yn cael ei ddiffyg ar gyfer atgyweirio.';
+  String get dvirPreTripReportNewDefectsDisabled =>
+      'Mae adrodd am ddiffygiau newydd yn cael ei ddiffyg ar gyfer atgyweirio.';
 
   @override
   String dvirPreTripResolutionStatus(Object status) {
@@ -687,7 +721,8 @@ class AppLocalizationsCy extends AppLocalizations {
   String get dvirPreTripSignOffTitle => 'Sign-OFF i fynd i\'r daith';
 
   @override
-  String get dvirPreTripSignedSuccess => 'Mae\'r barch wedi\'i hanfon yn llwyddiannus.';
+  String get dvirPreTripSignedSuccess =>
+      'Mae\'r barch wedi\'i hanfon yn llwyddiannus.';
 
   @override
   String get dvirPreTripSubmitVerificationButton => 'Ystyriaeth';
@@ -731,7 +766,8 @@ class AppLocalizationsCy extends AppLocalizations {
   String get forgotPasswordSend => 'anfon';
 
   @override
-  String get forgotPasswordSuccess => 'Os oes y e-bost hwnnw, mae cysylltiad ail-ddosbarthu wedi\'i anfon.';
+  String get forgotPasswordSuccess =>
+      'Os oes y e-bost hwnnw, mae cysylltiad ail-ddosbarthu wedi\'i anfon.';
 
   @override
   String get genericBack => 'Ychwanegwch';
@@ -781,7 +817,8 @@ class AppLocalizationsCy extends AppLocalizations {
   String get homeDispatchBlockedTitle => 'Yddyliadau wedi\'u rhwystro';
 
   @override
-  String get homeErrorNoRoutesPreTrip => 'Nid oes unrhyw orthreithiau ar gael i wneud Pre-Trip.';
+  String get homeErrorNoRoutesPreTrip =>
+      'Nid oes unrhyw orthreithiau ar gael i wneud Pre-Trip.';
 
   @override
   String homeFailedToStartTrip(Object error) {
@@ -815,7 +852,8 @@ class AppLocalizationsCy extends AppLocalizations {
   String get homeMenuReportDefects => 'Report Defects';
 
   @override
-  String get homeErrorNoRoutesReportDefects => 'No routes available to report defects';
+  String get homeErrorNoRoutesReportDefects =>
+      'No routes available to report defects';
 
   @override
   String get homeNoRoutes => 'Nid oes unrhyw orthrefn ar gael';
@@ -833,10 +871,12 @@ class AppLocalizationsCy extends AppLocalizations {
   String get homeTitle => 'Y cartref';
 
   @override
-  String get homeVehicleOutOfServiceDefault => 'Mae\'r cerbyd ar hyn o bryd OUT_OF_SERVICE.';
+  String get homeVehicleOutOfServiceDefault =>
+      'Mae\'r cerbyd ar hyn o bryd OUT_OF_SERVICE.';
 
   @override
-  String get homeVehicleReady => 'Mae\'r cerbyd ar gael a gwirio ar gyfer gweithredu diogel.';
+  String get homeVehicleReady =>
+      'Mae\'r cerbyd ar gael a gwirio ar gyfer gweithredu diogel.';
 
   @override
   String get languageTitle => 'Y Gymraeg';
@@ -857,7 +897,8 @@ class AppLocalizationsCy extends AppLocalizations {
   String get loginErrorFailed => 'Gweithredodd y login.';
 
   @override
-  String get loginErrorInvalidEmailOrPhone => 'Rhowch e-bost neu rhif ffôn ddilys';
+  String get loginErrorInvalidEmailOrPhone =>
+      'Rhowch e-bost neu rhif ffôn ddilys';
 
   @override
   String get loginForgotPassword => 'Gobeithio eich cyfrinair?';
@@ -881,7 +922,8 @@ class AppLocalizationsCy extends AppLocalizations {
   String get mapNo => 'Nid yw';
 
   @override
-  String get mapReconnectMessage => 'Mae diweddariad lleoliad yn methu\'n aml, cysylltwch â\'ch rhyngrwyd.';
+  String get mapReconnectMessage =>
+      'Mae diweddariad lleoliad yn methu\'n aml, cysylltwch â\'ch rhyngrwyd.';
 
   @override
   String get mapReconnectTitle => 'Tracer';
@@ -936,7 +978,8 @@ class AppLocalizationsCy extends AppLocalizations {
   String get stopsSubmittedSuccess => 'Wedi\'i gyflwyno\'n llwyddiannus';
 
   @override
-  String stopsSummary(Object done, Object selected, Object status, Object total) {
+  String stopsSummary(
+      Object done, Object selected, Object status, Object total) {
     return '_$selected dewiswyd _$done/$total $status';
   }
 
@@ -964,7 +1007,8 @@ class AppLocalizationsCy extends AppLocalizations {
   String get tripConfirmTitle => 'Tracer';
 
   @override
-  String get tripErrorLocationRequired => 'Mae angen caniatâd lleoliad i ddechrau teithio.';
+  String get tripErrorLocationRequired =>
+      'Mae angen caniatâd lleoliad i ddechrau teithio.';
 
   @override
   String get homeMenuPostCrashReporting => 'Raportyfu ar ôl y crash';
@@ -994,16 +1038,19 @@ class AppLocalizationsCy extends AppLocalizations {
   String get crashLocationPickerTooltip => 'Cydnabod lleoliad';
 
   @override
-  String get incidentDashboardDescription => 'Dewiswch weithredu i fynd ymlaen â rheoli digwyddiadau neu weld adroddiadau blaenorol.';
+  String get incidentDashboardDescription =>
+      'Dewiswch weithredu i fynd ymlaen â rheoli digwyddiadau neu weld adroddiadau blaenorol.';
 
   @override
-  String get incidentDashboardHeadline => 'Raporthau\'r digwyddiad ar ôl y crash';
+  String get incidentDashboardHeadline =>
+      'Raporthau\'r digwyddiad ar ôl y crash';
 
   @override
   String get incidentDashboardLogNew => 'Log New Crash';
 
   @override
-  String get incidentDashboardLogNewSubtitle => 'Cychwyn adroddiad gwrthdaro newydd camau ar ôl camau';
+  String get incidentDashboardLogNewSubtitle =>
+      'Cychwyn adroddiad gwrthdaro newydd camau ar ôl camau';
 
   @override
   String get incidentDashboardTitle => 'Y digwyddiad ar ôl y crash';
@@ -1012,13 +1059,15 @@ class AppLocalizationsCy extends AppLocalizations {
   String get incidentDashboardViewHistory => 'Darllen hanes';
 
   @override
-  String get incidentDashboardViewHistorySubtitle => 'Darllen raportaethau trais blaenorol a status';
+  String get incidentDashboardViewHistorySubtitle =>
+      'Darllen raportaethau trais blaenorol a status';
 
   @override
   String get incidentDetailsAdminLetter => 'Llythyr Administrywr';
 
   @override
-  String get incidentDetailsAlcoholCountdown => 'DOT Cofnodi\'r Arolwg Arf Arfwy (Llimed 2 awr)';
+  String get incidentDetailsAlcoholCountdown =>
+      'DOT Cofnodi\'r Arolwg Arf Arfwy (Llimed 2 awr)';
 
   @override
   String get incidentDetailsBranchId => 'ID y branch';
@@ -1032,7 +1081,8 @@ class AppLocalizationsCy extends AppLocalizations {
   }
 
   @override
-  String get incidentDetailsCitationIssued => 'Cyfeiriad a gyhoeddwyd i\'r gyrrwr';
+  String get incidentDetailsCitationIssued =>
+      'Cyfeiriad a gyhoeddwyd i\'r gyrrwr';
 
   @override
   String incidentDetailsCoordinates(Object lat, Object lng) {
@@ -1068,7 +1118,8 @@ class AppLocalizationsCy extends AppLocalizations {
   String get incidentDetailsDriverUserId => 'ID defnyddiwr y gyrrwr';
 
   @override
-  String get incidentDetailsDrugCountdown => 'Cyn cyfrif ôl prawf cyffuriau DOT (Llimd 8 awr)';
+  String get incidentDetailsDrugCountdown =>
+      'Cyn cyfrif ôl prawf cyffuriau DOT (Llimd 8 awr)';
 
   @override
   String get incidentDetailsFatalityOccurred => 'Mae\'r Fethal wedi digwydd';
@@ -1079,7 +1130,8 @@ class AppLocalizationsCy extends AppLocalizations {
   }
 
   @override
-  String get incidentDetailsInjuriesMedTreatment => 'Y Weddiau sy\'n Anghenion Trinigaeth Meddygol';
+  String get incidentDetailsInjuriesMedTreatment =>
+      'Y Weddiau sy\'n Anghenion Trinigaeth Meddygol';
 
   @override
   String get incidentDetailsLawEnforcement => 'Cyfarfodydd Deddfwriaeth';
@@ -1104,13 +1156,16 @@ class AppLocalizationsCy extends AppLocalizations {
   String get incidentDetailsNo => 'Ystyr geiriau:';
 
   @override
-  String get incidentDetailsNoMediaAttachments => 'Nid oes lluniau neu fideo yn gysylltiedig.';
+  String get incidentDetailsNoMediaAttachments =>
+      'Nid oes lluniau neu fideo yn gysylltiedig.';
 
   @override
-  String get incidentDetailsNoStudentsOnboard => 'Nid oedd unrhyw fyfyrwyr ar y llong yn ystod y digwyddiad.';
+  String get incidentDetailsNoStudentsOnboard =>
+      'Nid oedd unrhyw fyfyrwyr ar y llong yn ystod y digwyddiad.';
 
   @override
-  String get incidentDetailsNotificationsDesc => 'Generwch adroddiadau hysbysiad a anfon llythyrau teamplau i oruchwyliaid neu gymuned ardal.';
+  String get incidentDetailsNotificationsDesc =>
+      'Generwch adroddiadau hysbysiad a anfon llythyrau teamplau i oruchwyliaid neu gymuned ardal.';
 
   @override
   String get incidentDetailsNotificationsTitle => 'Cyhoeddiadau trosglwyddo';
@@ -1122,7 +1177,8 @@ class AppLocalizationsCy extends AppLocalizations {
   String get incidentDetailsPoliceReport => 'Rhestr adroddiad yr heddlu';
 
   @override
-  String get incidentDetailsPrePopulatedLetter => 'Llythyr trosglwyddo wedi\'i llenwi ymlaen llaw:';
+  String get incidentDetailsPrePopulatedLetter =>
+      'Llythyr trosglwyddo wedi\'i llenwi ymlaen llaw:';
 
   @override
   String get incidentDetailsRegulatoryBasis => 'Cyfyngiad Rheoliadol:';
@@ -1131,7 +1187,8 @@ class AppLocalizationsCy extends AppLocalizations {
   String get incidentDetailsRouteId => 'ID llwybr';
 
   @override
-  String get incidentDetailsSchoolAdminTitle => 'Cyhoeddiad ar y Cyfarwyddwr Ysgol';
+  String get incidentDetailsSchoolAdminTitle =>
+      'Cyhoeddiad ar y Cyfarwyddwr Ysgol';
 
   @override
   String get incidentDetailsStatusPending => 'Ar aros';
@@ -1163,7 +1220,8 @@ class AppLocalizationsCy extends AppLocalizations {
   }
 
   @override
-  String get incidentDetailsTestingRequiredTitle => 'Mae angen prawf ar ôl y crash';
+  String get incidentDetailsTestingRequiredTitle =>
+      'Mae angen prawf ar ôl y crash';
 
   @override
   String incidentDetailsTimerStatus(Object status) {
@@ -1180,7 +1238,8 @@ class AppLocalizationsCy extends AppLocalizations {
   String get incidentDetailsYes => 'YDY';
 
   @override
-  String get incidentHistoryEmpty => 'Nid oes cofnodion digwyddiad wedi\'i gofrestru ar gyfer y cerbyd hwn.';
+  String get incidentHistoryEmpty =>
+      'Nid oes cofnodion digwyddiad wedi\'i gofrestru ar gyfer y cerbyd hwn.';
 
   @override
   String incidentHistoryFailed(Object error) {
@@ -1188,7 +1247,8 @@ class AppLocalizationsCy extends AppLocalizations {
   }
 
   @override
-  String incidentHistoryItemSubtitle(Object busNumber, Object testingStatus, Object time) {
+  String incidentHistoryItemSubtitle(
+      Object busNumber, Object testingStatus, Object time) {
     return 'Amser: Bus: V1__';
   }
 
@@ -1224,7 +1284,8 @@ class AppLocalizationsCy extends AppLocalizations {
   String get incidentIntakeCaptureScenePhoto => 'Capture Cynhadledd Photo';
 
   @override
-  String get incidentIntakeCitationSubtitle => 'A gafodd cyfeiriad dros drosedd traffig symudol i gyrrwr bus yr ysgol?';
+  String get incidentIntakeCitationSubtitle =>
+      'A gafodd cyfeiriad dros drosedd traffig symudol i gyrrwr bus yr ysgol?';
 
   @override
   String get incidentIntakeCitationTitle => 'Ystyrwyd Cyflwyniad?';
@@ -1244,7 +1305,8 @@ class AppLocalizationsCy extends AppLocalizations {
   }
 
   @override
-  String get incidentIntakeDriverNotesHint => 'Rhowch unrhyw nodiadau ychwanegol ynghylch y gwrthdaro...';
+  String get incidentIntakeDriverNotesHint =>
+      'Rhowch unrhyw nodiadau ychwanegol ynghylch y gwrthdaro...';
 
   @override
   String get incidentIntakeDriverNotesTitle => 'Nodynnau Ymyriad y Cerddwyr';
@@ -1255,10 +1317,12 @@ class AppLocalizationsCy extends AppLocalizations {
   }
 
   @override
-  String get incidentIntakeEvidenceTitle => 'Cysylltwch â\'r tystiolaeth (Felweddau) *';
+  String get incidentIntakeEvidenceTitle =>
+      'Cysylltwch â\'r tystiolaeth (Felweddau) *';
 
   @override
-  String get incidentIntakeFatalitySubtitle => 'A ddigwyddodd unrhyw farwolaethau o ganlyniad i\'r gwrthdaro hwn?';
+  String get incidentIntakeFatalitySubtitle =>
+      'A ddigwyddodd unrhyw farwolaethau o ganlyniad i\'r gwrthdaro hwn?';
 
   @override
   String get incidentIntakeFatalityTitle => 'A Bu Fethal yn digwydd?';
@@ -1270,49 +1334,61 @@ class AppLocalizationsCy extends AppLocalizations {
   String get incidentIntakeHistoryTooltip => 'Darllen hanes';
 
   @override
-  String get incidentIntakeInjuriesSubtitle => 'A oes unrhyw un wedi cael eu closi\'n gorfforol a oedd angen triniaeth meddygol ar unwaith y tu allan i\'r lle?';
+  String get incidentIntakeInjuriesSubtitle =>
+      'A oes unrhyw un wedi cael eu closi\'n gorfforol a oedd angen triniaeth meddygol ar unwaith y tu allan i\'r lle?';
 
   @override
-  String get incidentIntakeInjuriesTitle => 'Ydy\'n Angen sy\'n Angen Cydymffurfio Meddygol?';
+  String get incidentIntakeInjuriesTitle =>
+      'Ydy\'n Angen sy\'n Angen Cydymffurfio Meddygol?';
 
   @override
-  String get incidentIntakeInjuryNotesError => 'Mae nodiadau anawsterau yn gorfodol i fyfyrwyr anawsterau';
+  String get incidentIntakeInjuryNotesError =>
+      'Mae nodiadau anawsterau yn gorfodol i fyfyrwyr anawsterau';
 
   @override
-  String get incidentIntakeInjuryNotesLabel => 'Nodynnau / manylion o\'r anafiadau (Cymymymhleth) *';
+  String get incidentIntakeInjuryNotesLabel =>
+      'Nodynnau / manylion o\'r anafiadau (Cymymymhleth) *';
 
   @override
   String get incidentIntakeInjurySeverityLabel => 'Anfantais Yngyriadau *';
 
   @override
-  String get incidentIntakeLawEnforcementAgencyError => 'Rhowch i mewn i\'r swyddfa gorfodi gyfraith';
+  String get incidentIntakeLawEnforcementAgencyError =>
+      'Rhowch i mewn i\'r swyddfa gorfodi gyfraith';
 
   @override
-  String get incidentIntakeLawEnforcementAgencyLabel => 'Cyfarfodydd y gyfraith (e.e. Patrol y Ddinasoedd Cyhoeddus) *';
+  String get incidentIntakeLawEnforcementAgencyLabel =>
+      'Cyfarfodydd y gyfraith (e.e. Patrol y Ddinasoedd Cyhoeddus) *';
 
   @override
-  String get incidentIntakeLawEnforcementTitle => 'Rapor y Gweithredu Deddfwriaeth a\'r Heddlu';
+  String get incidentIntakeLawEnforcementTitle =>
+      'Rapor y Gweithredu Deddfwriaeth a\'r Heddlu';
 
   @override
   String get incidentIntakeLocationDescError => 'Rhowch ddisgrifiad lleoliad';
 
   @override
-  String get incidentIntakeLocationDescLabel => 'Disgrifiad lleoliad (e.e. Market St & 5th Ave) *';
+  String get incidentIntakeLocationDescLabel =>
+      'Disgrifiad lleoliad (e.e. Market St & 5th Ave) *';
 
   @override
-  String get incidentIntakeMedicalFacilityLabel => 'Ystâd Meddygol a Gwaredwyd i';
+  String get incidentIntakeMedicalFacilityLabel =>
+      'Ystâd Meddygol a Gwaredwyd i';
 
   @override
-  String get incidentIntakeNoMatchingStudents => 'Nid oes myfyrwyr sy\'n cyd-fynd.';
+  String get incidentIntakeNoMatchingStudents =>
+      'Nid oes myfyrwyr sy\'n cyd-fynd.';
 
   @override
-  String get incidentIntakeNoStudentsFound => 'Nid oes myfyrwyr wedi\'u dod o hyd.';
+  String get incidentIntakeNoStudentsFound =>
+      'Nid oes myfyrwyr wedi\'u dod o hyd.';
 
   @override
   String get incidentIntakeNoStudentsOnboard => 'Nid oes myfyrwyr ar y llong.';
 
   @override
-  String get incidentIntakeNoStudentsRoute => 'Nid oes myfyrwyr wedi cofrestru ar gyfer y llwybr hwn.';
+  String get incidentIntakeNoStudentsRoute =>
+      'Nid oes myfyrwyr wedi cofrestru ar gyfer y llwybr hwn.';
 
   @override
   String get incidentIntakeOfficerNameError => 'Rhowch enw swyddog';
@@ -1321,10 +1397,12 @@ class AppLocalizationsCy extends AppLocalizations {
   String get incidentIntakeOfficerNameLabel => 'Enw swyddog *';
 
   @override
-  String get incidentIntakePoliceReportNumberError => 'Rhowch rhif adroddiad yr heddlu';
+  String get incidentIntakePoliceReportNumberError =>
+      'Rhowch rhif adroddiad yr heddlu';
 
   @override
-  String get incidentIntakePoliceReportNumberLabel => 'Rhestr adroddiad yr heddlu *';
+  String get incidentIntakePoliceReportNumberLabel =>
+      'Rhestr adroddiad yr heddlu *';
 
   @override
   String incidentIntakeRoute(Object routeName) {
@@ -1332,7 +1410,8 @@ class AppLocalizationsCy extends AppLocalizations {
   }
 
   @override
-  String get incidentIntakeRouteDriverInfo => 'Gwybodaeth am y llwybr & y gyrrwr';
+  String get incidentIntakeRouteDriverInfo =>
+      'Gwybodaeth am y llwybr & y gyrrwr';
 
   @override
   String get incidentIntakeSearchInjuredHint => 'Archwilio plentyn anafu...';
@@ -1359,7 +1438,8 @@ class AppLocalizationsCy extends AppLocalizations {
   String get incidentIntakeSeveritySevere => 'Cyfyngedig';
 
   @override
-  String get incidentIntakeSeverityTitle => 'Mae\'r amrywiolydd o ddifrifoldeb y gwrthdaro';
+  String get incidentIntakeSeverityTitle =>
+      'Mae\'r amrywiolydd o ddifrifoldeb y gwrthdaro';
 
   @override
   String incidentIntakeStudentId(Object id) {
@@ -1373,7 +1453,8 @@ class AppLocalizationsCy extends AppLocalizations {
   String get incidentIntakeTitle => 'Ymbell o ddigwyddiadau ar ôl y crash';
 
   @override
-  String get incidentIntakeTowedSubtitle => 'A gafodd unrhyw gerbyd ddiffyg difrifol sy\'n gofyn i\'w dynnu oddi wrth y lle?';
+  String get incidentIntakeTowedSubtitle =>
+      'A gafodd unrhyw gerbyd ddiffyg difrifol sy\'n gofyn i\'w dynnu oddi wrth y lle?';
 
   @override
   String get incidentIntakeTowedTitle => 'Y car a dorriwyd?';
@@ -1390,7 +1471,8 @@ class AppLocalizationsCy extends AppLocalizations {
   String get dvirPreTripClose => 'CYFYR';
 
   @override
-  String get dvirPreTripDriverCommentsLabel => 'Nodweddion / Nodweddion y gyrrwr (Optional)';
+  String get dvirPreTripDriverCommentsLabel =>
+      'Nodweddion / Nodweddion y gyrrwr (Optional)';
 
   @override
   String get dvirPreTripNoComments => 'Nid oes sylwadau wedi\'u ychwanegu.';
@@ -1406,13 +1488,15 @@ class AppLocalizationsCy extends AppLocalizations {
   }
 
   @override
-  String get dvirPreTripSigCaptured => 'Mae\'r arwydd wedi cael ei ddal yn llwyddiannus.';
+  String get dvirPreTripSigCaptured =>
+      'Mae\'r arwydd wedi cael ei ddal yn llwyddiannus.';
 
   @override
   String get dvirPreTripSigMissing => 'Mae\'r arwydd yn colli.';
 
   @override
-  String get dvirPreTripSignDefectWarning => 'Os gwelwch yn dda arwyddo i gadarnhau\'r ailgyweirio o ddiffygiau blaenorol.';
+  String get dvirPreTripSignDefectWarning =>
+      'Os gwelwch yn dda arwyddo i gadarnhau\'r ailgyweirio o ddiffygiau blaenorol.';
 
   @override
   String get dvirPreTripStepSignOff => 'Arwydd';
@@ -1436,7 +1520,8 @@ class AppLocalizationsCy extends AppLocalizations {
   String get dvirPreTripVerifiedRepairStatus => 'Staed Repair Wedi\'i Gwirio:';
 
   @override
-  String get dvirPreTripVerifyCheckWarning => 'Cysylltwch â\'r fwrdd ar ochr pob difrifoldeb.';
+  String get dvirPreTripVerifyCheckWarning =>
+      'Cysylltwch â\'r fwrdd ar ochr pob difrifoldeb.';
 
   @override
   String get dvirPreTripYourComments => 'Eich sylwadau:';
@@ -1445,7 +1530,8 @@ class AppLocalizationsCy extends AppLocalizations {
   String get countryPickerNoCountries => 'Nid oes unrhyw wledydd a ddarganfod';
 
   @override
-  String get countryPickerSearchHint => 'Ymchwilio gan enw gwlad, cod, neu ddal cod...';
+  String get countryPickerSearchHint =>
+      'Ymchwilio gan enw gwlad, cod, neu ddal cod...';
 
   @override
   String get countryPickerTitle => 'Dewiswch Wlad';
@@ -1460,7 +1546,8 @@ class AppLocalizationsCy extends AppLocalizations {
   String get mapStartLocation => 'Dechrau lleoliad';
 
   @override
-  String get stopsNoChangesToUndo => 'Nid oes unrhyw newidiadau ar gael i\'w ddileu.';
+  String get stopsNoChangesToUndo =>
+      'Nid oes unrhyw newidiadau ar gael i\'w ddileu.';
 
   @override
   String get stopsNoStopsAvailable => 'Nid oes unrhyw orffen ar gael.';
@@ -1469,7 +1556,8 @@ class AppLocalizationsCy extends AppLocalizations {
   String get depotArrivalDetectedTitle => 'Depot Arrival Detected';
 
   @override
-  String get depotArrivalDetectedMessage => 'The bus is parked at the depot. Would you like to end the trip and start the mandatory sleeping child safety check now?';
+  String get depotArrivalDetectedMessage =>
+      'The bus is parked at the depot. Would you like to end the trip and start the mandatory sleeping child safety check now?';
 
   @override
   String get depotArrivalEndTripAndStartCheck => 'End Trip & Start Check';
@@ -1478,19 +1566,24 @@ class AppLocalizationsCy extends AppLocalizations {
   String get childSafetyCheckTitle => 'Mandatory Child Safety Check';
 
   @override
-  String get childSafetyCheckTimeExpiredTitle => 'TIME EXPIRED - DISPATCH ALERTED';
+  String get childSafetyCheckTimeExpiredTitle =>
+      'TIME EXPIRED - DISPATCH ALERTED';
 
   @override
-  String get childSafetyCheckMandatoryPostRouteTitle => 'MANDATORY POST-ROUTE CHECK';
+  String get childSafetyCheckMandatoryPostRouteTitle =>
+      'MANDATORY POST-ROUTE CHECK';
 
   @override
-  String get childSafetyCheckTimeExpiredSubtitle => 'Submit rear inspection immediately to record compliance.';
+  String get childSafetyCheckTimeExpiredSubtitle =>
+      'Submit rear inspection immediately to record compliance.';
 
   @override
-  String get childSafetyCheckMandatoryPostRouteSubtitle => 'Walk down the center aisle to the rear. Inspect under all seats.';
+  String get childSafetyCheckMandatoryPostRouteSubtitle =>
+      'Walk down the center aisle to the rear. Inspect under all seats.';
 
   @override
-  String get childSafetyCheckTimeRemainingHeader => 'Time Remaining to Inspect Bus';
+  String get childSafetyCheckTimeRemainingHeader =>
+      'Time Remaining to Inspect Bus';
 
   @override
   String childSafetyCheckRouteLabel(String routeName) {
@@ -1501,16 +1594,20 @@ class AppLocalizationsCy extends AppLocalizations {
   String get childSafetyCheckInspectionChecklistTitle => 'Inspection Checklist';
 
   @override
-  String get childSafetyCheckStep1 => 'Turn off vehicle engine and secure parking brake.';
+  String get childSafetyCheckStep1 =>
+      'Turn off vehicle engine and secure parking brake.';
 
   @override
-  String get childSafetyCheckStep2 => 'Walk to the rear of the bus, looking under and between every seat.';
+  String get childSafetyCheckStep2 =>
+      'Walk to the rear of the bus, looking under and between every seat.';
 
   @override
-  String get childSafetyCheckStep3 => 'Verify no sleeping or unattended children remain.';
+  String get childSafetyCheckStep3 =>
+      'Verify no sleeping or unattended children remain.';
 
   @override
-  String get childSafetyCheckStep4 => 'Reach the back row and tap Confirm to capture rear GPS fix.';
+  String get childSafetyCheckStep4 =>
+      'Reach the back row and tap Confirm to capture rear GPS fix.';
 
   @override
   String get childSafetyCheckResultTitle => 'Child Inspection Result';
@@ -1522,37 +1619,47 @@ class AppLocalizationsCy extends AppLocalizations {
   String get childSafetyCheckChildFound => 'Child Found';
 
   @override
-  String get childSafetyCheckNumberOfChildrenFound => 'Number of Children Found: ';
+  String get childSafetyCheckNumberOfChildrenFound =>
+      'Number of Children Found: ';
 
   @override
-  String get childSafetyCheckChildDetailsLabel => 'Child details & seat location *';
+  String get childSafetyCheckChildDetailsLabel =>
+      'Child details & seat location *';
 
   @override
-  String get childSafetyCheckChildDetailsHint => 'e.g., Student found sleeping in Row 4 left seat. Safe and awake.';
+  String get childSafetyCheckChildDetailsHint =>
+      'e.g., Student found sleeping in Row 4 left seat. Safe and awake.';
 
   @override
-  String get childSafetyCheckCapturingGps => 'Capturing Rear GPS & Submitting...';
+  String get childSafetyCheckCapturingGps =>
+      'Capturing Rear GPS & Submitting...';
 
   @override
   String get childSafetyCheckConfirmButton => 'CONFIRM REAR INSPECTION';
 
   @override
-  String get childSafetyCheckSubmitReportButton => 'SUBMIT CHILD REPORT & REAR CHECK';
+  String get childSafetyCheckSubmitReportButton =>
+      'SUBMIT CHILD REPORT & REAR CHECK';
 
   @override
-  String get childSafetyCheckNotesRequiredWarning => 'Please enter notes describing the child location.';
+  String get childSafetyCheckNotesRequiredWarning =>
+      'Please enter notes describing the child location.';
 
   @override
-  String get childSafetyCheckSuccessMessage => 'Child Safety Check confirmed successfully. Rear GPS recorded.';
+  String get childSafetyCheckSuccessMessage =>
+      'Child Safety Check confirmed successfully. Rear GPS recorded.';
 
   @override
-  String get childSafetyCheckChildReportedDialogTitle => 'Child Reported on Bus';
+  String get childSafetyCheckChildReportedDialogTitle =>
+      'Child Reported on Bus';
 
   @override
-  String get childSafetyCheckChildReportedDialogBody => 'School dispatch and supervisors have been alerted immediately.\n\nPlease stay with the student and follow district emergency protocol. Do not leave the vehicle until authorized.';
+  String get childSafetyCheckChildReportedDialogBody =>
+      'School dispatch and supervisors have been alerted immediately.\n\nPlease stay with the student and follow district emergency protocol. Do not leave the vehicle until authorized.';
 
   @override
-  String get childSafetyCheckAcknowledgeProceedButton => 'Acknowledge & Proceed';
+  String get childSafetyCheckAcknowledgeProceedButton =>
+      'Acknowledge & Proceed';
 
   @override
   String get homeMenuChildSafetyCheck => 'Child Safety Check';
@@ -1561,7 +1668,8 @@ class AppLocalizationsCy extends AppLocalizations {
   String get childSafetyAwayWarningTitle => 'Away from Depot Location';
 
   @override
-  String get childSafetyAwayWarningBody => 'You are not at the depot location. Please go to the depot location and perform the Child Safety Check there.';
+  String get childSafetyAwayWarningBody =>
+      'You are not at the depot location. Please go to the depot location and perform the Child Safety Check there.';
 
   @override
   String get childSafetyOptionOk => 'OK';
@@ -1570,10 +1678,12 @@ class AppLocalizationsCy extends AppLocalizations {
   String get childSafetyOptionMarkHere => 'No, Mark Here Only';
 
   @override
-  String get childSafetyConfirmAwayTitle => 'Warning: Marking Away from Location';
+  String get childSafetyConfirmAwayTitle =>
+      'Warning: Marking Away from Location';
 
   @override
-  String get childSafetyConfirmAwayBody => 'You are about to mark the Child Safety Check away from the designated depot location. Are you sure you want to proceed?';
+  String get childSafetyConfirmAwayBody =>
+      'You are about to mark the Child Safety Check away from the designated depot location. Are you sure you want to proceed?';
 
   @override
   String get childSafetyOptionCancel => 'Cancel';
