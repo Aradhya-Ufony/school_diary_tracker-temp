@@ -22,6 +22,29 @@ class _BusListScreenState extends ConsumerState<BusListScreen> {
     super.dispose();
   }
 
+  Future<void> _openEditBus(String busId) async {
+    showDialog<void>(
+      context: context,
+      barrierDismissible: false,
+      builder: (_) => const Center(child: CircularProgressIndicator()),
+    );
+
+    try {
+      final fullBus = await ref
+          .read(busManagementViewModelProvider.notifier)
+          .fetchBusDetails(busId);
+      if (!mounted) return;
+      Navigator.of(context, rootNavigator: true).pop();
+      context.push(Constants.BUS_FORM_ROUTE, extra: fullBus);
+    } catch (e) {
+      if (!mounted) return;
+      Navigator.of(context, rootNavigator: true).pop();
+      ScaffoldMessenger.of(context).showSnackBar(
+        SnackBar(content: Text('Failed to load bus details: $e')),
+      );
+    }
+  }
+
   @override
   Widget build(BuildContext context) {
     final state = ref.watch(busManagementViewModelProvider);
@@ -29,8 +52,8 @@ class _BusListScreenState extends ConsumerState<BusListScreen> {
     final filteredBuses = query.isEmpty
         ? state.buses
         : state.buses.where((bus) {
-            return bus.vehicleName.toLowerCase().contains(query) ||
-                bus.registrationNumber.toLowerCase().contains(query);
+            return bus.name.toLowerCase().contains(query) ||
+                bus.regNumber.toLowerCase().contains(query);
           }).toList();
 
     return Scaffold(
@@ -128,50 +151,55 @@ class _BusListScreenState extends ConsumerState<BusListScreen> {
                                 style: const TextStyle(color: Colors.black54),
                               ),
                             )
-                          : ListView.separated(
-                              padding: const EdgeInsets.fromLTRB(16, 8, 16, 16),
-                              itemCount: filteredBuses.length,
-                              separatorBuilder: (_, __) =>
-                                  const SizedBox(height: 10),
-                              itemBuilder: (context, index) {
-                                final bus = filteredBuses[index];
-                                return Container(
-                                  decoration: BoxDecoration(
-                                    color: Colors.white,
-                                    borderRadius: BorderRadius.circular(12),
-                                    border:
-                                        Border.all(color: Colors.grey.shade200),
-                                  ),
-                                  child: ListTile(
-                                    contentPadding: const EdgeInsets.symmetric(
-                                      horizontal: 16,
-                                      vertical: 4,
-                                    ),
-                                    title: Text(
-                                      bus.vehicleName,
-                                      style: const TextStyle(
-                                        fontWeight: FontWeight.w600,
-                                        fontSize: 16,
+                          : RefreshIndicator(
+                              onRefresh: () => ref
+                                  .read(busManagementViewModelProvider.notifier)
+                                  .loadInitialData(),
+                              child: ListView.separated(
+                                padding:
+                                    const EdgeInsets.fromLTRB(16, 8, 16, 16),
+                                itemCount: filteredBuses.length,
+                                separatorBuilder: (_, __) =>
+                                    const SizedBox(height: 10),
+                                itemBuilder: (context, index) {
+                                  final bus = filteredBuses[index];
+                                  return Container(
+                                    decoration: BoxDecoration(
+                                      color: Colors.white,
+                                      borderRadius: BorderRadius.circular(12),
+                                      border: Border.all(
+                                        color: Colors.grey.shade200,
                                       ),
                                     ),
-                                    subtitle: Text(
-                                      bus.registrationNumber,
-                                      style: TextStyle(
-                                        color: Colors.grey.shade600,
-                                        fontSize: 14,
+                                    child: ListTile(
+                                      contentPadding:
+                                          const EdgeInsets.symmetric(
+                                        horizontal: 16,
+                                        vertical: 4,
+                                      ),
+                                      title: Text(
+                                        bus.name,
+                                        style: const TextStyle(
+                                          fontWeight: FontWeight.w600,
+                                          fontSize: 16,
+                                        ),
+                                      ),
+                                      subtitle: Text(
+                                        bus.regNumber,
+                                        style: TextStyle(
+                                          color: Colors.grey.shade600,
+                                          fontSize: 14,
+                                        ),
+                                      ),
+                                      trailing: IconButton(
+                                        icon: const Icon(Icons.edit_outlined),
+                                        tooltip: 'Edit Bus',
+                                        onPressed: () => _openEditBus(bus.id),
                                       ),
                                     ),
-                                    trailing: IconButton(
-                                      icon: const Icon(Icons.edit_outlined),
-                                      tooltip: 'Edit Bus',
-                                      onPressed: () => context.push(
-                                        Constants.BUS_FORM_ROUTE,
-                                        extra: bus,
-                                      ),
-                                    ),
-                                  ),
-                                );
-                              },
+                                  );
+                                },
+                              ),
                             ),
                     ),
                   ],

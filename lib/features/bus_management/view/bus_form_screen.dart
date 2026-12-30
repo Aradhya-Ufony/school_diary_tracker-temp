@@ -336,11 +336,57 @@ class _BusFormScreenState extends ConsumerState<BusFormScreen> {
     if (!mounted) return;
     if (ok) {
       context.pop();
+    } else {
+      final err = ref.read(busManagementViewModelProvider).errorMessage;
+      ScaffoldMessenger.of(context).showSnackBar(
+        SnackBar(content: Text(err ?? 'Failed to save bus')),
+      );
+    }
+  }
+
+  Future<void> _onDelete() async {
+    final bus = widget.bus;
+    if (bus == null) return;
+
+    final confirmed = await showDialog<bool>(
+      context: context,
+      builder: (ctx) => AlertDialog(
+        title: const Text('Delete Bus'),
+        content: Text('Are you sure you want to delete ${bus.vehicleName}?'),
+        actions: [
+          TextButton(
+            onPressed: () => Navigator.pop(ctx, false),
+            child: const Text('Cancel'),
+          ),
+          ElevatedButton(
+            style: ElevatedButton.styleFrom(
+              backgroundColor: AppColors.ERROR,
+              foregroundColor: Colors.white,
+            ),
+            onPressed: () => Navigator.pop(ctx, true),
+            child: const Text('Delete'),
+          ),
+        ],
+      ),
+    );
+
+    if (confirmed != true || !mounted) return;
+    final ok = await ref
+        .read(busManagementViewModelProvider.notifier)
+        .deleteBus(bus.id);
+    if (!mounted) return;
+    if (ok) {
+      context.pop();
+    } else {
+      final err = ref.read(busManagementViewModelProvider).errorMessage;
+      ScaffoldMessenger.of(context).showSnackBar(
+        SnackBar(content: Text(err ?? 'Failed to delete bus')),
+      );
     }
   }
 
   List<BusLookupOption> _buildStaffOptions({
-    required List<StaffMember> activeStaff,
+    required List<StaffSummary> activeStaff,
     required StaffManagementState staffState,
     required String? selectedId,
   }) {
@@ -383,6 +429,14 @@ class _BusFormScreenState extends ConsumerState<BusFormScreen> {
       selectedId: _secondaryCaretakerId,
     );
 
+    final isAssignedToRoute = widget.isEdit &&
+        state.buses.any(
+          (b) => b.id == widget.bus!.id && b.isAssignedToRoute,
+        );
+    final canDelete = widget.isEdit &&
+        state.buses.any((b) => b.id == widget.bus!.id) &&
+        !isAssignedToRoute;
+
     return Scaffold(
       backgroundColor: const Color(0xFFF8FAFC),
       appBar: AppBar(
@@ -392,13 +446,11 @@ class _BusFormScreenState extends ConsumerState<BusFormScreen> {
         ),
         title: Text(widget.isEdit ? 'Edit Bus' : 'Add Bus'),
         actions: [
-          if (widget.isEdit)
+          if (canDelete)
             IconButton(
               icon: const Icon(Icons.delete_outline),
               tooltip: 'Delete Bus',
-              onPressed: () {
-                // Intentionally no action yet per requirements.
-              },
+              onPressed: state.isSaving ? null : _onDelete,
             ),
         ],
       ),
@@ -437,6 +489,7 @@ class _BusFormScreenState extends ConsumerState<BusFormScreen> {
                       _buildTextField(
                         label: 'Seat Capacity',
                         controller: _seatCapacityCtrl,
+                        requiredField: true,
                         keyboardType: TextInputType.number,
                         hint: 'e.g. 50',
                       ),

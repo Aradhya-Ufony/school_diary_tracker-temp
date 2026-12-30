@@ -30,8 +30,12 @@ import '../../features/bus_management/view/bus_list_screen.dart';
 import '../../features/bus_management/view/bus_form_screen.dart';
 import '../../features/staff_management/view/staff_list_screen.dart';
 import '../../features/staff_management/view/staff_form_screen.dart';
+import '../../features/route_management/view/route_list_screen.dart';
+import '../../features/route_management/view/route_form_screen.dart';
+import '../../features/route_management/view/assign_students_screen.dart';
 import '../../data/models/bus_model.dart';
 import '../../data/models/staff_model.dart';
+import '../../data/models/route_management_model.dart';
 import '../utils/app_constants.dart';
 
 /// Provider to track the current screen name for logging purposes.
@@ -85,6 +89,16 @@ class StaffFormArgs {
   const StaffFormArgs({
     required this.role,
     this.member,
+  });
+}
+
+class AssignStudentsArgs {
+  final RouteManagementDetail route;
+  final bool isInRoute;
+
+  const AssignStudentsArgs({
+    required this.route,
+    required this.isInRoute,
   });
 }
 
@@ -286,6 +300,30 @@ final appRouterProvider = Provider<GoRouter>((ref) {
         builder: (context, state) {
           final args = state.extra as StaffFormArgs;
           return StaffFormScreen(role: args.role, member: args.member);
+        },
+      ),
+      GoRoute(
+        path: Constants.ROUTE_MANAGEMENT_ROUTE,
+        name: Constants.ROUTE_MANAGEMENT,
+        builder: (context, state) => const RouteListScreen(),
+      ),
+      GoRoute(
+        path: Constants.ROUTE_FORM_ROUTE,
+        name: Constants.ROUTE_FORM,
+        builder: (context, state) {
+          final route = state.extra as RouteManagementDetail?;
+          return RouteFormScreen(route: route);
+        },
+      ),
+      GoRoute(
+        path: Constants.ROUTE_ASSIGN_STUDENTS_ROUTE,
+        name: Constants.ROUTE_ASSIGN_STUDENTS,
+        builder: (context, state) {
+          final args = state.extra as AssignStudentsArgs;
+          return AssignStudentsScreen(
+            route: args.route,
+            initialIsInRoute: args.isInRoute,
+          );
         },
       ),
     ],

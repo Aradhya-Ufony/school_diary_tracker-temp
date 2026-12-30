@@ -14,6 +14,7 @@ import '../../data/repositories/child_safety_check_repository.dart';
 import '../../data/repositories/driver_compliance_repository.dart';
 import '../../data/repositories/bus_repository.dart';
 import '../../data/repositories/staff_repository.dart';
+import '../../data/repositories/route_management_repository.dart';
 
 /// [LocalStorageService] placeholder.
 final localStorageServiceProvider = Provider<LocalStorageService>((ref) {
@@ -97,11 +98,20 @@ final driverComplianceRepositoryProvider = Provider<DriverComplianceRepository>(
 });
 
 final busRepositoryProvider = Provider<BusRepository>((ref) {
-  return BusRepository();
+  return BusRepository(
+    apiClient: ref.watch(apiClientProvider),
+  );
 });
 
 final staffRepositoryProvider = Provider<StaffRepository>((ref) {
-  return StaffRepository();
+  return StaffRepository(
+    apiClient: ref.watch(apiClientProvider),
+  );
+});
+
+final routeManagementRepositoryProvider =
+    Provider<RouteManagementRepository>((ref) {
+  return RouteManagementRepository();
 });
 
 /// Background location tracking

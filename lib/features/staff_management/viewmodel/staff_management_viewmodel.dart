@@ -8,7 +8,7 @@ class StaffManagementState {
   final bool isLoading;
   final bool isSaving;
   final String? errorMessage;
-  final List<StaffMember> staff;
+  final List<StaffSummary> staff;
 
   const StaffManagementState({
     this.isLoading = false,
@@ -17,15 +17,15 @@ class StaffManagementState {
     this.staff = const [],
   });
 
-  List<StaffMember> get activeDrivers => staff
+  List<StaffSummary> get activeDrivers => staff
       .where((s) => s.role == StaffRole.driver && s.isActive)
       .toList();
 
-  List<StaffMember> get activeCaretakers => staff
+  List<StaffSummary> get activeCaretakers => staff
       .where((s) => s.role == StaffRole.caretaker && s.isActive)
       .toList();
 
-  StaffMember? findById(String? id) {
+  StaffSummary? findById(String? id) {
     if (id == null) return null;
     for (final member in staff) {
       if (member.id == id) return member;
@@ -37,7 +37,7 @@ class StaffManagementState {
     bool? isLoading,
     bool? isSaving,
     String? errorMessage,
-    List<StaffMember>? staff,
+    List<StaffSummary>? staff,
   }) {
     return StaffManagementState(
       isLoading: isLoading ?? this.isLoading,
@@ -66,6 +66,10 @@ class StaffManagementViewModel extends StateNotifier<StaffManagementState> {
     }
   }
 
+  Future<StaffMember> fetchStaffDetails(String staffId) {
+    return _repository.getStaffById(staffId);
+  }
+
   Future<bool> saveStaff(
     StaffMember member, {
     required bool isEdit,
@@ -87,13 +91,25 @@ class StaffManagementViewModel extends StateNotifier<StaffManagementState> {
     }
   }
 
-  Future<void> setStaffActiveStatus(String staffId, bool isActive) async {
+  /// Disables or enables [staffId]. Returns `unassignedBusIds` reported by the
+  /// backend when disabling, or `null` on failure.
+  Future<List<String>?> setStaffActiveStatus(
+    String staffId,
+    bool isActive,
+  ) async {
+    state = state.copyWith(errorMessage: null);
     try {
-      await _repository.setStaffActiveStatus(staffId, isActive);
+      final unassignedBusIds = await _repository.setStaffActiveStatus(
+        staffId,
+        isActive,
+        unassignFromBuses: !isActive,
+      );
       final updated = await _repository.getStaff();
       state = state.copyWith(staff: updated);
+      return unassignedBusIds;
     } catch (e) {
       state = state.copyWith(errorMessage: e.toString());
+      return null;
     }
   }
 }

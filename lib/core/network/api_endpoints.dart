@@ -51,5 +51,12 @@ abstract class ApiEndpoints {
 
   // Driver Compliance / Drivers Corner endpoints
   static const driverComplianceAllDocuments = 'driver-compliance/allDriverDocuments';
+
+  // Bus Management endpoints
+  static const bus = 'bus';
+  static const busLookups = 'bus/lookups';
+
+  // Staff Management endpoints
+  static const staff = 'staff';
 }
 

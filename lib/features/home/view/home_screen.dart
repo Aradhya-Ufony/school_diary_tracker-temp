@@ -549,6 +549,7 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
     HomeState state,
     dynamic user,
   ) {
+    final bool isAdmin = user?.isAdmin == true;
     final firstRoute = state.allRoutes.isNotEmpty ? state.allRoutes.first : null;
     final String busNo;
     if (firstRoute?.vehicleLicenseNumber != null && firstRoute!.vehicleLicenseNumber!.trim().isNotEmpty) {
@@ -584,7 +585,7 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            if (activeTripId != null && activeRoute != null) ...[
+            if (!isAdmin && activeTripId != null && activeRoute != null) ...[
               GestureDetector(
                 onTap: () {
                   final locService = ref.read(locationTrackingServiceProvider);
@@ -718,25 +719,26 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
                   mainAxisSpacing: 12,
                   childAspectRatio: childAspectRatio,
                   children: [
-                    // Card 1: Student Pickup / Drop
-                    _buildActionCard(
-                      context,
-                      title: 'Student Pickup / Drop',
-                      subtitle: 'Scan / confirm students at stops',
-                      icon: Icons.people_alt_rounded,
-                      iconBgColor: AppColors.PRIMARY.withOpacity(0.12),
-                      iconColor: AppColors.PRIMARY,
-                      onTap: () {
-                        if (activeTripId != null && activeRoute != null) {
-                          context.push(
-                            Constants.STOPS_ROUTE,
-                            extra: StopsRouteArgs(routeId: activeRoute.id, routeName: activeRoute.name),
-                          );
-                        } else {
-                          _showRoutesModal(context, l10n);
-                        }
-                      },
-                    ),
+                    if (!isAdmin)
+                      // Card 1: Student Pickup / Drop
+                      _buildActionCard(
+                        context,
+                        title: 'Student Pickup / Drop',
+                        subtitle: 'Scan / confirm students at stops',
+                        icon: Icons.people_alt_rounded,
+                        iconBgColor: AppColors.PRIMARY.withOpacity(0.12),
+                        iconColor: AppColors.PRIMARY,
+                        onTap: () {
+                          if (activeTripId != null && activeRoute != null) {
+                            context.push(
+                              Constants.STOPS_ROUTE,
+                              extra: StopsRouteArgs(routeId: activeRoute.id, routeName: activeRoute.name),
+                            );
+                          } else {
+                            _showRoutesModal(context, l10n);
+                          }
+                        },
+                      ),
                     // Card 2: Incident Report
                     _buildActionCard(
                       context,
@@ -862,15 +864,28 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
                         context.push(Constants.STAFF_MANAGEMENT_ROUTE);
                       },
                     ),
+                    // Card 9: Route Management
+                    _buildActionCard(
+                      context,
+                      title: 'Route Management',
+                      subtitle: 'Routes & assign students',
+                      icon: Icons.alt_route_rounded,
+                      iconBgColor: const Color(0xFF14B8A6).withOpacity(0.12),
+                      iconColor: const Color(0xFF0D9488),
+                      onTap: () {
+                        context.push(Constants.ROUTE_MANAGEMENT_ROUTE);
+                      },
+                    ),
                   ],
                 );
               },
             ),
 
-            const SizedBox(height: 24),
+            if (!isAdmin) ...[
+              const SizedBox(height: 24),
 
-            // Vehicle & Driver Info Banner (Inspired by Bottom Card in Reference Layout)
-            Container(
+              // Vehicle & Driver Info Banner (Inspired by Bottom Card in Reference Layout)
+              Container(
               padding: const EdgeInsets.all(16),
               decoration: BoxDecoration(
                 color: Colors.white,
@@ -958,6 +973,7 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
                 ],
               ),
             ),
+            ],
           ],
         ),
       ),

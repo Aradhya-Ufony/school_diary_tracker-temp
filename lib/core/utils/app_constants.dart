@@ -4,7 +4,7 @@ abstract final class Constants
 {
 
   static const String APP_NAME = 'Locato';
-  static const String BASE_URL = 'https://staging.schooldiary.me/Demo/api/';
+  static const String BASE_URL = 'https://staging.schooldiary.me/DrillTemp/api/';
   static const String APPLICATION_ID = 'com.ufony.SDTracker';
 
   static const String AUTHORIZATION_HEADER = 'Authorization';
@@ -65,6 +65,9 @@ abstract final class Constants
   static const String BUS_FORM_ROUTE = '/bus-management/form';
   static const String STAFF_MANAGEMENT_ROUTE = '/staff-management';
   static const String STAFF_FORM_ROUTE = '/staff-management/form';
+  static const String ROUTE_MANAGEMENT_ROUTE = '/route-management';
+  static const String ROUTE_FORM_ROUTE = '/route-management/form';
+  static const String ROUTE_ASSIGN_STUDENTS_ROUTE = '/route-management/assign';
 
   //Screen Names
   static const String SPLASH = 'Splash';
@@ -95,6 +98,9 @@ abstract final class Constants
   static const String BUS_FORM = 'Bus Form';
   static const String STAFF_MANAGEMENT = 'Staff Management';
   static const String STAFF_FORM = 'Staff Form';
+  static const String ROUTE_MANAGEMENT = 'Route Management';
+  static const String ROUTE_FORM = 'Route Form';
+  static const String ROUTE_ASSIGN_STUDENTS = 'Assign Students';
 
 
   //Crashlytics keys

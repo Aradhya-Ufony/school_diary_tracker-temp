@@ -1,3 +1,31 @@
+String? _formatIsoDate(DateTime? date) {
+  if (date == null) return null;
+  final y = date.year.toString().padLeft(4, '0');
+  final m = date.month.toString().padLeft(2, '0');
+  final d = date.day.toString().padLeft(2, '0');
+  return '$y-$m-$d';
+}
+
+DateTime? _parseDate(dynamic raw) {
+  if (raw == null) return null;
+  final text = raw.toString().trim();
+  if (text.isEmpty) return null;
+  return DateTime.tryParse(text);
+}
+
+int _parseInt(dynamic raw, {int fallback = 0}) {
+  if (raw == null) return fallback;
+  if (raw is int) return raw;
+  if (raw is num) return raw.toInt();
+  return int.tryParse(raw.toString().trim()) ?? fallback;
+}
+
+String? _parseNullableString(dynamic raw) {
+  if (raw == null) return null;
+  final s = raw.toString().trim();
+  return s.isEmpty ? null : s;
+}
+
 enum StaffRole { driver, caretaker }
 
 extension StaffRoleX on StaffRole {
@@ -5,6 +33,16 @@ extension StaffRoleX on StaffRole {
         StaffRole.driver => 'Driver',
         StaffRole.caretaker => 'Caretaker',
       };
+
+  String get apiValue => switch (this) {
+        StaffRole.driver => 'driver',
+        StaffRole.caretaker => 'caretaker',
+      };
+
+  static StaffRole fromApi(dynamic raw) {
+    final normalized = (raw ?? '').toString().trim().toLowerCase();
+    return normalized == 'caretaker' ? StaffRole.caretaker : StaffRole.driver;
+  }
 }
 
 enum StaffDocumentType {
@@ -26,6 +64,28 @@ extension StaffDocumentTypeX on StaffDocumentType {
         StaffDocumentType.residenceProof => 'Residence Proof',
       };
 
+  String get apiValue => switch (this) {
+        StaffDocumentType.license => 'license',
+        StaffDocumentType.fitnessCertificate => 'fitnessCertificate',
+        StaffDocumentType.backgroundVerification => 'backgroundVerification',
+        StaffDocumentType.aadhar => 'aadhar',
+        StaffDocumentType.pan => 'pan',
+        StaffDocumentType.residenceProof => 'residenceProof',
+      };
+
+  static StaffDocumentType fromApi(dynamic raw) {
+    final value = (raw ?? '').toString().trim().toLowerCase();
+    return switch (value) {
+      'license' => StaffDocumentType.license,
+      'fitnesscertificate' => StaffDocumentType.fitnessCertificate,
+      'backgroundverification' => StaffDocumentType.backgroundVerification,
+      'aadhar' => StaffDocumentType.aadhar,
+      'pan' => StaffDocumentType.pan,
+      'residenceproof' => StaffDocumentType.residenceProof,
+      _ => StaffDocumentType.residenceProof,
+    };
+  }
+
   static List<StaffDocumentType> forRole(StaffRole role) {
     if (role == StaffRole.driver) {
       return StaffDocumentType.values;
@@ -39,18 +99,80 @@ extension StaffDocumentTypeX on StaffDocumentType {
   }
 }
 
+/// Lightweight staff item returned by `GET staff`.
+class StaffSummary {
+  final String id;
+  final StaffRole role;
+  final String fullName;
+  final String? phone;
+  final bool isActive;
+  final String? profileImageUrl;
+
+  const StaffSummary({
+    required this.id,
+    required this.role,
+    required this.fullName,
+    this.phone,
+    this.isActive = true,
+    this.profileImageUrl,
+  });
+
+  String get initials {
+    final parts = fullName
+        .trim()
+        .split(RegExp(r'\s+'))
+        .where((p) => p.isNotEmpty)
+        .toList();
+    if (parts.isEmpty) return '?';
+    if (parts.length == 1) return parts.first[0].toUpperCase();
+    return '${parts.first[0]}${parts.last[0]}'.toUpperCase();
+  }
+
+  factory StaffSummary.fromJson(Map<String, dynamic> json) {
+    return StaffSummary(
+      id: (json['id'] ?? '').toString(),
+      role: StaffRoleX.fromApi(json['role']),
+      fullName: (json['fullName'] ?? json['name'] ?? '').toString(),
+      phone: _parseNullableString(json['phone']),
+      isActive: json['isActive'] as bool? ?? true,
+      profileImageUrl: _parseNullableString(json['profileImageUrl']),
+    );
+  }
+}
+
 class StaffDocumentEntry {
   final String id;
   final StaffDocumentType type;
   final String fileName;
-  final String? filePath;
+  final String? fileUrl;
+  final String? fileBase64;
 
   const StaffDocumentEntry({
     required this.id,
     required this.type,
     required this.fileName,
-    this.filePath,
+    this.fileUrl,
+    this.fileBase64,
   });
+
+  factory StaffDocumentEntry.fromJson(Map<String, dynamic> json) {
+    return StaffDocumentEntry(
+      id: (json['id'] ?? '').toString(),
+      type: StaffDocumentTypeX.fromApi(json['type']),
+      fileName: (json['fileName'] ?? '').toString(),
+      fileUrl: _parseNullableString(json['fileUrl']),
+    );
+  }
+
+  Map<String, dynamic> toJson() {
+    return {
+      if (id.isNotEmpty && !id.startsWith('doc_')) 'id': id,
+      'type': type.apiValue,
+      'fileName': fileName,
+      if (fileUrl != null) 'fileUrl': fileUrl,
+      if (fileBase64 != null) 'fileBase64': fileBase64,
+    };
+  }
 }
 
 class StaffMember {
@@ -62,7 +184,7 @@ class StaffMember {
   final String firstName;
   final String? middleName;
   final String? lastName;
-  final String? profileImagePath;
+  final String? profileImageUrl;
   final String gender;
   final DateTime? dateOfBirth;
 
@@ -120,7 +242,7 @@ class StaffMember {
     required this.firstName,
     this.middleName,
     this.lastName,
-    this.profileImagePath,
+    this.profileImageUrl,
     this.gender = 'Not Specified',
     this.dateOfBirth,
     this.address,
@@ -170,111 +292,113 @@ class StaffMember {
     return parts.join(' ');
   }
 
-  String get initials {
-    final first = firstName.trim().isNotEmpty ? firstName.trim()[0] : '';
-    final last = (lastName ?? '').trim().isNotEmpty ? lastName!.trim()[0] : '';
-    final combined = '$first$last'.toUpperCase();
-    return combined.isEmpty ? '?' : combined;
+  factory StaffMember.fromJson(Map<String, dynamic> json) {
+    final docs = (json['documents'] as List<dynamic>? ?? const [])
+        .whereType<Map<String, dynamic>>()
+        .map(StaffDocumentEntry.fromJson)
+        .toList();
+
+    return StaffMember(
+      id: (json['id'] ?? '').toString(),
+      role: StaffRoleX.fromApi(json['role']),
+      isActive: json['isActive'] as bool? ?? true,
+      firstName: (json['firstName'] ?? '').toString(),
+      middleName: _parseNullableString(json['middleName']),
+      lastName: _parseNullableString(json['lastName']),
+      profileImageUrl: _parseNullableString(json['profileImageUrl']),
+      gender: _parseNullableString(json['gender']) ?? kStaffGenders.first,
+      dateOfBirth: _parseDate(json['dateOfBirth']),
+      address: _parseNullableString(json['address']),
+      city: _parseNullableString(json['city']),
+      state: _parseNullableString(json['state']),
+      country: _parseNullableString(json['country']),
+      zip: _parseNullableString(json['zip']),
+      nationality: _parseNullableString(json['nationality']),
+      loginMethod:
+          _parseNullableString(json['loginMethod']) ?? kStaffLoginMethods.first,
+      email: _parseNullableString(json['email']),
+      phone: _parseNullableString(json['phone']),
+      alternatePhone: _parseNullableString(json['alternatePhone']),
+      fitnessValidTill: _parseDate(json['fitnessValidTill']),
+      backgroundVerificationDone:
+          json['backgroundVerificationDone'] as bool? ?? false,
+      cdlClassification: json['cdlClassification'] as bool? ?? false,
+      cdlEndorsements: _parseNullableString(json['cdlEndorsements']),
+      backgroundCheckDate: _parseDate(json['backgroundCheckDate']),
+      fingerprintClearanceDate: _parseDate(json['fingerprintClearanceDate']),
+      licenseArea: _parseNullableString(json['licenseArea']),
+      internalNo: _parseNullableString(json['internalNo']),
+      licenseType: _parseNullableString(json['licenseType']),
+      licenseNumber: _parseNullableString(json['licenseNumber']),
+      licenseIssueDate: _parseDate(json['licenseIssueDate']),
+      licenseExpiryDate: _parseDate(json['licenseExpiryDate']),
+      joiningDate: _parseDate(json['joiningDate']),
+      experienceYears: _parseInt(json['experienceYears']),
+      employeeCode: _parseNullableString(json['employeeCode']),
+      staffBankName: _parseNullableString(json['staffBankName']),
+      schoolBankName: _parseNullableString(json['schoolBankName']),
+      bankAccountNumber: _parseNullableString(json['bankAccountNumber']),
+      ifscCode: _parseNullableString(json['ifscCode']),
+      pfNumber: _parseNullableString(json['pfNumber']),
+      staffCategory: _parseNullableString(json['staffCategory']),
+      biometricId: _parseNullableString(json['biometricId']),
+      aadharNumber: _parseNullableString(json['aadharNumber']),
+      panNumber: _parseNullableString(json['panNumber']),
+      fatherName: _parseNullableString(json['fatherName']),
+      husbandName: _parseNullableString(json['husbandName']),
+      documents: docs,
+    );
   }
 
-  StaffMember copyWith({
-    String? id,
-    StaffRole? role,
-    bool? isActive,
-    String? firstName,
-    String? middleName,
-    String? lastName,
-    String? profileImagePath,
-    String? gender,
-    DateTime? dateOfBirth,
-    String? address,
-    String? city,
-    String? state,
-    String? country,
-    String? zip,
-    String? nationality,
-    String? loginMethod,
-    String? email,
-    String? phone,
-    String? alternatePhone,
-    DateTime? fitnessValidTill,
-    bool? backgroundVerificationDone,
-    bool? cdlClassification,
-    String? cdlEndorsements,
-    DateTime? backgroundCheckDate,
-    DateTime? fingerprintClearanceDate,
-    String? licenseArea,
-    String? internalNo,
-    String? licenseType,
-    String? licenseNumber,
-    DateTime? licenseIssueDate,
-    DateTime? licenseExpiryDate,
-    DateTime? joiningDate,
-    int? experienceYears,
-    String? employeeCode,
-    String? staffBankName,
-    String? schoolBankName,
-    String? bankAccountNumber,
-    String? ifscCode,
-    String? pfNumber,
-    String? staffCategory,
-    String? biometricId,
-    String? aadharNumber,
-    String? panNumber,
-    String? fatherName,
-    String? husbandName,
-    List<StaffDocumentEntry>? documents,
-  }) {
-    return StaffMember(
-      id: id ?? this.id,
-      role: role ?? this.role,
-      isActive: isActive ?? this.isActive,
-      firstName: firstName ?? this.firstName,
-      middleName: middleName ?? this.middleName,
-      lastName: lastName ?? this.lastName,
-      profileImagePath: profileImagePath ?? this.profileImagePath,
-      gender: gender ?? this.gender,
-      dateOfBirth: dateOfBirth ?? this.dateOfBirth,
-      address: address ?? this.address,
-      city: city ?? this.city,
-      state: state ?? this.state,
-      country: country ?? this.country,
-      zip: zip ?? this.zip,
-      nationality: nationality ?? this.nationality,
-      loginMethod: loginMethod ?? this.loginMethod,
-      email: email ?? this.email,
-      phone: phone ?? this.phone,
-      alternatePhone: alternatePhone ?? this.alternatePhone,
-      fitnessValidTill: fitnessValidTill ?? this.fitnessValidTill,
-      backgroundVerificationDone:
-          backgroundVerificationDone ?? this.backgroundVerificationDone,
-      cdlClassification: cdlClassification ?? this.cdlClassification,
-      cdlEndorsements: cdlEndorsements ?? this.cdlEndorsements,
-      backgroundCheckDate: backgroundCheckDate ?? this.backgroundCheckDate,
-      fingerprintClearanceDate:
-          fingerprintClearanceDate ?? this.fingerprintClearanceDate,
-      licenseArea: licenseArea ?? this.licenseArea,
-      internalNo: internalNo ?? this.internalNo,
-      licenseType: licenseType ?? this.licenseType,
-      licenseNumber: licenseNumber ?? this.licenseNumber,
-      licenseIssueDate: licenseIssueDate ?? this.licenseIssueDate,
-      licenseExpiryDate: licenseExpiryDate ?? this.licenseExpiryDate,
-      joiningDate: joiningDate ?? this.joiningDate,
-      experienceYears: experienceYears ?? this.experienceYears,
-      employeeCode: employeeCode ?? this.employeeCode,
-      staffBankName: staffBankName ?? this.staffBankName,
-      schoolBankName: schoolBankName ?? this.schoolBankName,
-      bankAccountNumber: bankAccountNumber ?? this.bankAccountNumber,
-      ifscCode: ifscCode ?? this.ifscCode,
-      pfNumber: pfNumber ?? this.pfNumber,
-      staffCategory: staffCategory ?? this.staffCategory,
-      biometricId: biometricId ?? this.biometricId,
-      aadharNumber: aadharNumber ?? this.aadharNumber,
-      panNumber: panNumber ?? this.panNumber,
-      fatherName: fatherName ?? this.fatherName,
-      husbandName: husbandName ?? this.husbandName,
-      documents: documents ?? this.documents,
-    );
+  Map<String, dynamic> toJson({String? password}) {
+    return {
+      'role': role.apiValue,
+      'isActive': isActive,
+      'firstName': firstName,
+      'middleName': middleName,
+      'lastName': lastName,
+      if (profileImageUrl != null) 'profileImageUrl': profileImageUrl,
+      'gender': gender,
+      'dateOfBirth': _formatIsoDate(dateOfBirth),
+      'loginMethod': loginMethod,
+      'email': email,
+      if (password != null && password.isNotEmpty) 'password': password,
+      'phone': phone,
+      'alternatePhone': alternatePhone,
+      'address': address,
+      'city': city,
+      'state': state,
+      'country': country,
+      'zip': zip,
+      'nationality': nationality,
+      'fitnessValidTill': _formatIsoDate(fitnessValidTill),
+      'backgroundVerificationDone': backgroundVerificationDone,
+      'cdlClassification': cdlClassification,
+      'cdlEndorsements': cdlEndorsements,
+      'backgroundCheckDate': _formatIsoDate(backgroundCheckDate),
+      'fingerprintClearanceDate': _formatIsoDate(fingerprintClearanceDate),
+      'licenseArea': licenseArea,
+      'internalNo': internalNo,
+      'licenseType': licenseType,
+      'licenseNumber': licenseNumber,
+      'licenseIssueDate': _formatIsoDate(licenseIssueDate),
+      'licenseExpiryDate': _formatIsoDate(licenseExpiryDate),
+      'joiningDate': _formatIsoDate(joiningDate),
+      'experienceYears': experienceYears,
+      'employeeCode': employeeCode,
+      'staffBankName': staffBankName,
+      'schoolBankName': schoolBankName,
+      'bankAccountNumber': bankAccountNumber,
+      'ifscCode': ifscCode,
+      'pfNumber': pfNumber,
+      'staffCategory': staffCategory,
+      'biometricId': biometricId,
+      'aadharNumber': aadharNumber,
+      'panNumber': panNumber,
+      'fatherName': fatherName,
+      'husbandName': husbandName,
+      'documents': documents.map((d) => d.toJson()).toList(),
+    };
   }
 }
 

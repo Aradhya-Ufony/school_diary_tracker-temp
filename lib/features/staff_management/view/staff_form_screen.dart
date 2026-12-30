@@ -362,7 +362,14 @@ class _StaffFormScreenState extends ConsumerState<StaffFormScreen> {
         );
 
     if (!mounted) return;
-    if (ok) context.pop();
+    if (ok) {
+      context.pop();
+    } else {
+      final err = ref.read(staffManagementViewModelProvider).errorMessage;
+      ScaffoldMessenger.of(context).showSnackBar(
+        SnackBar(content: Text(err ?? 'Failed to save staff member')),
+      );
+    }
   }
 
   @override

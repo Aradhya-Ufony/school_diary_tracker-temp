@@ -1,10 +1,12 @@
 import 'dart:async';
+import 'dart:convert';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../../../core/di/providers.dart';
 import '../../../core/storage/local_storage_service.dart';
 import '../../../core/utils/app_constants.dart';
 import '../../../data/models/route_response.dart';
+import '../../../data/models/user_role.dart';
 import '../../../data/models/vehicle_state_response.dart';
 import '../../../data/repositories/dvir_repository.dart';
 import '../../../data/repositories/route_repository.dart';
@@ -65,8 +67,21 @@ class HomeViewModel extends StateNotifier<HomeState> {
     this._dvirRepository,
     this._tripRepository,
   ) : super(const HomeState()) {
-    _loadRoutes();
-    _listenToDvirChanges();
+    if (!_isAdminUser()) {
+      _loadRoutes();
+      _listenToDvirChanges();
+    }
+  }
+
+  bool _isAdminUser() {
+    final userJson = _storage.getString(StorageKeys.CURRENT_USER);
+    if (userJson == null || userJson.isEmpty) return false;
+    try {
+      final decoded = jsonDecode(userJson) as Map<String, dynamic>;
+      return UserRole.fromJson(decoded).isAdmin;
+    } catch (_) {
+      return false;
+    }
   }
 
   void _listenToDvirChanges() {
@@ -82,6 +97,7 @@ class HomeViewModel extends StateNotifier<HomeState> {
   }
 
   Future<void> _loadRoutes() async {
+    if (_isAdminUser()) return;
     state = state.copyWith(isLoading: true, isVehicleStateLoading: true, error: null);
     try {
       await _tripRepository.validateActiveTrip();
@@ -121,6 +137,7 @@ class HomeViewModel extends StateNotifier<HomeState> {
   Future<void> refresh() => _loadRoutes();
 
   Future<void> refreshVehicleState({bool silent = true}) async {
+    if (_isAdminUser()) return;
     await _tripRepository.validateActiveTrip();
     if (state.allRoutes.isEmpty) {
       await _loadRoutes();

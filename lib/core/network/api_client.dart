@@ -135,6 +135,20 @@ class ApiClient {
     );
   }
 
+  Future<Response<dynamic>> delete(
+      String path, {
+        Object? data,
+        String? screen,
+      }) {
+    return _run(
+          () => _dio.delete(
+        path,
+        data: data,
+        options: Options(extra: {Constants.SCREEN_EXTRA_KEY: screen}),
+      ),
+    );
+  }
+
   Future<T> _run<T>(Future<T> Function() request) async {
     try {
       final response = await request();

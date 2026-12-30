@@ -37,6 +37,12 @@ class UserRole {
         'role': role,
       };
 
+  /// Returns `true` for admin and transport subadmin accounts.
+  bool get isAdmin {
+    final normalized = role.trim().toLowerCase();
+    return normalized.contains('admin');
+  }
+
   /// Matches `LoginActivity`'s case-insensitive role check used to pick
   /// which user record from a multi-role account becomes the "current
   /// user" for this app.
